@@ -1,0 +1,44 @@
+{
+  "code": 200,
+  "data": {
+    "count": 3898,
+    "list": [
+      {
+        "team_id": "YfvO6O1LfwI6D7Ic",
+        "team_name": "Fnatic",
+        "team_short_name": "FNC",
+        "zone_name": "EMEA赛区"
+      },
+      {
+        "team_id": "5gjweC11brGhuRBR",
+        "team_name": "EDward Gaming",
+        "team_short_name": "EDG",
+        "zone_name": "CN赛区"
+      },
+      {
+        "team_id": "yhdMO1gwv1gppU9q",
+        "team_name": "FunPlus Phoenix",
+        "team_short_name": "FPX",
+        "zone_name": "中国 赛区"
+      },
+      {
+        "team_id": "TQIYiwOhBPzCqPCF",
+        "team_name": "Team Liquid",
+        "team_short_name": "TL",
+        "zone_name": "EMEA赛区"
+      },
+      {
+        "team_id": "he4glo5N8INfVcDY",
+        "team_name": "BBL Esports",
+        "team_short_name": "BBL",
+        "zone_name": "EMEA赛区"
+      },
+      {
+        "team_id": "lrAINQdQ8dHACZkE",
+        "team_name": "Cloud9",
+        "team_short_name": "C9",
+        "zone_name": "北美 赛区"
+      }
+    ]
+  }
+}

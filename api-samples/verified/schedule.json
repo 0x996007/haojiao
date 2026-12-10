@@ -1,0 +1,2030 @@
+{
+  "code": 200,
+  "data": [
+    {
+      "unique_id": "vWzZSQ7d9TyvaqbJ",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796572800000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "hBk371U4taKwDJ6G",
+        "display_name": ""
+      },
+      "level": "C",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "UUhHPJiY4npmsig4",
+            "name_main": "CGN Esports",
+            "name_short": "CGN"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "bZdDUDT7kQ7C6wpQ",
+            "name_main": "Eintracht Frankfurt Team Vision",
+            "name_short": "SGE"
+          }
+        ],
+        "main_score": "2",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "b6Db4B7YQV52izHu",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796572800000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "hBk371U4taKwDJ6G",
+        "display_name": ""
+      },
+      "level": "C",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "9TDxKtGZzcShtYzS",
+            "name_main": "Gesichtenhausen",
+            "name_short": "GSH"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "T4ylU628DfGcc2cf",
+            "name_main": "Enisorail",
+            "name_short": "ENS"
+          }
+        ],
+        "main_score": "1",
+        "guest_score": "2"
+      }
+    },
+    {
+      "unique_id": "lFOeKC6OieE27uY5",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796572800000,
+      "match_status": 3,
+      "match_num_type": 5,
+      "tournament_info": {
+        "tournament_id": "MuBOGaEKgIvhh82Z",
+        "display_name": "EMEA启点赛 中东北非预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "rn7COxrzEVHVeint",
+            "name_main": "Mix My Miks",
+            "name_short": "MMM"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "CvADHyDvWUFdLgP4",
+            "name_main": "No Org No Problem",
+            "name_short": "NONP"
+          }
+        ],
+        "main_score": "3",
+        "guest_score": "2"
+      }
+    },
+    {
+      "unique_id": "aqepbkm2QxVPbyZj",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796583600000,
+      "match_status": 3,
+      "match_num_type": 5,
+      "tournament_info": {
+        "tournament_id": "eIaNOAEbQkc9qdcD",
+        "display_name": "美洲启点赛 拉美南预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "dpWyt86hRgKybwle",
+            "name_main": "9z Team",
+            "name_short": "9ZG"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "AnyULoeKsIcitlr1",
+            "name_main": "EL LEGADO",
+            "name_short": "ELL"
+          }
+        ],
+        "main_score": "3",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "x4tuda57LtBVQNea",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796587200000,
+      "match_status": 3,
+      "match_num_type": 5,
+      "tournament_info": {
+        "tournament_id": "2exMqy6x6wHr7zQu",
+        "display_name": "美洲启点赛 巴西预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "3AdM73SECvRdEU5w",
+            "name_main": "2GAME Esports",
+            "name_short": "2G"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "gGM5eTciZt6UWil6",
+            "name_main": "Elevate",
+            "name_short": "ELV"
+          }
+        ],
+        "main_score": "3",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "dFuuCex6t6Z6rWk3",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796594400000,
+      "match_status": 3,
+      "match_num_type": 5,
+      "tournament_info": {
+        "tournament_id": "kESkz6yrkEf1S8iy",
+        "display_name": "美洲启点赛 北美预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "5Ss1jgpef747683W",
+            "name_main": "YFP",
+            "name_short": "YFP"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "FubgsazIPnVJGH9P",
+            "name_main": "Shopify Rebellion Black",
+            "name_short": "SRB"
+          }
+        ],
+        "main_score": "1",
+        "guest_score": "3"
+      }
+    },
+    {
+      "unique_id": "d9z2yiQBmcsuq2JC",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796601000000,
+      "match_status": 3,
+      "match_num_type": 5,
+      "tournament_info": {
+        "tournament_id": "fG6VdMlNWNyIPUJB",
+        "display_name": "美洲启点赛 拉美北预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "y3LGSkV7z4D51zWu",
+            "name_main": "LEONES",
+            "name_short": "LEO"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "eND94Rb2bjmYmBRR",
+            "name_main": "Fuego",
+            "name_short": "FGO"
+          }
+        ],
+        "main_score": "3",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "psogTzSvNgMOdFvO",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796630400000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "yS7sh2qWJwq1OZMZ",
+            "name_main": "BOOM Team Secret",
+            "name_short": "TSB"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "5VSCYi42SBp8cm1o",
+            "name_main": "Xipto Esports",
+            "name_short": "XIP"
+          }
+        ],
+        "main_score": "0",
+        "guest_score": "2"
+      }
+    },
+    {
+      "unique_id": "4RfNlqzViuOWFTnF",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796630400000,
+      "match_status": 3,
+      "match_num_type": 1,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "RwLLk3YUka34mcnV",
+            "name_main": "Gen.G Esports",
+            "name_short": "GEN"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "1dcrEchr3gawICgu",
+            "name_main": "Leviatán",
+            "name_short": "LEV"
+          }
+        ],
+        "main_score": "0",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "Cpvm6qdBYokQxqwB",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796634000000,
+      "match_status": 3,
+      "match_num_type": 1,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "S594hqSJBYBGbfEE",
+            "name_main": "JDG电子竞技俱乐部",
+            "name_short": "JDG"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "f9evIvOaEpLosAGm",
+            "name_main": "AG电子竞技俱乐部",
+            "name_short": "AG"
+          }
+        ],
+        "main_score": "0",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "8SxwpYUISgKrU4td",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796637600000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "2aOysZ1QaktiQEeF",
+            "name_main": "GODX",
+            "name_short": "GOD"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "iKBGtEihcxpFT9Oy",
+            "name_main": "Oasis Gaming",
+            "name_short": "OAS"
+          }
+        ],
+        "main_score": "0",
+        "guest_score": "2"
+      }
+    },
+    {
+      "unique_id": "aqgkVjiN5rckGHH9",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796637600000,
+      "match_status": 3,
+      "match_num_type": 1,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "S594hqSJBYBGbfEE",
+            "name_main": "JDG电子竞技俱乐部",
+            "name_short": "JDG"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "f9evIvOaEpLosAGm",
+            "name_main": "AG电子竞技俱乐部",
+            "name_short": "AG"
+          }
+        ],
+        "main_score": "0",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "TzpLfZ2icaB5ni8L",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796641200000,
+      "match_status": 3,
+      "match_num_type": 1,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "RwLLk3YUka34mcnV",
+            "name_main": "Gen.G Esports",
+            "name_short": "GEN"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "f9evIvOaEpLosAGm",
+            "name_main": "AG电子竞技俱乐部",
+            "name_short": "AG"
+          }
+        ],
+        "main_score": "1",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "7Y5UuzAxEwf1hC7y",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796644800000,
+      "match_status": 3,
+      "match_num_type": 1,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "RwLLk3YUka34mcnV",
+            "name_main": "Gen.G Esports",
+            "name_short": "GEN"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "1dcrEchr3gawICgu",
+            "name_main": "Leviatán",
+            "name_short": "LEV"
+          }
+        ],
+        "main_score": "0",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "ISHD2vRQF6tKIosL",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796656800000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "zpJgmEUwnjh3ET5E",
+        "display_name": ""
+      },
+      "level": "C",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "wVqAq1CQzMygso6l",
+            "name_main": "Zyne Esports",
+            "name_short": "ZYN"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "eRHZLCGDyJrOKoGo",
+            "name_main": "GHOSTS",
+            "name_short": "GOS"
+          }
+        ],
+        "main_score": "0",
+        "guest_score": "2"
+      }
+    },
+    {
+      "unique_id": "a2HhgwCyuArLJawU",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796665200000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "zpJgmEUwnjh3ET5E",
+        "display_name": ""
+      },
+      "level": "C",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "ya1FNFDAvkkOVzf7",
+            "name_main": "Snake Team",
+            "name_short": "SNK"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "SFFY8x69ET1K2GNS",
+            "name_main": "Dark Passage",
+            "name_short": "DP"
+          }
+        ],
+        "main_score": "2",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "1nD1Qypd2m6OkD3K",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796666400000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "hBk371U4taKwDJ6G",
+        "display_name": ""
+      },
+      "level": "C",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "9TDxKtGZzcShtYzS",
+            "name_main": "Gesichtenhausen",
+            "name_short": "GSH"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "PFdmg3micQgTmKgm",
+            "name_main": "FRG",
+            "name_short": "FRG"
+          }
+        ],
+        "main_score": "2",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "YeYPiMlVApWqOMgY",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796666400000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "hBk371U4taKwDJ6G",
+        "display_name": ""
+      },
+      "level": "C",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "bZdDUDT7kQ7C6wpQ",
+            "name_main": "Eintracht Frankfurt Team Vision",
+            "name_short": "SGE"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "GUKtypu9L5eBfnvm",
+            "name_main": "HooK Esport",
+            "name_short": "HOOK"
+          }
+        ],
+        "main_score": "2",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "SJrP5uSrF4FU2Qmp",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796666400000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "y49IlGbH2YYyIM17",
+        "display_name": ""
+      },
+      "level": "C",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "ozpgCFiHRCkHVTvA",
+            "name_main": "SSE",
+            "name_short": "SSE"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "66Vj6HEyAIv7wdkJ",
+            "name_main": "Questionmarks",
+            "name_short": "QM"
+          }
+        ],
+        "main_score": "1",
+        "guest_score": "2"
+      }
+    },
+    {
+      "unique_id": "6KMrzGrLJd8Sr7kp",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796709600000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "t45Ft2tlhgvISlG1",
+            "name_main": "Fancy United Esports",
+            "name_short": "FCY"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "Sj8HAGCjjtSSWkBf",
+            "name_main": "M&M",
+            "name_short": "M&M"
+          }
+        ],
+        "main_score": "2",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "jL49VUTpWZdHd2SU",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796716800000,
+      "match_status": 3,
+      "match_num_type": 1,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "1cy7LHdvCn6CK4kC",
+            "name_main": "Team Vitality",
+            "name_short": "VIT"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "RwLLk3YUka34mcnV",
+            "name_main": "Gen.G Esports",
+            "name_short": "GEN"
+          }
+        ],
+        "main_score": "1",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "yogq1CnSrRQngKuG",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796720400000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "koTdGRJB86He394P",
+            "name_main": "Jade Lions",
+            "name_short": "JL"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "byFqfVNOi1DGriqW",
+            "name_main": "Sharper Esports",
+            "name_short": "SPE"
+          }
+        ],
+        "main_score": "2",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "k41vKKWCe4Nag8Uq",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796720400000,
+      "match_status": 3,
+      "match_num_type": 1,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "oGJeZMVL7VeCbo5q",
+            "name_main": "TE溯电子竞技俱乐部",
+            "name_short": "TE"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "RwLLk3YUka34mcnV",
+            "name_main": "Gen.G Esports",
+            "name_short": "GEN"
+          }
+        ],
+        "main_score": "0",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "bjqbfSyKMhOZ7OcN",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796724000000,
+      "match_status": 3,
+      "match_num_type": 1,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "oGJeZMVL7VeCbo5q",
+            "name_main": "TE溯电子竞技俱乐部",
+            "name_short": "TE"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "S594hqSJBYBGbfEE",
+            "name_main": "JDG电子竞技俱乐部",
+            "name_short": "JDG"
+          }
+        ],
+        "main_score": "0",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "hSHrkW3Fu5N6EFlA",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796727600000,
+      "match_status": 3,
+      "match_num_type": 1,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "1cy7LHdvCn6CK4kC",
+            "name_main": "Team Vitality",
+            "name_short": "VIT"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "S594hqSJBYBGbfEE",
+            "name_main": "JDG电子竞技俱乐部",
+            "name_short": "JDG"
+          }
+        ],
+        "main_score": "1",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "DnfctwvQlDoSvKEk",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796731200000,
+      "match_status": 3,
+      "match_num_type": 1,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "1cy7LHdvCn6CK4kC",
+            "name_main": "Team Vitality",
+            "name_short": "VIT"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "S594hqSJBYBGbfEE",
+            "name_main": "JDG电子竞技俱乐部",
+            "name_short": "JDG"
+          }
+        ],
+        "main_score": "1",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "wTmduKJJlqlygb33",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796731800000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "5VSCYi42SBp8cm1o",
+            "name_main": "Xipto Esports",
+            "name_short": "XIP"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "iKBGtEihcxpFT9Oy",
+            "name_main": "Oasis Gaming",
+            "name_short": "OAS"
+          }
+        ],
+        "main_score": "2",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "UP9qAh1U1SB4nt2r",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796752800000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "hBk371U4taKwDJ6G",
+        "display_name": ""
+      },
+      "level": "C",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "UUhHPJiY4npmsig4",
+            "name_main": "CGN Esports",
+            "name_short": "CGN"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "T4ylU628DfGcc2cf",
+            "name_main": "Enisorail",
+            "name_short": "ENS"
+          }
+        ],
+        "main_score": "2",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "CW6NC8672Qf19xZv",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796752800000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "hBk371U4taKwDJ6G",
+        "display_name": ""
+      },
+      "level": "C",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "9TDxKtGZzcShtYzS",
+            "name_main": "Gesichtenhausen",
+            "name_short": "GSH"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "bZdDUDT7kQ7C6wpQ",
+            "name_main": "Eintracht Frankfurt Team Vision",
+            "name_short": "SGE"
+          }
+        ],
+        "main_score": "2",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "VZWRSSvfq61S7j42",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796796000000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "t45Ft2tlhgvISlG1",
+            "name_main": "Fancy United Esports",
+            "name_short": "FCY"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "koTdGRJB86He394P",
+            "name_main": "Jade Lions",
+            "name_short": "JL"
+          }
+        ],
+        "main_score": "2",
+        "guest_score": "1"
+      }
+    },
+    {
+      "unique_id": "pxMy39CEL5xQ7ON5",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796808600000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "yS7sh2qWJwq1OZMZ",
+            "name_main": "BOOM Team Secret",
+            "name_short": "TSB"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "2aOysZ1QaktiQEeF",
+            "name_main": "GODX",
+            "name_short": "GOD"
+          }
+        ],
+        "main_score": "0",
+        "guest_score": "2"
+      }
+    },
+    {
+      "unique_id": "GeCAMzvfvfJ2YkNw",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796815500000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "Sj8HAGCjjtSSWkBf",
+            "name_main": "M&M",
+            "name_short": "M&M"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "byFqfVNOi1DGriqW",
+            "name_main": "Sharper Esports",
+            "name_short": "SPE"
+          }
+        ],
+        "main_score": "1",
+        "guest_score": "2"
+      }
+    },
+    {
+      "unique_id": "rlaTiz3lkLw9LUR8",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796839200000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "hBk371U4taKwDJ6G",
+        "display_name": ""
+      },
+      "level": "C",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "T4ylU628DfGcc2cf",
+            "name_main": "Enisorail",
+            "name_short": "ENS"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "9TDxKtGZzcShtYzS",
+            "name_main": "Gesichtenhausen",
+            "name_short": "GSH"
+          }
+        ],
+        "main_score": "1",
+        "guest_score": "2"
+      }
+    },
+    {
+      "unique_id": "y2SNJJJmRwwrlTg7",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796889600000,
+      "match_status": 3,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "koTdGRJB86He394P",
+            "name_main": "Jade Lions",
+            "name_short": "JL"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "2aOysZ1QaktiQEeF",
+            "name_main": "GODX",
+            "name_short": "GOD"
+          }
+        ],
+        "main_score": "1",
+        "guest_score": "2"
+      }
+    },
+    {
+      "unique_id": "eg2ZeBsRWYIldpSh",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796893200000,
+      "match_status": 3,
+      "match_num_type": 5,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "1dcrEchr3gawICgu",
+            "name_main": "Leviatán",
+            "name_short": "LEV"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "oGJeZMVL7VeCbo5q",
+            "name_main": "TE溯电子竞技俱乐部",
+            "name_short": "TE"
+          }
+        ],
+        "main_score": "3",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "Dd2DakjhQA3WEUaq",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796902500000,
+      "match_status": 2,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "iKBGtEihcxpFT9Oy",
+            "name_main": "Oasis Gaming",
+            "name_short": "OAS"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "byFqfVNOi1DGriqW",
+            "name_main": "Sharper Esports",
+            "name_short": "SPE"
+          }
+        ],
+        "main_score": "0",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "yxW7eYBbdmSMeSxk",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796925600000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "5Ss1jgpef747683W",
+            "name_main": "YFP",
+            "name_short": "YFP"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "gsVaNnjL3nFbmGWt",
+            "name_main": "G2 Esports",
+            "name_short": "G2"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "efugIFlLNoxLPDJ3",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796925600000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "HxkjQHJh4mC9GuS1",
+            "name_main": "LOUD",
+            "name_short": "LOUD"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "Eht7Jvbf3vaG5ugi",
+            "name_main": "Sentinels",
+            "name_short": "SEN"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "ZoTDHRDfVslr5yqx",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796925600000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "FubgsazIPnVJGH9P",
+            "name_main": "Shopify Rebellion Black",
+            "name_short": "SRB"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "mgun17auDGE97UBs",
+            "name_main": "100 Thieves",
+            "name_short": "100T"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "uS6QCNpSnJHSdcKC",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796936400000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "Z4adpFSuqGUHoFSn",
+            "name_main": "ENVY",
+            "name_short": "NV"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "YfvO6O1LfwI6D7Ic",
+            "name_main": "Fnatic",
+            "name_short": "FNC"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "ctFyOpT38xOBG9lh",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796936400000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "cfAviHGOJWxDtJsn",
+            "name_main": "ZETA DIVISION",
+            "name_short": "ZETA"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "Eht7Jvbf3vaG5ugi",
+            "name_main": "Sentinels",
+            "name_short": "SEN"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "Gc9smKwYVa5WjSCd",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796947200000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "ApibJApHhzchMkT3",
+            "name_main": "T1",
+            "name_short": "T1"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "gsVaNnjL3nFbmGWt",
+            "name_main": "G2 Esports",
+            "name_short": "G2"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "euzrJni8E7wxzxZ7",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796947200000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "5Ss1jgpef747683W",
+            "name_main": "YFP",
+            "name_short": "YFP"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "YfvO6O1LfwI6D7Ic",
+            "name_main": "Fnatic",
+            "name_short": "FNC"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "hWjrSeFQICp96dv4",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796947200000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "HxkjQHJh4mC9GuS1",
+            "name_main": "LOUD",
+            "name_short": "LOUD"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "mgun17auDGE97UBs",
+            "name_main": "100 Thieves",
+            "name_short": "100T"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "qjrAJLhgSWxPvnKs",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796958000000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "Z4adpFSuqGUHoFSn",
+            "name_main": "ENVY",
+            "name_short": "NV"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "ApibJApHhzchMkT3",
+            "name_main": "T1",
+            "name_short": "T1"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "uK1whnxWqzPvS5Bz",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796958000000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "FubgsazIPnVJGH9P",
+            "name_main": "Shopify Rebellion Black",
+            "name_short": "SRB"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "cfAviHGOJWxDtJsn",
+            "name_main": "ZETA DIVISION",
+            "name_short": "ZETA"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "WkSrozCMxtP3Up9S",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796961600000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "SQI4jNVLGE3EwppK",
+        "display_name": "太平洋启点赛 日本预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "YhMr8jcqQfixbjF2",
+            "name_main": "MURASH GAMING",
+            "name_short": "MRG"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "O4szUidjKwd66hYB",
+            "name_main": "QT DIG∞",
+            "name_short": "QTD"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "Rw6MbJjcAWNhhCgH",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796976000000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "SQI4jNVLGE3EwppK",
+        "display_name": "太平洋启点赛 日本预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": null,
+        "guest_camp": [
+          {
+            "participant_id": "FxYjF4SWnYk3azIu",
+            "name_main": "SCARZ",
+            "name_short": "SZ"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "VM6mlzLWFde9Hrqm",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796976000000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "5VSCYi42SBp8cm1o",
+            "name_main": "Xipto Esports",
+            "name_short": "XIP"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "t45Ft2tlhgvISlG1",
+            "name_main": "Fancy United Esports",
+            "name_short": "FCY"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "LM59jooDvkSKPgj3",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796979600000,
+      "match_status": 1,
+      "match_num_type": 5,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "f9evIvOaEpLosAGm",
+            "name_main": "AG电子竞技俱乐部",
+            "name_short": "AG"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "1cy7LHdvCn6CK4kC",
+            "name_main": "Team Vitality",
+            "name_short": "VIT"
+          }
+        ],
+        "main_score": "0",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "79TsxViViEsOZoa3",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1796983200000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": null,
+        "guest_camp": null,
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "MhccrrulJEs1IZkw",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797012000000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "YfvO6O1LfwI6D7Ic",
+            "name_main": "Fnatic",
+            "name_short": "FNC"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "gsVaNnjL3nFbmGWt",
+            "name_main": "G2 Esports",
+            "name_short": "G2"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "2Yho1UUjvQpCRObo",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797012000000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "Z4adpFSuqGUHoFSn",
+            "name_main": "ENVY",
+            "name_short": "NV"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "5Ss1jgpef747683W",
+            "name_main": "YFP",
+            "name_short": "YFP"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "DYEmxVt1ZHdaOk6R",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797012000000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "FubgsazIPnVJGH9P",
+            "name_main": "Shopify Rebellion Black",
+            "name_short": "SRB"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "HxkjQHJh4mC9GuS1",
+            "name_main": "LOUD",
+            "name_short": "LOUD"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "mQGIWf3MN6xizimQ",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797022800000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "ApibJApHhzchMkT3",
+            "name_main": "T1",
+            "name_short": "T1"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "YfvO6O1LfwI6D7Ic",
+            "name_main": "Fnatic",
+            "name_short": "FNC"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "NNbzxa7OKTfbMlPF",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797022800000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "mgun17auDGE97UBs",
+            "name_main": "100 Thieves",
+            "name_short": "100T"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "Eht7Jvbf3vaG5ugi",
+            "name_main": "Sentinels",
+            "name_short": "SEN"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "WooGChKr1ZSZWwR9",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797033600000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "Z4adpFSuqGUHoFSn",
+            "name_main": "ENVY",
+            "name_short": "NV"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "gsVaNnjL3nFbmGWt",
+            "name_main": "G2 Esports",
+            "name_short": "G2"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "YPyj3rS7ON72jglU",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797033600000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "cfAviHGOJWxDtJsn",
+            "name_main": "ZETA DIVISION",
+            "name_short": "ZETA"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "HxkjQHJh4mC9GuS1",
+            "name_main": "LOUD",
+            "name_short": "LOUD"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "PVeBDEEOixwhbTew",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797033600000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "FubgsazIPnVJGH9P",
+            "name_main": "Shopify Rebellion Black",
+            "name_short": "SRB"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "Eht7Jvbf3vaG5ugi",
+            "name_main": "Sentinels",
+            "name_short": "SEN"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "EnKNGMRidUqwDm9g",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797044400000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "ApibJApHhzchMkT3",
+            "name_main": "T1",
+            "name_short": "T1"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "5Ss1jgpef747683W",
+            "name_main": "YFP",
+            "name_short": "YFP"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "5z3JD3gJlONu57Qr",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797044400000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "cfAviHGOJWxDtJsn",
+            "name_main": "ZETA DIVISION",
+            "name_short": "ZETA"
+          }
+        ],
+        "guest_camp": [
+          {
+            "participant_id": "mgun17auDGE97UBs",
+            "name_main": "100 Thieves",
+            "name_short": "100T"
+          }
+        ],
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "Yv3Qt1xF8TnrznEl",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797051600000,
+      "match_status": 1,
+      "match_num_type": 5,
+      "tournament_info": {
+        "tournament_id": "SQI4jNVLGE3EwppK",
+        "display_name": "太平洋启点赛 日本预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": null,
+        "guest_camp": null,
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "hYrEgZ5oPHsC5AoQ",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797062400000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": null,
+        "guest_camp": null,
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "OksQIYh9NY6WIDNs",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797066000000,
+      "match_status": 1,
+      "match_num_type": 5,
+      "tournament_info": {
+        "tournament_id": "aJ2a9NTGusnpq6cm",
+        "display_name": "源能国际邀请赛 厦门"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": null,
+        "guest_camp": null,
+        "main_score": "0",
+        "guest_score": "0"
+      }
+    },
+    {
+      "unique_id": "oNqeJRUfBwiyz4EA",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797112800000,
+      "match_status": 1,
+      "match_num_type": 1,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": null,
+        "guest_camp": null,
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "dd6EYNjtNQefrtFl",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797116400000,
+      "match_status": 1,
+      "match_num_type": 1,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": null,
+        "guest_camp": null,
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "pJmWl9hSnMS3UYsx",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797120000000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": null,
+        "guest_camp": null,
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "2O3YlEvrCDzJ3By3",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797130800000,
+      "match_status": 1,
+      "match_num_type": 3,
+      "tournament_info": {
+        "tournament_id": "tNpmnUsV8xoH2UCS",
+        "display_name": ""
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": null,
+        "guest_camp": null,
+        "main_score": "",
+        "guest_score": ""
+      }
+    },
+    {
+      "unique_id": "aKuxmjJRJQgZ7z3W",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "match_start_time": 1797148800000,
+      "match_status": 1,
+      "match_num_type": 5,
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛"
+      },
+      "level": "A",
+      "is_can_view": true,
+      "versus_info": {
+        "main_camp": null,
+        "guest_camp": null,
+        "main_score": "",
+        "guest_score": ""
+      }
+    }
+  ]
+}

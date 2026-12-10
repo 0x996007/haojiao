@@ -2,6 +2,7 @@ import { ScrollView, StyleSheet, View } from 'react-native';
 import { ActivityIndicator, Button, Chip, Icon, Surface, Text, useTheme } from 'react-native-paper';
 import { router } from 'expo-router';
 import { dataErrorMessage } from '../data/errors';
+import { dateInShanghai, timeInShanghai } from '../data/domain';
 import type { Source } from '../data/contracts';
 
 export const menus = [
@@ -16,8 +17,8 @@ export function MainMenu({ active }: { active: string }) {
 export function SourceNotice({ source }: { source?: Source }) {
   const t = useTheme();
   return <View style={[styles.notice, { backgroundColor: t.colors.secondaryContainer }]}>
-    <Icon source="flask-outline" size={18} color={t.colors.onSecondaryContainer} />
-    <Text variant="labelMedium" style={{ flex: 1 }}>{source ? `${source.mode === 'sample' ? '合成演示 · 非实时数据' : '真实数据'} · ${source.label}` : '数据来源待加载'}{source ? '  ·  ' + source.snapshotId : ''}</Text>
+    <Icon source={source?.mode === 'live' ? 'cloud-check-outline' : 'flask-outline'} size={18} color={t.colors.onSecondaryContainer} />
+    <Text variant="labelMedium" style={{ flex: 1 }}>{source ? `${source.mode === 'sample' ? '合成演示 · 非实时数据' : '真实数据'} · ${source.label}` : '数据来源待加载'}{source ? source.mode === 'live' ? ` · ${dateInShanghai(source.updatedAt)} ${timeInShanghai(source.updatedAt)} UTC+8` : ' · ' + source.snapshotId : ''}</Text>
   </View>;
 }
 export function EmptyState({ title, message, action, onAction }: { title: string; message: string; action?: string; onAction?: () => void }) {

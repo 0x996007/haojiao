@@ -1,0 +1,109 @@
+[
+  {
+    "kind": "team",
+    "search": "Fnatic",
+    "total": 1,
+    "items": [
+      {
+        "id": "YfvO6O1LfwI6D7Ic",
+        "name": "Fnatic",
+        "subtitle": "FNC · EMEA赛区"
+      }
+    ],
+    "source": {
+      "mode": "live",
+      "label": "号角实时接口 · 手动刷新",
+      "updatedAt": "2026-12-10T12:26:07.778Z",
+      "snapshotId": "2026-12-10T12:26:07.778Z"
+    }
+  },
+  {
+    "kind": "player",
+    "search": "Boaster",
+    "total": 1,
+    "items": [
+      {
+        "id": "dlk9OyrEA7ABtJtM",
+        "name": "Boaster",
+        "subtitle": "Jake Howlett · 英国 · Gentle Mates"
+      }
+    ],
+    "source": {
+      "mode": "live",
+      "label": "号角实时接口 · 手动刷新",
+      "updatedAt": "2026-12-10T12:26:07.948Z",
+      "snapshotId": "2026-12-10T12:26:07.948Z"
+    }
+  },
+  {
+    "kind": "tournament",
+    "search": "2027",
+    "total": 66,
+    "items": [
+      {
+        "id": "IeSkJIbBkWkeI2aR",
+        "name": "2027 冠军巡回赛 全球冠军赛",
+        "subtitle": "全球（Global） · S"
+      },
+      {
+        "id": "IRsCx9mhSELoI6Nq",
+        "name": "2027 冠军巡回赛 美洲联赛 杯赛2",
+        "subtitle": "美洲赛区 · S"
+      },
+      {
+        "id": "IUSjQM7JugmzDY5y",
+        "name": "2027 冠军巡回赛 EMEA联赛 杯赛2",
+        "subtitle": "EMEA赛区 · S"
+      },
+      {
+        "id": "4UI6Ixm4MIumued2",
+        "name": "2027 冠军巡回赛 太平洋联赛 杯赛2",
+        "subtitle": "太平洋赛区 · S"
+      },
+      {
+        "id": "RYA8kwdaH3V5SPoD",
+        "name": "2027 冠军巡回赛 CN联赛 杯赛2",
+        "subtitle": "CN赛区 · S"
+      },
+      {
+        "id": "erUDl5kDqicF2OBT",
+        "name": "2027 电竞世界杯",
+        "subtitle": "全球（Global） · A"
+      }
+    ],
+    "source": {
+      "mode": "live",
+      "label": "号角实时接口 · 手动刷新",
+      "updatedAt": "2026-12-10T12:26:08.117Z",
+      "snapshotId": "2026-12-10T12:26:08.117Z"
+    }
+  },
+  {
+    "query": {
+      "date": "2026-12-10",
+      "region": "CN"
+    },
+    "total": 0,
+    "items": [],
+    "source": {
+      "mode": "live",
+      "label": "号角实时接口 · 手动刷新",
+      "updatedAt": "2026-12-10T12:26:08.204Z",
+      "snapshotId": "2026-12-10T12:26:08.204Z"
+    }
+  },
+  {
+    "query": {
+      "date": "2026-12-10",
+      "level": "S"
+    },
+    "total": 0,
+    "items": [],
+    "source": {
+      "mode": "live",
+      "label": "号角实时接口 · 手动刷新",
+      "updatedAt": "2026-12-10T12:26:08.322Z",
+      "snapshotId": "2026-12-10T12:26:08.322Z"
+    }
+  }
+]

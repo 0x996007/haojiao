@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-export const statusSchema = z.enum(['scheduled', 'live', 'completed', 'postponed', 'cancelled']);
+export const statusSchema = z.enum(['scheduled', 'live', 'completed', 'postponed', 'cancelled', 'unknown']);
 export const teamSchema = z.object({ id: z.string(), name: z.string(), shortName: z.string() });
 export const sourceSchema = z.object({
   mode: z.enum(['sample', 'live']), label: z.string(), updatedAt: z.iso.datetime(),
@@ -8,8 +8,8 @@ export const sourceSchema = z.object({
 });
 export const matchSchema = z.object({
   id: z.string(), tournamentId: z.string(), tournament: z.string(), stage: z.string(),
-  region: z.enum(['CN', 'Pacific', 'Americas', 'EMEA']), level: z.enum(['S', 'A', 'B', 'C']),
-  startsAt: z.iso.datetime(), bestOf: z.union([z.literal(1), z.literal(3), z.literal(5)]),
+  region: z.enum(['CN', 'Pacific', 'Americas', 'EMEA']).nullable(), level: z.enum(['S', 'A', 'B', 'C']).nullable(),
+  startsAt: z.iso.datetime(), bestOf: z.union([z.literal(1), z.literal(3), z.literal(5)]).nullable(),
   status: statusSchema, home: teamSchema.nullable(), away: teamSchema.nullable(),
   homeScore: z.number().int().nonnegative().nullable(), awayScore: z.number().int().nonnegative().nullable(),
 });
@@ -50,7 +50,7 @@ export const detailSchema = z.object({
 });
 export const dateSchema = z.iso.date();
 export const scheduleQuerySchema = z.object({
-  date: dateSchema.optional(), region: z.enum(['all', 'CN', 'Pacific', 'Americas', 'EMEA']).default('all'),
+  date: dateSchema.optional(), anchorDate: dateSchema.optional(), region: z.enum(['all', 'CN', 'Pacific', 'Americas', 'EMEA']).default('all'),
   level: z.enum(['all', 'S', 'A', 'B', 'C']).default('all'),
   status: z.enum(['all', 'scheduled', 'live', 'completed', 'postponed', 'cancelled']).default('all'),
   page: z.coerce.number().int().min(1).max(10000).default(1),

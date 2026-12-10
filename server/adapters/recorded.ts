@@ -18,7 +18,8 @@ const teamInput = z.object({ unique_id: id, name_main: id, name_short: text, ico
 const playerInput = z.object({ unique_id: id, career_id_name: id, real_name: text, nationality: text, position: text, icon: text,
   introduction: text, describe: text, is_retire: flag, is_inactive: flag, team_info: teamRef.nullable().optional(),
 });
-const tournamentInput = z.object({ unique_id: id, display_name: id, name_main: text, introduction: text, describe: text, icon: text,
+const hierarchy = { series_info: z.object({ series_name: text }).nullable().optional(), second_series_info: z.object({ series_name: text }).nullable().optional(), tournament_group_info: z.object({ name_main: text }).nullable().optional() };
+const tournamentInput = z.object({ ...hierarchy, unique_id: id, display_name: text, name_main: text, introduction: text, describe: text, icon: text,
   rules_introduction: text, operator: text, place: text, level: text, total_bonus: text,
   start_date: date, end_date: date, time_accuracy: code, operation_status: code,
   zone: z.object({ name: text }).nullable().optional(),
@@ -30,8 +31,8 @@ const score = z.union([z.string().regex(/^\d+$/).transform(Number), z.literal(''
   .pipe(z.number().int().nonnegative().max(Number.MAX_SAFE_INTEGER).nullable());
 const timestamp = z.number().int().min(1_000_000_000_000).max(8_640_000_000_000_000).nullable().optional()
   .transform(v => v == null ? null : new Date(v).toISOString());
-const matchInput = z.object({ match: z.object({ match_id: id,
-  tournament_info: z.object({ tournament_id: id, display_name: id }),
+const matchInput = z.object({ match: z.object({ ...hierarchy, match_id: id,
+  tournament_info: z.object({ tournament_id: id, display_name: text, name_main: text }),
   stage_info: z.object({ stage_name: text }).nullable().optional(), schedule_name: text,
   match_start_time: timestamp, match_status: code, match_num_type: code,
   versus_info: z.object({ main_camp: list(camp), guest_camp: list(camp), main_score: score, guest_score: score }),
@@ -67,7 +68,7 @@ export function adaptRecorded(kind: RecordedKind, payload: unknown): RecordedDet
     };
   } else if (kind === 'tournament') {
     const d = envelope(tournamentInput, payload);
-    result = { ...common, kind, id: d.unique_id, name: d.display_name, description: d.introduction ?? d.describe, iconPath: d.icon,
+    result = { ...common, kind, id: d.unique_id, name: d.display_name ?? ([d.name_main, d.series_info?.series_name ?? d.second_series_info?.series_name, d.tournament_group_info?.name_main].filter(Boolean).join(' ') || '赛事名称未提供'), description: d.introduction ?? d.describe, iconPath: d.icon,
       edition: d.name_main, organizer: d.operator, location: d.place, prize: d.total_bonus, rules: d.rules_introduction, levelLabel: d.level,
       regionLabel: d.zone?.name ?? null, startDate: d.start_date, endDate: d.end_date, statusCode: d.operation_status, timeAccuracyCode: d.time_accuracy,
       maps: d.maps.map(m => ({ id: m.map_id, name: (m.name_zh ?? m.name_en)!, iconPath: m.icon })),
@@ -83,7 +84,7 @@ export function adaptRecorded(kind: RecordedKind, payload: unknown): RecordedDet
     const home = d.versus_info.main_camp.map(t => ref('team', t.participant_id, t.name_main));
     const away = d.versus_info.guest_camp.map(t => ref('team', t.participant_id, t.name_main));
     result = { ...common, kind, id: d.match_id, name: `${home.map(t => t.name).join(' / ') || '待定'} vs ${away.map(t => t.name).join(' / ') || '待定'}`,
-      tournament: ref('tournament', d.tournament_info.tournament_id, d.tournament_info.display_name),
+      tournament: ref('tournament', d.tournament_info.tournament_id, d.tournament_info.display_name ?? ([d.tournament_info.name_main, d.series_info?.series_name ?? d.second_series_info?.series_name, d.tournament_group_info?.name_main].filter(Boolean).join(' ') || '赛事名称未提供')),
       stageName: d.stage_info?.stage_name ?? null, roundName: d.schedule_name, startsAt: d.match_start_time, statusCode: d.match_status, formatCode: d.match_num_type,
       home, away, homeScore: d.versus_info.main_score, awayScore: d.versus_info.guest_score, bpAvailable: d.map_bp?.available ?? null,
       veto: d.map_bp?.available ? d.map_bp.actions.map(v => ({ sequence: v.sequence, action: v.action, mapId: v.map_id, mapName: (v.map_name_zh ?? v.map_name_en)!, gameId: v.linked_game_id, operatorTeamId: v.operator_team_id })).sort((a, b) => a.sequence - b.sequence) : [],

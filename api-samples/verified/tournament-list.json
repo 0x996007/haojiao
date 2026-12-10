@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "data": {
+    "count": 824,
+    "list": [
+      {
+        "tournament_id": "IeSkJIbBkWkeI2aR",
+        "name": "2027",
+        "display_name": "",
+        "series_info": {
+          "series_id": "ZVDYkTwFSFrcOSDY",
+          "series_name": "冠军巡回赛",
+          "series_name_sub": "",
+          "series_name_en": "VALORANT Champions Tour ",
+          "series_name_en_sub": "VCT",
+          "series_icon": "/cms/20240912/1726130881087.png"
+        },
+        "tournament_group_info": {
+          "tournament_group_id": "jTrLW5GqzxTiWcxB",
+          "name_main": "全球冠军赛",
+          "name_sub": "全球冠军赛",
+          "icon": "/cms/20241127/1732690706639.jpg"
+        },
+        "level": "S",
+        "zone_name": "全球（Global）"
+      },
+      {
+        "tournament_id": "IRsCx9mhSELoI6Nq",
+        "name": "2027",
+        "display_name": "",
+        "series_info": {
+          "series_id": "ZVDYkTwFSFrcOSDY",
+          "series_name": "冠军巡回赛",
+          "series_name_sub": "",
+          "series_name_en": "VALORANT Champions Tour ",
+          "series_name_en_sub": "VCT",
+          "series_icon": "/cms/20240912/1726130881087.png"
+        },
+        "tournament_group_info": {
+          "tournament_group_id": "Oh9F6Y82j8wlxyYg",
+          "name_main": "美洲联赛 杯赛2",
+          "name_sub": "美洲 杯赛2",
+          "icon": "/cms/20261028/1793171241434.png"
+        },
+        "level": "S",
+        "zone_name": "美洲赛区"
+      },
+      {
+        "tournament_id": "IUSjQM7JugmzDY5y",
+        "name": "2027",
+        "display_name": "",
+        "series_info": {
+          "series_id": "ZVDYkTwFSFrcOSDY",
+          "series_name": "冠军巡回赛",
+          "series_name_sub": "",
+          "series_name_en": "VALORANT Champions Tour ",
+          "series_name_en_sub": "VCT",
+          "series_icon": "/cms/20240912/1726130881087.png"
+        },
+        "tournament_group_info": {
+          "tournament_group_id": "rBvQLwxESInqhzIO",
+          "name_main": "EMEA联赛 杯赛2",
+          "name_sub": "EMEA 杯赛2",
+          "icon": "/cms/20261208/1796722382618.png"
+        },
+        "level": "S",
+        "zone_name": "EMEA赛区"
+      },
+      {
+        "tournament_id": "4UI6Ixm4MIumued2",
+        "name": "2027",
+        "display_name": "",
+        "series_info": {
+          "series_id": "ZVDYkTwFSFrcOSDY",
+          "series_name": "冠军巡回赛",
+          "series_name_sub": "",
+          "series_name_en": "VALORANT Champions Tour ",
+          "series_name_en_sub": "VCT",
+          "series_icon": "/cms/20240912/1726130881087.png"
+        },
+        "tournament_group_info": {
+          "tournament_group_id": "fhqIDWMmWKf2tvZr",
+          "name_main": "太平洋联赛 杯赛2",
+          "name_sub": "太平洋 杯赛2",
+          "icon": "/cms/20261028/1793171405494.png"
+        },
+        "level": "S",
+        "zone_name": "太平洋赛区"
+      },
+      {
+        "tournament_id": "RYA8kwdaH3V5SPoD",
+        "name": "2027",
+        "display_name": "",
+        "series_info": {
+          "series_id": "ZVDYkTwFSFrcOSDY",
+          "series_name": "冠军巡回赛",
+          "series_name_sub": "",
+          "series_name_en": "VALORANT Champions Tour ",
+          "series_name_en_sub": "VCT",
+          "series_icon": "/cms/20240912/1726130881087.png"
+        },
+        "tournament_group_info": {
+          "tournament_group_id": "zdR7oDF7x9JKTN9R",
+          "name_main": "CN联赛 杯赛2",
+          "name_sub": "CN 杯赛2",
+          "icon": "/cms/20261028/1793171520001.png"
+        },
+        "level": "S",
+        "zone_name": "CN赛区"
+      },
+      {
+        "tournament_id": "erUDl5kDqicF2OBT",
+        "name": "2027",
+        "display_name": "",
+        "series_info": null,
+        "tournament_group_info": {
+          "tournament_group_id": "QIC1SQkcSupSWvz5",
+          "name_main": "电竞世界杯",
+          "name_sub": "电竞世界杯",
+          "icon": "/cms/20260225/1771989180261.png"
+        },
+        "level": "A",
+        "zone_name": "全球（Global）"
+      }
+    ]
+  }
+}

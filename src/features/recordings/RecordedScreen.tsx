@@ -1,3 +1,4 @@
+import { createContext, useContext } from 'react';
 import { RefreshControl, ScrollView, View } from 'react-native';
 import { Appbar, Avatar, Button, Chip, List, Switch, Text } from 'react-native-paper';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -8,11 +9,13 @@ import type { RecordedDetail, RecordedKind, RecordedRef } from '../../data/recor
 import { dateInShanghai, timeInShanghai } from '../../data/domain';
 import { usePreferences } from '../../state/preferences';
 
+const LiveContext = createContext(false);
 const labels: Record<RecordedKind, string> = { team: '战队', player: '选手', tournament: '赛事', match: '比赛' };
 const back = () => router.canGoBack() ? router.back() : router.replace('/');
 function RefRow({ reference }: { reference: RecordedRef }) {
-  return <List.Item title={reference.name} titleNumberOfLines={3} description={`${labels[reference.kind]} · ${reference.available ? '查看已录制详情' : '详情未录制'}`}
-    onPress={reference.available ? () => router.push(`/recordings/${reference.kind}/${reference.id}`) : undefined}
+  const live = useContext(LiveContext);
+  return <List.Item title={reference.name} titleNumberOfLines={3} description={`${labels[reference.kind]} · ${reference.available ? live ? '请求上游详情' : '查看已录制详情' : '详情未录制'}`}
+    onPress={reference.available ? () => router.push(live ? reference.kind === 'match' ? `/matches/${reference.id}` : `/entities/${reference.kind}/${reference.id}` : `/recordings/${reference.kind}/${reference.id}`) : undefined}
     right={reference.available ? p => <List.Icon {...p} icon="chevron-right" /> : undefined} />;
 }
 function Field({ label, value }: { label: string; value: string | number | null }) {
@@ -25,7 +28,7 @@ function Body({ detail: d, hidden }: { detail: RecordedDetail; hidden: boolean }
   </View>;
   if (d.kind === 'player') return <View style={styles.section}>
     <Field label="姓名" value={d.realName} /><Field label="国籍" value={d.country} /><Field label="位置" value={d.position} /><Field label="简介" value={d.description} />
-    <Text variant="titleMedium">录制时所属队伍</Text>{d.currentTeam ? <RefRow reference={d.currentTeam} /> : <Text>未提供所属队伍</Text>}
+    <Text variant="titleMedium">本次资料所属队伍</Text>{d.currentTeam ? <RefRow reference={d.currentTeam} /> : <Text>未提供所属队伍</Text>}
     <Text style={styles.muted}>当前关联不能用于推断历史比赛归属。</Text>
   </View>;
   if (d.kind === 'tournament') return <>
@@ -43,11 +46,11 @@ function Body({ detail: d, hidden }: { detail: RecordedDetail; hidden: boolean }
   return <>
     <View style={styles.section}><RefRow reference={d.tournament} /><Field label="阶段" value={d.stageName} /><Field label="轮次" value={d.roundName} />
       <Field label="开始时间 · 北京时间 UTC+8" value={d.startsAt ? `${dateInShanghai(d.startsAt)} ${timeInShanghai(d.startsAt)}` : null} />
-      <Text variant="titleMedium">对阵</Text>{teams.map((t, i) => <RefRow key={`${t.id}-${i}`} reference={t} />)}
-      <Text variant="headlineLarge" style={{ textAlign: 'center' }}>{hidden ? '比分已隐藏' : `${d.homeScore ?? '—'} : ${d.awayScore ?? '—'}`}</Text>
-      <Text style={styles.muted}>录制系列比分，不是单图回合比分；比赛状态与赛制待核验。</Text>
+      <Field label="比赛状态" value={({1:'未开始',2:'进行中',3:'已结束',4:'已延期',5:'已取消'} as Record<number,string>)[d.statusCode ?? 0] ?? '状态待确认'} /><Field label="赛制" value={d.formatCode && [1,3,5].includes(d.formatCode) ? `BO${d.formatCode}` : '赛制待确认'} /><Text variant="titleMedium">对阵</Text>{teams.map((t, i) => <RefRow key={`${t.id}-${i}`} reference={t} />)}
+      <Text variant="headlineLarge" style={{ textAlign: 'center' }}>{hidden ? '比分已隐藏' : [1,4,5].includes(d.statusCode ?? 0) ? 'VS' : `${d.homeScore ?? '—'} : ${d.awayScore ?? '—'}`}</Text>
+      <Text style={styles.muted}>系列比分，不是单图回合比分。</Text>
     </View>
-    <View style={styles.section}><Text variant="titleMedium">地图 BP · 录制快照</Text>
+    <View style={styles.section}><Text variant="titleMedium">地图 BP · 响应快照</Text>
       {hidden ? <Text>防剧透：BP与结果已隐藏。</Text> : d.bpAvailable && d.veto.length ? d.veto.map(v => <View key={v.sequence} style={{ gap: 4 }}>
         <Text>{v.sequence}. {v.action === 'REMAIN' ? '剩余地图' : v.action} · {v.mapName}</Text>
         <Text style={styles.muted}>{v.operatorTeamId ? teams.find(t => t.id === v.operatorTeamId)?.name ?? '操作队伍未录制' : '未指定操作队伍'}</Text>
@@ -55,32 +58,32 @@ function Body({ detail: d, hidden }: { detail: RecordedDetail; hidden: boolean }
     </View>
   </>;
 }
-export function RecordingIndexScreen() {
+export function RecordingIndexScreen({ live = false }: { live?: boolean }) {
   const query = useRecordingIndex();
-  return <SafeAreaView style={styles.page}><Appbar.Header statusBarHeight={0}><Appbar.BackAction onPress={back} /><Appbar.Content title="已录制真实详情" /></Appbar.Header>
+  return <LiveContext.Provider value={live}><SafeAreaView style={styles.page}><Appbar.Header statusBarHeight={0}><Appbar.BackAction onPress={back} /><Appbar.Content title={live ? "实时详情接口" : "已录制真实详情"} /></Appbar.Header>
     <ScrollView contentContainerStyle={styles.content} refreshControl={<RefreshControl refreshing={query.isRefetching} onRefresh={() => void query.refetch()} />}>
-      <Text style={styles.muted}>此处读取本地保存的真实接口响应，不请求实时上游。赛程和目录仍为合成演示，二者不混合补值。</Text>
+      <Text style={styles.muted}>{live ? '以下是已验证的四个接口入口，名称来自既有录制。打开详情才请求上游；不保证所有关联对象都有完整字段。赛程和目录仍为合成样例。' : '此处读取本地保存的真实接口响应，不请求实时上游。赛程和目录仍为合成演示，二者不混合补值。'}</Text>
       {query.isPending || query.isError || !query.data ? <QueryState loading={query.isPending} error={query.error} retry={() => void query.refetch()} /> : <>
         <Text>{query.data.source.label} · {query.data.source.capturedOn}</Text>
         {query.data.items.map(item => <View key={`${item.kind}:${item.id}`} style={styles.section}><RefRow reference={item} /></View>)}
         {!query.data.items.length && <EmptyState title="暂无录制详情" message="本地数据服务未提供可用记录。" />}
       </>}
-    </ScrollView></SafeAreaView>;
+    </ScrollView></SafeAreaView></LiveContext.Provider>;
 }
-export function RecordedScreen({ kind, id }: { kind: RecordedKind; id: string }) {
-  const query = useRecordedDetail(kind, id);
+export function RecordedScreen({ kind, id, live = false }: { kind: RecordedKind; id: string; live?: boolean }) {
+  const query = useRecordedDetail(kind, id, live);
   const { hideScores, setHideScores } = usePreferences();
   const d = query.data;
-  return <SafeAreaView style={styles.page}><Appbar.Header statusBarHeight={0}><Appbar.BackAction onPress={back} /><Appbar.Content title={`${labels[kind]} · 录制详情`} /><Appbar.Action icon="refresh" accessibilityLabel="刷新录制详情" onPress={() => void query.refetch()} /></Appbar.Header>
+  return <LiveContext.Provider value={live}><SafeAreaView style={styles.page}><Appbar.Header statusBarHeight={0}><Appbar.BackAction onPress={back} /><Appbar.Content title={`${labels[kind]} · ${live ? '实时详情' : '录制详情'}`} /><Appbar.Action icon="refresh" accessibilityLabel={live ? "刷新实时详情" : "刷新录制详情"} onPress={() => void query.refetch()} /></Appbar.Header>
     <ScrollView contentContainerStyle={styles.content} refreshControl={<RefreshControl refreshing={query.isRefetching} onRefresh={() => void query.refetch()} />}>
       {query.isPending || query.isError || !d ? <QueryState loading={query.isPending} error={query.error} retry={() => void query.refetch()} /> : <>
-        <View style={[styles.section, { backgroundColor: '#D0EBD9' }]}><Text variant="labelLarge">{d.source.label}</Text><Text>录制日期 {d.source.capturedOn} · 非实时，不轮询</Text>
+        <View style={[styles.section, { backgroundColor: '#D0EBD9' }]}><Text variant="labelLarge">{d.source.label}</Text><Text>{d.source.mode === 'live' ? `请求时间 ${dateInShanghai(d.source.receivedAt)} ${timeInShanghai(d.source.receivedAt)} UTC+8 · 手动刷新` : `录制日期 ${d.source.capturedOn} · 非实时，不轮询`}</Text>
           <View style={styles.row}><Avatar.Text size={48} label={d.name.slice(0, 2)} /><Text variant="headlineSmall" style={{ flex: 1 }}>{d.name}</Text></View><Text variant="bodySmall">图片源地址尚未核验，使用文字占位。</Text>
         </View>
         <View style={styles.between}><Text>防剧透</Text><Switch value={hideScores} onValueChange={setHideScores} accessibilityLabel="防剧透" /></View>
         <Body detail={d} hidden={hideScores} />
         <View style={styles.section}><Text variant="titleMedium">当前数据缺口</Text>{d.missing.map(message => <Text key={message} style={styles.muted}>{message}</Text>)}</View>
-        <Button onPress={() => router.push('/recordings')}>查看其他已录制详情</Button>
+        <Button onPress={() => router.push(live ? '/' : '/recordings')}>{live ? '返回真实赛程' : '查看其他已录制详情'}</Button>
       </>}
-    </ScrollView></SafeAreaView>;
+    </ScrollView></SafeAreaView></LiveContext.Provider>;
 }

@@ -13,7 +13,7 @@ import { EmptyState, MainMenu, QueryState, SourceNotice, styles } from '../../co
 import { MatchCard } from '../../components/MatchCard';
 
 export default function ScheduleScreen() {
-  const [day, setDay] = useState(SAMPLE_DAY);
+  const [day, setDay] = useState(dataMode === 'sample' ? SAMPLE_DAY : dateInShanghai(new Date().toISOString()));
   const [scope, setScope] = useState('day');
   const [filters, setFilters] = useState<Pick<ScheduleQuery, 'region' | 'level' | 'status'>>({ region: 'all', level: 'all', status: 'all' });
   const [draft, setDraft] = useState(filters);
@@ -23,22 +23,21 @@ export default function ScheduleScreen() {
   const [dateError, setDateError] = useState(false);
   const [page, setPage] = useState(1);
   const { hideScores, setHideScores } = usePreferences();
-  const query = useMemo(() => ({ ...filters, date: scope === 'day' ? day : undefined, page, pageSize: 3 }), [filters, scope, day, page]);
+  const query = useMemo(() => ({ ...filters, date: scope === 'day' ? day : undefined, ...(dataMode === 'bff' ? {anchorDate:day} : {}), page, pageSize: 3 }), [filters, scope, day, page]);
   const result = useSchedule(query);
   const days = Array.from({ length: 7 }, (_, i) => shiftDate(day, i - 3));
   const activeFilters = Object.values(filters).filter(v => v !== 'all').length;
   const changeDay = (value: string) => { setDay(value); setPage(1); };
   const header = <View style={{ gap: 18, paddingBottom: 16 }}>
     <SourceNotice source={result.data?.source} />
-    {dataMode === 'bff' && <Button mode="outlined" icon="database-check-outline" onPress={() => router.push('/recordings')}>已录制真实详情 · 非实时</Button>}
     <View><Text variant="labelLarge" style={{ color: '#285C45', letterSpacing: 2 }}>VALORANT / 赛事中心</Text>
       <Text variant="headlineLarge" style={{ fontWeight: '800', marginTop: 6 }}>每一场，都值得关注</Text>
       <Text style={[styles.muted, { marginTop: 6 }]}>赛程、对阵与数据，一站追踪。</Text></View>
     {!result.isError && result.data?.source.mode === 'sample' && <Card mode="contained" style={{ backgroundColor: '#D0EBD9' }} onPress={() => router.push('/entities/tournament/demo-invitational')}>
       <Card.Content style={{ gap: 8 }}><Text variant="labelMedium">精选赛事 · 演示专题</Text><Text variant="titleLarge" style={{ fontWeight: '700' }}>冬季邀请赛</Text><Text>12.09 — 12.11   /   A 级   /   中国赛区</Text><Text variant="labelMedium">查看赛事概览  ↗</Text></Card.Content>
     </Card>}
-    <SegmentedButtons value={scope} onValueChange={v => { setScope(v); setPage(1); }} buttons={[{ value: 'day', label: '每日赛程' }, { value: 'all', label: '完整赛程' }]} />
-    <View style={styles.between}><Text variant="titleMedium">{scope === 'day' ? day.replaceAll('-', '.') : '全部比赛'}</Text>
+    <SegmentedButtons value={scope} onValueChange={v => { setScope(v); setPage(1); }} buttons={[{ value: 'day', label: '每日赛程' }, { value: 'all', label: dataMode === 'bff' ? '本周赛程' : '完整赛程' }]} />
+    <View style={styles.between}><Text variant="titleMedium">{scope === 'day' ? day.replaceAll('-', '.') : dataMode === 'bff' ? '所选日期所在周' : '全部比赛'}</Text>
       <Button compact icon="calendar-month-outline" onPress={() => { setDateDraft(day); setDateError(false); setDateOpen(true); }}>选择日期</Button></View>
     {scope === 'day' && <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
       {days.map(d => <Chip key={d} selected={d === day} showSelectedCheck={false} onPress={() => changeDay(d)}>{d.slice(5).replace('-', '/')}</Chip>)}
@@ -63,12 +62,12 @@ export default function ScheduleScreen() {
       <Dialog visible={filterOpen} onDismiss={() => setFilterOpen(false)}><Dialog.Title>筛选比赛</Dialog.Title><Dialog.ScrollArea><ScrollView contentContainerStyle={{ paddingVertical: 12, gap: 12 }}>
         <Text variant="titleSmall">赛区</Text><View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>{Object.entries(regionLabels).map(([key, label]) => <Chip key={key} selected={draft.region === key} onPress={() => setDraft({ ...draft, region: key as ScheduleQuery['region'] })}>{label}</Chip>)}</View>
         <Text variant="titleSmall">赛事等级</Text><View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>{(['all', 'S', 'A', 'B', 'C'] as const).map(key => <Chip key={key} selected={draft.level === key} onPress={() => setDraft({ ...draft, level: key })}>{key === 'all' ? '全部' : key}</Chip>)}</View>
-        <Text variant="titleSmall">比赛状态</Text><View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>{Object.entries(statusLabels).map(([key, label]) => <Chip key={key} selected={draft.status === key} onPress={() => setDraft({ ...draft, status: key as ScheduleQuery['status'] })}>{label}</Chip>)}</View>
+        <Text variant="titleSmall">比赛状态</Text><View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>{Object.entries(statusLabels).filter(([key]) => key !== 'unknown').map(([key, label]) => <Chip key={key} selected={draft.status === key} onPress={() => setDraft({ ...draft, status: key as ScheduleQuery['status'] })}>{label}</Chip>)}</View>
       </ScrollView></Dialog.ScrollArea><Dialog.Actions><Button onPress={() => setDraft({ region: 'all', level: 'all', status: 'all' })}>重置</Button><Button onPress={() => setFilterOpen(false)}>取消</Button><Button onPress={() => { setFilters(draft); setPage(1); setFilterOpen(false); }}>应用</Button></Dialog.Actions></Dialog>
       <Dialog visible={dateOpen} onDismiss={() => setDateOpen(false)}><Dialog.Title>选择比赛日期</Dialog.Title><Dialog.Content>
         <TextInput mode="outlined" label="日期 YYYY-MM-DD" value={dateDraft} onChangeText={setDateDraft} error={dateError} autoCapitalize="none" />
         {dateError && <Text style={{ color: '#BA1A1A' }}>请输入有效日期，例如 2026-12-10</Text>}
-        <Button onPress={() => setDateDraft(dateInShanghai(new Date().toISOString()))}>回到今天</Button><Button onPress={() => setDateDraft(SAMPLE_DAY)}>样例日期 · 12月10日</Button>
+        <Button onPress={() => setDateDraft(dateInShanghai(new Date().toISOString()))}>回到今天</Button>{dataMode === 'sample' && <Button onPress={() => setDateDraft(SAMPLE_DAY)}>样例日期 · 12月10日</Button>}
       </Dialog.Content><Dialog.Actions><Button onPress={() => setDateOpen(false)}>取消</Button><Button onPress={() => { if (!dateSchema.safeParse(dateDraft).success) { setDateError(true); return; } changeDay(dateDraft); setScope('day'); setDateOpen(false); }}>完成</Button></Dialog.Actions></Dialog>
     </Portal>
   </SafeAreaView>;

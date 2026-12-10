@@ -1,3 +1,5 @@
+import { dataMode } from '../../data/repository';
+import LiveDirectoryScreen from './LiveDirectoryScreen';
 import { useMemo, useState } from 'react';
 import { FlatList, ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -11,7 +13,10 @@ import { usePreferences } from '../../state/preferences';
 import { EmptyState, MainMenu, QueryState, SourceNotice, styles } from '../../components/common';
 
 const config = { tournament: { menu: 'tournaments', title: '赛事', caption: '从赛区到决赛，追踪每一段征程' }, team: { menu: 'teams', title: '战队', caption: '认识队伍，发现赛场上的新力量' }, player: { menu: 'players', title: '选手', caption: '数据背后的名字，与他们的职业旅程' } };
-export default function DirectoryScreen({ kind }: { kind: EntityKind }) {
+export default function DirectoryScreen({kind}:{kind:EntityKind}) {
+ return dataMode === 'bff' ? <LiveDirectoryScreen key={kind} kind={kind}/> : <SampleDirectoryScreen key={kind} kind={kind}/>;
+}
+function SampleDirectoryScreen({ kind }: { kind: EntityKind }) {
   const [search, setSearch] = useState('');
   const [filters, setFilters] = useState(directoryQuerySchema.parse({}));
   const [draft, setDraft] = useState(filters);

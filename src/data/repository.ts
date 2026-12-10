@@ -12,7 +12,7 @@ export interface Repository {
   schedule(query: ScheduleQuery, signal?: AbortSignal): Promise<Schedule>;
   match(id: string, signal?: AbortSignal): Promise<MatchDetail>;
 }
-export const dataMode = process.env.EXPO_PUBLIC_DATA_MODE ?? 'sample';
+export const dataMode = process.env.EXPO_PUBLIC_DATA_MODE ?? 'bff';
 const baseUrl = process.env.EXPO_PUBLIC_BFF_URL?.replace(/\/$/, '');
 export const sampleRepository: Repository = {
   async directory(kind, input) { const q = directoryQuerySchema.parse(input); return directorySchema.parse({ ...filterDirectory(sampleSummaries, kind, q), source: sampleSource }); },

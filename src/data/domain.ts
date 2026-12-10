@@ -2,7 +2,7 @@ import type { Match, Metric, PlayerStats, ScheduleQuery } from './contracts';
 
 export const TIME_ZONE = 'Asia/Shanghai';
 export const regionLabels = { all: '全部赛区', CN: '中国', Pacific: '太平洋', Americas: '美洲', EMEA: 'EMEA' };
-export const statusLabels = { all: '全部状态', scheduled: '未开始', live: '进行中', completed: '已结束', postponed: '延期', cancelled: '取消' };
+export const statusLabels = { all: '全部状态', scheduled: '未开始', live: '进行中', completed: '已结束', postponed: '延期', cancelled: '取消', unknown: '状态待确认' };
 export function dateInShanghai(utc: string) {
   const parts = new Intl.DateTimeFormat('en-US', { timeZone: TIME_ZONE, year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date(utc));
   const part = (type: string) => parts.find(p => p.type === type)!.value;

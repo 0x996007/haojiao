@@ -1,0 +1,80 @@
+{
+  "code": 200,
+  "data": {
+    "count": 15018,
+    "list": [
+      {
+        "unique_id": "dlk9OyrEA7ABtJtM",
+        "real_name": "Jake Howlett",
+        "nationality": "英国",
+        "id_name": "Boaster",
+        "team_info": {
+          "team_id": "GDMPEBAAxfQwWZPl",
+          "team_name": "Gentle Mates",
+          "team_name_short": "M8",
+          "team_icon": "/cms/20241217/1734429155507.png"
+        }
+      },
+      {
+        "unique_id": "tsDM2wl1fqnE97Mj",
+        "real_name": "Emir Ali Beder",
+        "nationality": "土耳其",
+        "id_name": "Alfajer",
+        "team_info": {
+          "team_id": "GDMPEBAAxfQwWZPl",
+          "team_name": "Gentle Mates",
+          "team_name_short": "M8",
+          "team_icon": "/cms/20241217/1734429155507.png"
+        }
+      },
+      {
+        "unique_id": "T5FOv7TISD7dupbw",
+        "real_name": "Тимофей Хромов",
+        "nationality": "俄罗斯",
+        "id_name": "Chronicle",
+        "team_info": {
+          "team_id": "1cy7LHdvCn6CK4kC",
+          "team_name": "Team Vitality",
+          "team_name_short": "VIT",
+          "team_icon": "/cms/20240725/1721873689764.png"
+        }
+      },
+      {
+        "unique_id": "6gO9vIHf3jreLLis",
+        "real_name": "Jason Susanto",
+        "nationality": "印度尼西亚",
+        "id_name": "f0rsakeN",
+        "team_info": {
+          "team_id": "SQPi3PWPKJV2bhQG",
+          "team_name": "Paper Rex",
+          "team_name_short": "PRX",
+          "team_icon": "/cms/20230704/1688441391368.png"
+        }
+      },
+      {
+        "unique_id": "PTRBlGS91WpzuGYA",
+        "real_name": "王敬傑",
+        "nationality": "新加坡",
+        "id_name": "Jinggg",
+        "team_info": {
+          "team_id": "f9evIvOaEpLosAGm",
+          "team_name": "AG电子竞技俱乐部",
+          "team_name_short": "AG",
+          "team_icon": "/cms/20230630/1688104669295.jpg"
+        }
+      },
+      {
+        "unique_id": "x9v4pVTmxtZDuKyJ",
+        "real_name": "Аяз Ахметшин",
+        "nationality": "俄罗斯",
+        "id_name": "nAts",
+        "team_info": {
+          "team_id": "TQIYiwOhBPzCqPCF",
+          "team_name": "Team Liquid",
+          "team_name_short": "TL",
+          "team_icon": "/cms/20230606/1686046665132.jpg"
+        }
+      }
+    ]
+  }
+}

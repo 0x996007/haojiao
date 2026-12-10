@@ -5,11 +5,13 @@ export type RecordedKind = z.infer<typeof recordedKindSchema>;
 export const recordedSourceSchema = z.object({
   mode: z.literal('recorded'), label: z.string(), snapshotId: z.string(), capturedOn: z.iso.date(), endpoint: z.string(),
 });
+export const liveSourceSchema = z.object({ mode: z.literal('live'), label: z.string(), snapshotId: z.string(), receivedAt: z.iso.datetime(), endpoint: z.string() });
+export const coreSourceSchema = z.discriminatedUnion('mode', [recordedSourceSchema, liveSourceSchema]);
 export const recordedRefSchema = z.object({ kind: recordedKindSchema, id: z.string().min(1), name: z.string().min(1), available: z.boolean() });
 const text = z.string().nullable();
 const base = {
   id: z.string().min(1), name: z.string().min(1), description: text, iconPath: text,
-  source: recordedSourceSchema, missing: z.array(z.string()),
+  source: coreSourceSchema, missing: z.array(z.string()),
 };
 export const recordedTeamSchema = z.object({ ...base, kind: z.literal('team'), shortName: text, regionLabel: text, city: text,
   foundedOn: z.iso.date().nullable(), dissolvedOn: z.iso.date().nullable(), statusCode: z.number().int().nullable(),

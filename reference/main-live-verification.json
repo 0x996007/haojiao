@@ -1,0 +1,135 @@
+[
+  {
+    "route": "/v1/schedule",
+    "date": "2026-12-10",
+    "total": 4,
+    "source": {
+      "mode": "live",
+      "label": "号角实时接口 · 手动刷新",
+      "updatedAt": "2026-12-10T12:25:20.187Z",
+      "snapshotId": "2026-12-10T12:25:20.187Z"
+    },
+    "items": [
+      {
+        "id": "rlaTiz3lkLw9LUR8",
+        "name": "Enisorail vs Gesichtenhausen",
+        "homeScore": 1,
+        "awayScore": 2
+      },
+      {
+        "id": "y2SNJJJmRwwrlTg7",
+        "name": "Jade Lions vs GODX",
+        "homeScore": 1,
+        "awayScore": 2
+      },
+      {
+        "id": "eg2ZeBsRWYIldpSh",
+        "name": "Leviatán vs TE溯电子竞技俱乐部",
+        "homeScore": 3,
+        "awayScore": 0
+      },
+      {
+        "id": "Dd2DakjhQA3WEUaq",
+        "name": "Oasis Gaming vs Sharper Esports",
+        "homeScore": 0,
+        "awayScore": 1
+      }
+    ]
+  },
+  {
+    "kind": "match",
+    "id": "rlaTiz3lkLw9LUR8",
+    "name": "Enisorail vs Gesichtenhausen",
+    "source": {
+      "mode": "live",
+      "label": "实时请求 · 上游真实响应",
+      "snapshotId": "match:rlaTiz3lkLw9LUR8:2026-12-10T12:25:20.445Z",
+      "receivedAt": "2026-12-10T12:25:20.445Z",
+      "endpoint": "/api/v1/match/battle_detail"
+    }
+  },
+  {
+    "kind": "team",
+    "total": 3898,
+    "source": {
+      "mode": "live",
+      "label": "号角实时接口 · 手动刷新",
+      "updatedAt": "2026-12-10T12:25:20.652Z",
+      "snapshotId": "2026-12-10T12:25:20.652Z"
+    },
+    "first": {
+      "id": "YfvO6O1LfwI6D7Ic",
+      "name": "Fnatic",
+      "subtitle": "FNC · EMEA赛区"
+    },
+    "page2Overlap": 0
+  },
+  {
+    "kind": "team",
+    "id": "YfvO6O1LfwI6D7Ic",
+    "name": "Fnatic",
+    "source": {
+      "mode": "live",
+      "label": "实时请求 · 上游真实响应",
+      "snapshotId": "team:YfvO6O1LfwI6D7Ic:2026-12-10T12:25:20.920Z",
+      "receivedAt": "2026-12-10T12:25:20.920Z",
+      "endpoint": "/api/v1/team/base"
+    }
+  },
+  {
+    "kind": "player",
+    "total": 15018,
+    "source": {
+      "mode": "live",
+      "label": "号角实时接口 · 手动刷新",
+      "updatedAt": "2026-12-10T12:25:20.996Z",
+      "snapshotId": "2026-12-10T12:25:20.996Z"
+    },
+    "first": {
+      "id": "dlk9OyrEA7ABtJtM",
+      "name": "Boaster",
+      "subtitle": "Jake Howlett · 英国 · Gentle Mates"
+    },
+    "page2Overlap": 0
+  },
+  {
+    "kind": "player",
+    "id": "dlk9OyrEA7ABtJtM",
+    "name": "Boaster",
+    "source": {
+      "mode": "live",
+      "label": "实时请求 · 上游真实响应",
+      "snapshotId": "player:dlk9OyrEA7ABtJtM:2026-12-10T12:25:21.258Z",
+      "receivedAt": "2026-12-10T12:25:21.258Z",
+      "endpoint": "/api/v1/player/base"
+    }
+  },
+  {
+    "kind": "tournament",
+    "total": 824,
+    "source": {
+      "mode": "live",
+      "label": "号角实时接口 · 手动刷新",
+      "updatedAt": "2026-12-10T12:25:21.334Z",
+      "snapshotId": "2026-12-10T12:25:21.334Z"
+    },
+    "first": {
+      "id": "IeSkJIbBkWkeI2aR",
+      "name": "2027 冠军巡回赛 全球冠军赛",
+      "subtitle": "全球（Global） · S"
+    },
+    "page2Overlap": 0
+  },
+  {
+    "kind": "tournament",
+    "id": "IeSkJIbBkWkeI2aR",
+    "name": "2027 冠军巡回赛 全球冠军赛",
+    "source": {
+      "mode": "live",
+      "label": "实时请求 · 上游真实响应",
+      "snapshotId": "tournament:IeSkJIbBkWkeI2aR:2026-12-10T12:25:21.528Z",
+      "receivedAt": "2026-12-10T12:25:21.528Z",
+      "endpoint": "/api/v1/tournament/base"
+    }
+  }
+]

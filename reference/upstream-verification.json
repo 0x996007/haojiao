@@ -1,0 +1,93 @@
+{
+  "bundle": {
+    "homepage": "https://web.haojiao.cc/",
+    "bundle": "https://web.haojiao.cc/releases/20261210092839-2b2d534/js/app.a887d5d1dbbb5f8ff80c.js",
+    "bytes": 419784
+  },
+  "details": [
+    {
+      "kind": "team",
+      "id": "1dcrEchr3gawICgu",
+      "httpStatus": 200,
+      "contentType": "text/plain",
+      "receivedAt": "2026-12-10T12:00:48.901Z",
+      "businessCode": 200,
+      "adapterValid": true
+    },
+    {
+      "kind": "player",
+      "id": "rYivH2wSFKWYTIPj",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "receivedAt": "2026-12-10T12:00:49.001Z",
+      "businessCode": 200,
+      "adapterValid": true
+    },
+    {
+      "kind": "tournament",
+      "id": "aJ2a9NTGusnpq6cm",
+      "httpStatus": 200,
+      "contentType": "text/plain",
+      "receivedAt": "2026-12-10T12:00:49.102Z",
+      "businessCode": 200,
+      "adapterValid": true
+    },
+    {
+      "kind": "match",
+      "id": "y2SNJJJmRwwrlTg7",
+      "httpStatus": 200,
+      "contentType": "text/plain",
+      "receivedAt": "2026-12-10T12:00:49.186Z",
+      "businessCode": 200,
+      "adapterValid": true
+    }
+  ],
+  "schedule": [
+    {
+      "name": "schedule",
+      "path": "/api/v2/match/list_index",
+      "request": {
+        "game_id": "t2Ud5pOQlscKLbRC",
+        "zone_id": [],
+        "level": [],
+        "start_time": 1796572800000,
+        "end_time": 1797177599999,
+        "platform": "h5"
+      },
+      "httpStatus": 200,
+      "contentType": "text/plain",
+      "receivedAt": "2026-12-10T12:02:02.781Z",
+      "businessCode": 200
+    },
+    {
+      "name": "calendar",
+      "path": "/api/v1/match/match_calendar",
+      "request": {
+        "game_id": "t2Ud5pOQlscKLbRC",
+        "date": [
+          "2026-11",
+          "2026-12",
+          "2027-01"
+        ],
+        "platform": "h5"
+      },
+      "httpStatus": 200,
+      "contentType": "text/plain",
+      "receivedAt": "2026-12-10T12:02:02.868Z",
+      "businessCode": 200
+    }
+  ],
+  "observed": {
+    "matches": 69,
+    "returnedMonths": [
+      "2026-11",
+      "2026-12"
+    ],
+    "uniqueIds": 69
+  },
+  "limits": [
+    "One default, unfiltered 7-day list_index request; pagination and full list/list_visitor not verified.",
+    "Calendar requested three months; absent months/days must not be interpreted as verified zero.",
+    "Fixtures are schema-projected responses; raw fields not used here are omitted."
+  ]
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "kind": "team",
+    "id": "1dcrEchr3gawICgu",
+    "bffHttpStatus": 200,
+    "valid": true,
+    "source": {
+      "mode": "live",
+      "label": "实时请求 · 上游真实响应",
+      "snapshotId": "team:1dcrEchr3gawICgu:2026-12-10T12:07:48.563Z",
+      "receivedAt": "2026-12-10T12:07:48.563Z",
+      "endpoint": "/api/v1/team/base"
+    }
+  },
+  {
+    "kind": "player",
+    "id": "rYivH2wSFKWYTIPj",
+    "bffHttpStatus": 200,
+    "valid": true,
+    "source": {
+      "mode": "live",
+      "label": "实时请求 · 上游真实响应",
+      "snapshotId": "player:rYivH2wSFKWYTIPj:2026-12-10T12:07:48.674Z",
+      "receivedAt": "2026-12-10T12:07:48.674Z",
+      "endpoint": "/api/v1/player/base"
+    }
+  },
+  {
+    "kind": "tournament",
+    "id": "aJ2a9NTGusnpq6cm",
+    "bffHttpStatus": 200,
+    "valid": true,
+    "source": {
+      "mode": "live",
+      "label": "实时请求 · 上游真实响应",
+      "snapshotId": "tournament:aJ2a9NTGusnpq6cm:2026-12-10T12:07:48.776Z",
+      "receivedAt": "2026-12-10T12:07:48.776Z",
+      "endpoint": "/api/v1/tournament/base"
+    }
+  },
+  {
+    "kind": "match",
+    "id": "y2SNJJJmRwwrlTg7",
+    "bffHttpStatus": 200,
+    "valid": true,
+    "source": {
+      "mode": "live",
+      "label": "实时请求 · 上游真实响应",
+      "snapshotId": "match:y2SNJJJmRwwrlTg7:2026-12-10T12:07:48.876Z",
+      "receivedAt": "2026-12-10T12:07:48.876Z",
+      "endpoint": "/api/v1/match/battle_detail"
+    }
+  }
+]
