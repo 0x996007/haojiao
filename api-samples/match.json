@@ -1,0 +1,266 @@
+{
+  "code": 200,
+  "data": {
+    "radar_config": {
+      "max_acs": 300,
+      "min_acs": 0,
+      "max_kill": 1.5,
+      "min_kill": 0,
+      "max_assist": 0.5,
+      "min_assist": 0,
+      "max_adr": 240,
+      "min_adr": 0,
+      "max_hs": 55,
+      "min_hs": 0,
+      "max_fk": 0.4,
+      "min_fk": 0
+    },
+    "match": {
+      "match_id": "y2SNJJJmRwwrlTg7",
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "version": "",
+      "tournament_info": {
+        "tournament_id": "kHqFqBZv2hwv3K67",
+        "name_main": "2027",
+        "name_sub": "27",
+        "display_name": "太平洋启点赛 东南亚预选赛季后赛",
+        "display_name_sub": "",
+        "banner": null,
+        "h5_banner": null,
+        "icon": "/cms/20261106/1793944174166.png",
+        "level": "",
+        "supple_text": "东南亚季后赛 "
+      },
+      "series_info": {
+        "series_id": "ZVDYkTwFSFrcOSDY",
+        "series_name": "冠军巡回赛",
+        "series_name_sub": "",
+        "series_name_en": "VALORANT Champions Tour ",
+        "series_name_en_sub": "VCT",
+        "series_icon": "/cms/20240912/1726130881087.png"
+      },
+      "second_series_info": {
+        "series_id": "MDe1QzFOucnKexmp",
+        "series_name": "启点赛 预选赛",
+        "series_name_sub": "",
+        "series_name_en": "KickOff Qualifier",
+        "series_name_en_sub": "KO Qualifier",
+        "series_icon": "/cms/20261027/1793084063522.jpg"
+      },
+      "tournament_group_info": {
+        "tournament_group_id": "OvtqkEg2G8QcPwdi",
+        "name_main": "太平洋赛区启点赛 预选赛",
+        "name_sub": "太平洋启点赛 预选赛",
+        "icon": "/cms/20261210/1796897102015.png"
+      },
+      "participant_type": 1,
+      "stage_info": {
+        "stage_id": "Q4bwwsy5H1OhAWgS",
+        "stage_type": 2,
+        "stage_name": "淘汰赛"
+      },
+      "remark": "",
+      "schedule_name": "败者组 次轮",
+      "match_num_type": 3,
+      "match_start_time": 1796889600000,
+      "match_status": 2,
+      "links": [],
+      "versus_info": {
+        "main_camp": [
+          {
+            "participant_id": "koTdGRJB86He394P",
+            "participant_type": 1,
+            "name_main": "Jade Lions",
+            "name_short": "JL",
+            "icon": "/cms/20260521/1779331147636.png",
+            "zone_id": "if3H9K68Tgk36UtB",
+            "zone_name": "菲律宾 赛区",
+            "zone_icon": "/cms/20250812/1754989445640.png",
+            "bg_color": "",
+            "tag": "",
+            "tag_icon": "/cms/20250812/1754989445640.png",
+            "color": "",
+            "desc": ""
+          }
+        ],
+        "main_score": "1",
+        "guest_camp": [
+          {
+            "participant_id": "2aOysZ1QaktiQEeF",
+            "participant_type": 1,
+            "name_main": "GODX",
+            "name_short": "GOD",
+            "icon": "/cms/20261206/1796490777518.png",
+            "zone_id": "eUNsmyk7r7ypPwfK",
+            "zone_name": "泰国 赛区",
+            "zone_icon": "/cms/20250812/1754989478383.png",
+            "bg_color": "",
+            "tag": "",
+            "tag_icon": "/cms/20250812/1754989478383.png",
+            "color": "",
+            "desc": ""
+          }
+        ],
+        "guest_score": "1",
+        "is_main_win": 0
+      },
+      "is_show_schedule": true,
+      "is_close_player_contrast": false,
+      "map_bp": {
+        "available": true,
+        "actions": [
+          {
+            "sequence": 1,
+            "action": "BAN",
+            "bo": 0,
+            "map_id": "3lPcjZLcZRTxk7H9",
+            "map_name": "Summit",
+            "map_name_zh": "天枢云阙",
+            "map_name_en": "Summit",
+            "linked_game_id": "",
+            "operator_team_id": "2aOysZ1QaktiQEeF",
+            "operator_team_name": "GODX",
+            "attack_team_id": "",
+            "attack_team_name": "",
+            "defend_team_id": "",
+            "defend_team_name": ""
+          },
+          {
+            "sequence": 2,
+            "action": "BAN",
+            "bo": 0,
+            "map_id": "u1RwlenhwkahCnSR",
+            "map_name": "Abyss",
+            "map_name_zh": "幽邃地窟",
+            "map_name_en": "Abyss",
+            "linked_game_id": "",
+            "operator_team_id": "koTdGRJB86He394P",
+            "operator_team_name": "Jade Lions",
+            "attack_team_id": "",
+            "attack_team_name": "",
+            "defend_team_id": "",
+            "defend_team_name": ""
+          },
+          {
+            "sequence": 3,
+            "action": "PICK",
+            "bo": 1,
+            "map_id": "d3sIAlBYtJcgl1rW",
+            "map_name": "Haven",
+            "map_name_zh": "隐世修所",
+            "map_name_en": "Haven",
+            "linked_game_id": "lSpxrdwOxY2vW56i",
+            "operator_team_id": "2aOysZ1QaktiQEeF",
+            "operator_team_name": "GODX",
+            "attack_team_id": "koTdGRJB86He394P",
+            "attack_team_name": "Jade Lions",
+            "defend_team_id": "2aOysZ1QaktiQEeF",
+            "defend_team_name": "GODX"
+          },
+          {
+            "sequence": 4,
+            "action": "PICK",
+            "bo": 2,
+            "map_id": "iJpja4tQCiaWmPle",
+            "map_name": "Sunset",
+            "map_name_zh": "日落之城",
+            "map_name_en": "Sunset",
+            "linked_game_id": "LwVryLLiAVyCZbbb",
+            "operator_team_id": "koTdGRJB86He394P",
+            "operator_team_name": "Jade Lions",
+            "attack_team_id": "2aOysZ1QaktiQEeF",
+            "attack_team_name": "GODX",
+            "defend_team_id": "koTdGRJB86He394P",
+            "defend_team_name": "Jade Lions"
+          },
+          {
+            "sequence": 5,
+            "action": "BAN",
+            "bo": 0,
+            "map_id": "3UyFl6TtSmCAfz8L",
+            "map_name": "Corrode",
+            "map_name_zh": "盐海矿镇",
+            "map_name_en": "Corrode",
+            "linked_game_id": "",
+            "operator_team_id": "2aOysZ1QaktiQEeF",
+            "operator_team_name": "GODX",
+            "attack_team_id": "",
+            "attack_team_name": "",
+            "defend_team_id": "",
+            "defend_team_name": ""
+          },
+          {
+            "sequence": 6,
+            "action": "BAN",
+            "bo": 0,
+            "map_id": "YTuvLBS3zaJWbzKO",
+            "map_name": "Bind",
+            "map_name_zh": "源工重镇",
+            "map_name_en": "Bind",
+            "linked_game_id": "",
+            "operator_team_id": "koTdGRJB86He394P",
+            "operator_team_name": "Jade Lions",
+            "attack_team_id": "",
+            "attack_team_name": "",
+            "defend_team_id": "",
+            "defend_team_name": ""
+          },
+          {
+            "sequence": 7,
+            "action": "REMAIN",
+            "bo": 3,
+            "map_id": "CYcQSfWb3EEMiOcw",
+            "map_name": "Lotus",
+            "map_name_zh": "莲华古城",
+            "map_name_en": "Lotus",
+            "linked_game_id": "6rukh67SktQ1FRA7",
+            "operator_team_id": "",
+            "operator_team_name": "",
+            "attack_team_id": "",
+            "attack_team_name": "",
+            "defend_team_id": "",
+            "defend_team_name": ""
+          }
+        ]
+      }
+    },
+    "additional": {
+      "match_id": "",
+      "team_support": [
+        {
+          "team_id": "2aOysZ1QaktiQEeF",
+          "total_score": 14,
+          "manipulation_total_score": 0
+        },
+        {
+          "team_id": "koTdGRJB86He394P",
+          "total_score": 12,
+          "manipulation_total_score": 0
+        }
+      ],
+      "team_support_total": 26
+    },
+    "game": {
+      "unique_id": "t2Ud5pOQlscKLbRC",
+      "name_main": "无畏契约",
+      "name_sub": "VALORANT",
+      "name_short": "无畏契约",
+      "game_type": 3,
+      "tag": null,
+      "describe": "",
+      "introduction": "",
+      "icon": "/cms/20230213/1676268309015.jpg",
+      "banner": [
+        "/cms/20250208/1738980348349.png"
+      ],
+      "slogan": "",
+      "sort": 0,
+      "status": 2,
+      "creator": 77,
+      "modifier": 34,
+      "created_time": 1676268361078,
+      "updated_time": 1738980350707
+    },
+    "team_power": null
+  }
+}

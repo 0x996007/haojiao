@@ -1,0 +1,37 @@
+{
+  "code": 200,
+  "data": {
+    "unique_id": "rYivH2wSFKWYTIPj",
+    "real_name": "Roberto Lobos",
+    "real_name_en": "",
+    "icon": "/cms/20260925/1790343002308.png",
+    "banner": null,
+    "tag": null,
+    "describe": "",
+    "introduction": "",
+    "nationality": "智利",
+    "nationality_icon": "/wiki/flag/cl.png",
+    "birth": "2008-02-12",
+    "links": [],
+    "career_type": 1,
+    "position": "",
+    "role": "",
+    "is_inactive": false,
+    "is_sub": false,
+    "position_icon": "",
+    "career_id_name": "erde",
+    "career_relation": 1,
+    "career_status": 1,
+    "is_retire": false,
+    "is_show_prosettings": true,
+    "total_revenue": "",
+    "zone_id": "",
+    "career_start_date": "",
+    "team_info": {
+      "team_id": "1dcrEchr3gawICgu",
+      "team_name": "Leviatán",
+      "team_name_short": "LEV",
+      "team_icon": "/cms/20240516/1715851165670.png"
+    }
+  }
+}

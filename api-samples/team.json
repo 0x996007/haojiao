@@ -1,0 +1,58 @@
+{
+  "code": 200,
+  "data": {
+    "unique_id": "1dcrEchr3gawICgu",
+    "name_main": "Leviatán",
+    "name_sub": "Leviatán",
+    "name_short": "LEV",
+    "icon": "/cms/20240516/1715851165670.png",
+    "zone_name": "美洲赛区",
+    "describe": "Leviatán(前身为Leviatán Esports)是成立于2020年的阿根廷电子竞技组织。",
+    "introduction": "Leviatán（利维坦，曾用名Leviatán Esports 利维坦电竞）。该俱乐部由费尔南多·迪埃斯（Fernando “f10” Diez）创立，具体成立时间是2020年11月，是一家综合性电竞俱乐部。除了初始的《英雄联盟》项目，2021年11月该俱乐部拓展出《无畏契约》分部，签约了智利选手组建战队；此外，它还曾涉足《CS:GO》项目，目前旗下仍保有《英雄联盟》和《无畏契约》的现役战队。",
+    "previous_team_info": null,
+    "city": "阿根廷布宜诺斯艾利斯",
+    "links": [
+      {
+        "link_type": 3,
+        "platform": 1,
+        "url": "https://leviatan.gg/",
+        "desc": "官网",
+        "sort": 0
+      },
+      {
+        "link_type": 3,
+        "platform": 2,
+        "url": "https://space.bilibili.com/1864981435",
+        "desc": "LEVIATAN",
+        "sort": 0
+      }
+    ],
+    "earnings": "",
+    "zone_icon": "/cms/20250812/1754980221789.png",
+    "dismiss_date_str": "",
+    "establish_date_str": "2021-11-18",
+    "game_id": "t2Ud5pOQlscKLbRC",
+    "operate_status": 1,
+    "organization_info": {
+      "organization_id": "wZOcYD3m4ljRHcny",
+      "organization_name": "Leviatán",
+      "organization_name_short": "Leviatán",
+      "organization_icon": "/cms/20230216/1676534859636.png"
+    },
+    "game": {
+      "name_main": "无畏契约",
+      "name_sub": "VALORANT",
+      "name_short": "无畏契约",
+      "game_type": 3,
+      "tag": null,
+      "describe": "",
+      "introduction": "",
+      "icon": "/cms/20230213/1676268309015.jpg",
+      "banner": [
+        "/cms/20250208/1738980348349.png"
+      ],
+      "slogan": ""
+    },
+    "sponsors": []
+  }
+}

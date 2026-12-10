@@ -1,0 +1,881 @@
+{
+  "code": 200,
+  "data": {
+    "unique_id": "aJ2a9NTGusnpq6cm",
+    "name_main": "2026",
+    "name_sub": "26",
+    "display_name": "源能国际邀请赛 厦门",
+    "display_name_sub": "源能邀请赛",
+    "icon": "/cms/20251117/1763359205266.png",
+    "banner": [
+      "/cms/20261204/1796376467432.png"
+    ],
+    "h5_banner": [
+      "/cms/20261204/1796376458442.png"
+    ],
+    "game_id": "",
+    "supple_text": "厦门 ",
+    "series_id": "",
+    "zone_id": "",
+    "describe": "",
+    "introduction": "2026 无畏契约源能国际邀请赛是 VCT CN 2026 赛季“无畏巡回”的收官赛事，于 2026 年 12 月 6 日至 12 日在福建厦门举行，由无畏契约电竞官方主办。AG、JDG、TE 三支 VCT CN 队伍与 GEN、LEV、VIT 三支海外队伍受邀参赛。6 支队伍两两组成 3 支小队，先进行小组赛单循环 Bo5 对决，积分前 2 名小队（共 4 支队伍）晋级淘汰赛，12 月 12 日决出冠军。赛事同期举办玩家派对等线下活动。",
+    "rules_introduction": "● 小组赛\n    ○ 6支队伍两两组成3支小队：AGxLEV，JDGxGEN，TExVIT\n    ○ 3支小队进行单循环对决，全部为Bo5\n    ○ 每场对决打满5张地图，赢下3张地图的小队获得1个积分\n    ○ 积分前2名小队（共4支队伍）晋级淘汰赛\n    ○ 12月6日至8日每日16:00进行一场\n\n● 淘汰赛\n    ○ 4支队伍进行单败淘汰赛，全部为Bo5\n    ○ 12月10日17:00：积分第1名对阵第4名\n    ○ 12月11日17:00：积分第2名对阵第3名\n    ○ 12月12日17:00：总决赛\n\n场馆：福建厦门佰翔会展中心",
+    "champion_info": null,
+    "team_participant": [
+      {
+        "team_id": "f9evIvOaEpLosAGm",
+        "team_name": "AG电子竞技俱乐部",
+        "team_name_short": "AG",
+        "team_icon": "/cms/20230630/1688104669295.jpg",
+        "zone_icon": "/cms/20250812/1754980059186.png",
+        "is_virtually": false,
+        "is_edit_entry": true,
+        "initial_list": [
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "NePQnLljQrpfnOtO",
+              "person_name": "刘俊霆",
+              "person_name_en": "CHUN-TING Liu",
+              "person_icon": "/cms/20261126/1795679686541.png"
+            },
+            "career_info": {
+              "career_id": "wRcGIpEDIAkmZMW6",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "Spring",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "ZtxJhFVV6H3BiW86",
+              "person_name": "杨勇",
+              "person_name_en": "yong yang",
+              "person_icon": "/cms/20260123/1769147904029.png"
+            },
+            "career_info": {
+              "career_id": "KwG99cvtecDOZHZr",
+              "career_type": 1,
+              "position": "先锋",
+              "career_id_name": "Shr1mp",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "PTRBlGS91WpzuGYA",
+              "person_name": "Wang Jing Jie",
+              "person_name_en": "",
+              "person_icon": "/cms/20261126/1795679569301.png"
+            },
+            "career_info": {
+              "career_id": "zMlIvVbGbj76SsZ2",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "Jinggg",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "l29H4TKdnbB6UiKY",
+              "person_name": "黄志豪",
+              "person_name_en": "Huang Zhihao",
+              "person_icon": "/cms/20260123/1769147926742.png"
+            },
+            "career_info": {
+              "career_id": "hFjHe9KILUqRFoTh",
+              "career_type": 1,
+              "position": "决斗/控场",
+              "career_id_name": "K1ra",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "KFmt6w1137Wq5w5P",
+              "person_name": "Смирнов Роман（罗曼 斯米尔诺夫）",
+              "person_name_en": "Smirnov Roman",
+              "person_icon": "/cms/20260123/1769147613075.png"
+            },
+            "career_info": {
+              "career_id": "7cFiZqUW7NycW45e",
+              "career_type": 1,
+              "position": "决斗",
+              "career_id_name": "f4ngeer",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          }
+        ],
+        "sub_list": null,
+        "coach_list": null,
+        "associated_tournament_info": null,
+        "associated_series_info": null,
+        "associated_tournament_group_info": null,
+        "desc": "直邀"
+      },
+      {
+        "team_id": "S594hqSJBYBGbfEE",
+        "team_name": "JDG电子竞技俱乐部",
+        "team_name_short": "JDG",
+        "team_icon": "/cms/20230906/1693981193986.jpg",
+        "zone_icon": "/cms/20250812/1754980059186.png",
+        "is_virtually": false,
+        "is_edit_entry": true,
+        "initial_list": [
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "Z4bLunRsenQVZybI",
+              "person_name": "黃湧傑",
+              "person_name_en": "YUNG-CHIEH HUANG",
+              "person_icon": "/cms/20260330/1774856479095.png"
+            },
+            "career_info": {
+              "career_id": "FSxnDuf5vSWbPoli",
+              "career_type": 1,
+              "position": "哨卫",
+              "career_id_name": "Yuicaw",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "BneB7tjQT9uPEuPC",
+              "person_name": "張柏霖",
+              "person_name_en": "BoLin zhang",
+              "person_icon": "/cms/20260709/1783566631491.png"
+            },
+            "career_info": {
+              "career_id": "nDUFluMg3zIrwubH",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "BerLIN",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "DeSJ7Sy1BEP9Ybcy",
+              "person_name": "杨浩聪",
+              "person_name_en": "Ho Chung Yeung",
+              "person_icon": "/cms/20260330/1774856452380.png"
+            },
+            "career_info": {
+              "career_id": "hSGfZe4VcnE1SqQC",
+              "career_type": 1,
+              "position": "控场",
+              "career_id_name": "jkuro",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "7gaNyz9s3QdsqiKG",
+              "person_name": "牛哲",
+              "person_name_en": "Niu Zhe",
+              "person_icon": "/cms/20260330/1774856493217.png"
+            },
+            "career_info": {
+              "career_id": "degi5UBmvVnqzJqM",
+              "career_type": 1,
+              "position": "决斗",
+              "career_id_name": "zhe",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "IFOkddyLCAkTZF3A",
+              "person_name": "梁哲恺",
+              "person_name_en": "Liang Zhe Kai",
+              "person_icon": "/cms/20260402/1775124269716.png"
+            },
+            "career_info": {
+              "career_id": "DNgjyvdqLj31pHJu",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "glacier",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          }
+        ],
+        "sub_list": null,
+        "coach_list": null,
+        "associated_tournament_info": null,
+        "associated_series_info": null,
+        "associated_tournament_group_info": null,
+        "desc": "直邀"
+      },
+      {
+        "team_id": "oGJeZMVL7VeCbo5q",
+        "team_name": "TE溯电子竞技俱乐部",
+        "team_name_short": "TE",
+        "team_icon": "/cms/20260314/1773420451601.png",
+        "zone_icon": "/cms/20250812/1754980059186.png",
+        "is_virtually": false,
+        "is_edit_entry": true,
+        "initial_list": [
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "e9SBp4UPUSzSx9F6",
+              "person_name": "王森旭",
+              "person_name_en": "Wang Senxu",
+              "person_icon": "/cms/20260925/1790343419588.png"
+            },
+            "career_info": {
+              "career_id": "LQQQt899eiglkIsg",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "nobody",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "OkARoS17U86SnGbG",
+              "person_name": "万顺治",
+              "person_name_en": "Wan Shunzhi",
+              "person_icon": "/cms/20260925/1790343435438.png"
+            },
+            "career_info": {
+              "career_id": "eGiNLMpRSVWOU1xT",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "CHICHOO",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "P7FPVHZ5MRhtRCkp",
+              "person_name": "邵亦群",
+              "person_name_en": "YI-QUN SHAO",
+              "person_icon": "/cms/20260708/1783477824706.png"
+            },
+            "career_info": {
+              "career_id": "uaYcVfnP6KSIrLVe",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "Nicc",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "T4pVLdclSGhrQKU4",
+              "person_name": "卢智楠",
+              "person_name_en": "ZHINAN LU",
+              "person_icon": "/cms/20260402/1775124449989.png"
+            },
+            "career_info": {
+              "career_id": "6mgp2vCMRBIQSZtq",
+              "career_type": 1,
+              "position": "决斗",
+              "career_id_name": "Kai",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "q4ND9WS7wbxR3fWe",
+              "person_name": "Delbert Tanoto（陈韋全）",
+              "person_name_en": "Delbert Tanoto",
+              "person_icon": "/cms/20260402/1775124373481.png"
+            },
+            "career_info": {
+              "career_id": "5Eg4tYTpBARNBDrB",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "DeLb",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          }
+        ],
+        "sub_list": null,
+        "coach_list": null,
+        "associated_tournament_info": null,
+        "associated_series_info": null,
+        "associated_tournament_group_info": null,
+        "desc": "直邀"
+      },
+      {
+        "team_id": "RwLLk3YUka34mcnV",
+        "team_name": "Gen.G Esports",
+        "team_name_short": "GEN",
+        "team_icon": "/cms/20240801/1722502343584.png",
+        "zone_icon": "/cms/20250812/1754980185964.png",
+        "is_virtually": false,
+        "is_edit_entry": true,
+        "initial_list": [
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "sm52flAJAfHkpeq2",
+              "person_name": "김명관（金明冠）",
+              "person_name_en": "Kim Myeong-gwan",
+              "person_icon": "/cms/20250912/1757651425082.png"
+            },
+            "career_info": {
+              "career_id": "qU2qHw9ob5pG2fuE",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "MaKo",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "oWecns6yIC5wsQLb",
+              "person_name": "김나라（金讷罗）",
+              "person_name_en": "Kim Na-ra",
+              "person_icon": "/cms/20241122/1732266719316.png"
+            },
+            "career_info": {
+              "career_id": "tO7p1MMgH3PLQQKS",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "t3xture",
+              "career_status": 2
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "GVzMrb5FZfwfcjuw",
+              "person_name": "김원태（金元泰）",
+              "person_name_en": "Kim Won-tae",
+              "person_icon": "/cms/20241122/1732266735979.png"
+            },
+            "career_info": {
+              "career_id": "Q9akqeMBUeMS1kE8",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "Karon",
+              "career_status": 2
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "3jL84F9AwE2wizib",
+              "person_name": "이혁규（李赫奎）",
+              "person_name_en": "Lee Hyuk-Gyu",
+              "person_icon": "/cms/20260217/1771308592236.png"
+            },
+            "career_info": {
+              "career_id": "xakOLproQ142RPxS",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "Dambi",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "dmDJI1dONBwOmg3b",
+              "person_name": "오은혁（吴恩赫）",
+              "person_name_en": "Oh Eun-hyuk",
+              "person_icon": ""
+            },
+            "career_info": {
+              "career_id": "gl6r7a6TQ9urmft7",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "Ray",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          }
+        ],
+        "sub_list": null,
+        "coach_list": null,
+        "associated_tournament_info": null,
+        "associated_series_info": null,
+        "associated_tournament_group_info": null,
+        "desc": "直邀"
+      },
+      {
+        "team_id": "1dcrEchr3gawICgu",
+        "team_name": "Leviatán",
+        "team_name_short": "LEV",
+        "team_icon": "/cms/20240516/1715851165670.png",
+        "zone_icon": "/cms/20250812/1754980221789.png",
+        "is_virtually": false,
+        "is_edit_entry": true,
+        "initial_list": [
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "eBAhiRTSvTMCInux",
+              "person_name": "Rodrigo Bifulco Lombardi",
+              "person_name_en": "Rodrigo Lombardi",
+              "person_icon": "/cms/20251129/1764399809334.png"
+            },
+            "career_info": {
+              "career_id": "rYJvz2wFpYrIaNhS",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "spike",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "MF4CgfHFa3VedSL2",
+              "person_name": "Bruno Rodríguez Vitaliti",
+              "person_name_en": "Bruno Rodríguez ",
+              "person_icon": "/cms/20251129/1764399850855.png"
+            },
+            "career_info": {
+              "career_id": "MLgASrbhiOH4iYAT",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "Neon",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "WYKWWJ5bTZ95jrKV",
+              "person_name": "Jose Guilherme Oliveira de Arruda",
+              "person_name_en": "Jose Oliveira de Arruda",
+              "person_icon": "/cms/20251129/1764399828192.png"
+            },
+            "career_info": {
+              "career_id": "SGHSPrIpiRmn2blf",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "blowz",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "sRVeRtmDk8c2H2TS",
+              "person_name": "Lucca Travaioli Bredariol",
+              "person_name_en": "",
+              "person_icon": "/cms/20260925/1790342950906.png"
+            },
+            "career_info": {
+              "career_id": "qAEPoP6EYS7FSK3c",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "Lukxo",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "rYivH2wSFKWYTIPj",
+              "person_name": "Roberto Lobos",
+              "person_name_en": "",
+              "person_icon": "/cms/20260925/1790343002308.png"
+            },
+            "career_info": {
+              "career_id": "tvsuYUWygscHhMlM",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "erde",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          }
+        ],
+        "sub_list": null,
+        "coach_list": null,
+        "associated_tournament_info": null,
+        "associated_series_info": null,
+        "associated_tournament_group_info": null,
+        "desc": "直邀"
+      },
+      {
+        "team_id": "1cy7LHdvCn6CK4kC",
+        "team_name": "Team Vitality",
+        "team_name_short": "VIT",
+        "team_icon": "/cms/20240725/1721873689764.png",
+        "zone_icon": "/cms/20250812/1754980254408.png",
+        "is_virtually": false,
+        "is_edit_entry": true,
+        "initial_list": [
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "gSP2WmKOMPD9wb26",
+              "person_name": "Alexander Tepchhatraridhi Mor",
+              "person_name_en": "",
+              "person_icon": "/cms/20260925/1790341573339.png"
+            },
+            "career_info": {
+              "career_id": "faYvckBRWQ3LgJWE",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "jawgemo",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "T5FOv7TISD7dupbw",
+              "person_name": "Тимофей Хромов",
+              "person_name_en": "Timofey Khromov",
+              "person_icon": "/cms/20260926/1790426047487.png"
+            },
+            "career_info": {
+              "career_id": "DSI36fqqI1grEAxK",
+              "career_type": 1,
+              "position": "自由人",
+              "career_id_name": "Chronicle",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "qD9D7YZxwo1YgDQg",
+              "person_name": "Elias Olkkonen",
+              "person_name_en": "",
+              "person_icon": "/cms/20260926/1790426029050.png"
+            },
+            "career_info": {
+              "career_id": "6ae4hRSSQSCIY24b",
+              "career_type": 1,
+              "position": "先锋",
+              "career_id_name": "Jamppi",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "vWslHx8Ln2T4xr9u",
+              "person_name": "Dawid Święć",
+              "person_name_en": "Dawid Swiec",
+              "person_icon": "/cms/20260926/1790426079466.png"
+            },
+            "career_info": {
+              "career_id": "hiLCo8ZVutLLE38n",
+              "career_type": 1,
+              "position": "烟位",
+              "career_id_name": "PROFEK",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          },
+          {
+            "is_virtually": false,
+            "person_info": {
+              "person_id": "axIimZ19SOnvZWvK",
+              "person_name": "Ștefan Mîtcu",
+              "person_name_en": "",
+              "person_icon": "/cms/20260926/1790426095018.png"
+            },
+            "career_info": {
+              "career_id": "eWBbMvqZ8zMqVD9O",
+              "career_type": 1,
+              "position": "",
+              "career_id_name": "Sayonara",
+              "career_status": 1
+            },
+            "associated_tournament_info": null,
+            "associated_series_info": null,
+            "associated_tournament_group_info": null,
+            "desc": ""
+          }
+        ],
+        "sub_list": null,
+        "coach_list": null,
+        "associated_tournament_info": null,
+        "associated_series_info": null,
+        "associated_tournament_group_info": null,
+        "desc": "直邀"
+      },
+      {
+        "team_id": "zK6cZZFQ6Gv2m1LP",
+        "team_name": "JDG × GEN",
+        "team_name_short": "JDG × GEN",
+        "team_icon": "/cms/20261127/1795748028474.png",
+        "zone_icon": "",
+        "is_virtually": false,
+        "is_edit_entry": false,
+        "initial_list": null,
+        "sub_list": null,
+        "coach_list": null,
+        "associated_tournament_info": null,
+        "associated_series_info": null,
+        "associated_tournament_group_info": null,
+        "desc": "合作小组"
+      },
+      {
+        "team_id": "cPuZugofbqrQ8r8r",
+        "team_name": "TE × VIT",
+        "team_name_short": "TE × VIT",
+        "team_icon": "/cms/20261127/1795747980608.png",
+        "zone_icon": "",
+        "is_virtually": false,
+        "is_edit_entry": false,
+        "initial_list": null,
+        "sub_list": null,
+        "coach_list": null,
+        "associated_tournament_info": null,
+        "associated_series_info": null,
+        "associated_tournament_group_info": null,
+        "desc": "合作小组"
+      },
+      {
+        "team_id": "EYQdUufVTbbyMxWc",
+        "team_name": "AG × LEV",
+        "team_name_short": "AG × LEV",
+        "team_icon": "/cms/20261127/1795747915219.png",
+        "zone_icon": "",
+        "is_virtually": false,
+        "is_edit_entry": false,
+        "initial_list": null,
+        "sub_list": null,
+        "coach_list": null,
+        "associated_tournament_info": null,
+        "associated_series_info": null,
+        "associated_tournament_group_info": null,
+        "desc": "合作小组"
+      }
+    ],
+    "person_participant": null,
+    "sponsor_list": [],
+    "game": {
+      "unique_id": "t2Ud5pOQlscKLbRC",
+      "name_main": "无畏契约",
+      "name_sub": "VALORANT",
+      "name_short": "无畏契约",
+      "game_type": 3,
+      "tag": null,
+      "describe": "",
+      "introduction": "",
+      "icon": "/cms/20230213/1676268309015.jpg",
+      "banner": [
+        "/cms/20250208/1738980348349.png"
+      ],
+      "slogan": "",
+      "sort": 0
+    },
+    "series_info": null,
+    "second_series_info": {
+      "series_id": "JvGn8i5zRtzygs3D",
+      "series_name": "无畏契约官方授权赛事",
+      "series_name_sub": "VCT官方授权赛事",
+      "series_name_en": "VCT Partner Series",
+      "series_name_en_sub": "VCT Partner Series",
+      "series_icon": "/cms/20250908/1757310919246.png"
+    },
+    "tournament_group_info": {
+      "tournament_group_id": "PGGMOC1kFGa6diIS",
+      "name_main": "源能国际邀请赛",
+      "name_sub": "国际邀请赛",
+      "icon": "/cms/20251117/1763359205266.png"
+    },
+    "zone": {
+      "unique_id": "oirDsCLDgMZRa5HM",
+      "name": "全球（Global）",
+      "icon": ""
+    },
+    "operation_status": 2,
+    "links": [
+      {
+        "link_type": 1,
+        "platform": 2,
+        "url": "https://www.bilibili.com/blackboard/live/live-activity-player.html?cid=22908869&quality=0",
+        "desc": "无畏契约赛事",
+        "sort": 0
+      }
+    ],
+    "maps": [
+      {
+        "map_id": "u1RwlenhwkahCnSR",
+        "name_zh": "幽邃地窟",
+        "name_en": "Abyss",
+        "icon": "/cms/20240613/1718259564729.png"
+      },
+      {
+        "map_id": "YTuvLBS3zaJWbzKO",
+        "name_zh": "源工重镇",
+        "name_en": "Bind",
+        "icon": "/cms/20230519/1684480252063.jpg"
+      },
+      {
+        "map_id": "3UyFl6TtSmCAfz8L",
+        "name_zh": "盐海矿镇",
+        "name_en": "Corrode",
+        "icon": "/cms/20250625/1750840107392.png"
+      },
+      {
+        "map_id": "d3sIAlBYtJcgl1rW",
+        "name_zh": "隐世修所",
+        "name_en": "Haven",
+        "icon": "/cms/20230519/1684479812495.jpg"
+      },
+      {
+        "map_id": "CYcQSfWb3EEMiOcw",
+        "name_zh": "莲华古城",
+        "name_en": "Lotus",
+        "icon": "/cms/20230519/1684480738821.jpg"
+      },
+      {
+        "map_id": "3lPcjZLcZRTxk7H9",
+        "name_zh": "天枢云阙",
+        "name_en": "Summit",
+        "icon": "/cms/20260629/1782705546485.png"
+      },
+      {
+        "map_id": "iJpja4tQCiaWmPle",
+        "name_zh": "日落之城",
+        "name_en": "Sunset",
+        "icon": "/cms/20230907/1694073875292.png"
+      }
+    ],
+    "show_module": 2,
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-12",
+    "version": " 13.11",
+    "operator": "腾竞体育",
+    "place": "中国厦门",
+    "level": "A",
+    "total_bonus": "",
+    "is_show_valorant_stat": true,
+    "time_accuracy": 3,
+    "is_predictive_activate": false,
+    "predictive_activate_desc": ""
+  }
+}
