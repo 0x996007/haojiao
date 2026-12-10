@@ -1,3 +1,4 @@
+import { theme } from '../../theme';
 import { useLiveSurface } from '../../components/use-live-surface';
 import { MatchScrollView } from '../../components/MatchViewport';
 import { RemoteAvatar } from '../../components/RemoteAvatar';
@@ -88,7 +89,7 @@ export function RecordedScreen({ kind, id, live = false }: { kind: RecordedKind;
   return <LiveContext.Provider value={live}><SafeAreaView style={styles.page}><Appbar.Header statusBarHeight={0}><Appbar.BackAction onPress={back} /><Appbar.Content title={`${labels[kind]} · ${live ? '实时详情' : '录制详情'}`} /><Appbar.Action icon="refresh" accessibilityLabel={live ? "刷新实时详情" : "刷新录制详情"} onPress={() => void query.refetch()} /></Appbar.Header>
     <MatchScrollView contentContainerStyle={styles.content} refreshControl={<RefreshControl refreshing={query.isRefetching} onRefresh={() => void query.refetch()} />}>
       {query.isPending || query.isError || !d ? <QueryState loading={query.isPending} error={query.error} retry={() => void query.refetch()} /> : <>
-        <View style={[styles.section, { backgroundColor: '#D0EBD9' }]}><Text variant="labelLarge">{d.source.label}</Text><Text>{d.source.mode === 'live' ? `请求时间 ${dateInShanghai(d.source.receivedAt)} ${timeInShanghai(d.source.receivedAt)} UTC+8` : `录制日期 ${d.source.capturedOn} · 非实时，不轮询`}</Text>
+        <View style={[styles.section, { backgroundColor: theme.colors.primaryContainer }]}><Text variant="labelLarge">{d.source.label}</Text><Text>{d.source.mode === 'live' ? `请求时间 ${dateInShanghai(d.source.receivedAt)} ${timeInShanghai(d.source.receivedAt)} UTC+8` : `录制日期 ${d.source.capturedOn} · 非实时，不轮询`}</Text>
           <View style={styles.row}><RemoteAvatar size={48} label={d.name} url={d.iconUrl} /><Text variant="headlineSmall" style={{ flex: 1 }}>{d.name}</Text></View>
         </View>
         <View style={styles.between}><Text>防剧透</Text><Switch value={hideScores} onValueChange={setHideScores} accessibilityLabel="防剧透" /></View>

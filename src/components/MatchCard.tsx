@@ -1,3 +1,4 @@
+import { theme } from '../theme';
 import { useLiveSurface } from './use-live-surface';
 import { useRecordedDetail } from '../data/recorded-repository';
 import { MeasuredMatchRow } from './MatchViewport';
@@ -27,10 +28,10 @@ function LiveCard({match,visible}:{match:Match;visible:boolean}) {
 }
 function MatchCardBody({ match, refreshFailed }: { match: Match; refreshFailed?: boolean }) {
   const { hideScores } = usePreferences();
-  return <Card mode="contained" style={{ backgroundColor: '#FFFFFF', marginBottom: 12 }} onPress={() => router.push(`/matches/${match.id}`)} accessibilityLabel={`${match.home?.name ?? '待定'} 对 ${match.away?.name ?? '待定'}，查看比赛`}>
+  return <Card mode="contained" style={{ backgroundColor: theme.colors.surface, marginBottom: 12 }} onPress={() => router.push(`/matches/${match.id}`)} accessibilityLabel={`${match.home?.name ?? '待定'} 对 ${match.away?.name ?? '待定'}，查看比赛`}>
     <Card.Content style={{ gap: 14 }}>
-      <View style={styles.between}><Text variant="labelMedium" style={{ color: '#536057', flex: 1 }}>{match.tournament}</Text>
-        <Chip compact textStyle={{ fontSize: 11 }} style={{ backgroundColor: match.status === 'live' ? '#D0EBD9' : '#F0F2ED' }}>{statusLabels[match.status]}</Chip></View>
+      <View style={styles.between}><Text variant="labelMedium" style={{ color: theme.colors.onSurfaceVariant, flex: 1 }}>{match.tournament}</Text>
+        <Chip compact textStyle={{ fontSize: 11 }} style={{ backgroundColor: match.status === 'live' ? theme.colors.primaryContainer : theme.colors.surfaceVariant }}>{statusLabels[match.status]}</Chip></View>
       <View style={styles.between}>
         <View style={{ flex: 1, alignItems: 'center', gap: 6 }}><RemoteAvatar size={38} url={match.home?.iconUrl} label={match.home?.shortName ?? '?'} /><Text numberOfLines={2} variant="titleSmall" style={{ textAlign: 'center' }}>{match.home?.name ?? '待定队伍'}</Text></View>
         <View style={{ alignItems: 'center', gap: 4 }}><Text variant="headlineSmall" style={{ fontWeight: '800' }}>{scoreText(match, hideScores)}</Text><Text variant="labelSmall" style={styles.muted}>{timeInShanghai(match.startsAt)} · {match.bestOf ? `BO${match.bestOf}` : '赛制待确认'}</Text></View>

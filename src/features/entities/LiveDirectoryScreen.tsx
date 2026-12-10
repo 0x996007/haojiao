@@ -1,3 +1,4 @@
+import { theme } from '../../theme';
 import { RemoteAvatar } from '../../components/RemoteAvatar';
 import type { LiveDirectoryFilters } from '../../data/live-contracts';
 import { dateInShanghai, regionLabels } from '../../data/domain';
@@ -60,7 +61,7 @@ export default function LiveDirectoryScreen({kind}:{kind:EntityKind}) {
       {filterRow('eventStatus','状态',[['1','未开始'],['2','进行中'],['3','已结束']])}
     </>}
    </View>}
-   renderItem={({item})=><Card style={{backgroundColor:'#FFFFFF'}} onPress={()=>router.push(`/entities/${kind}/${item.id}`)}><Card.Content><View style={styles.row}><RemoteAvatar size={44} url={item.iconUrl} label={item.name}/><View style={{flex:1}}><Text variant="titleMedium">{item.name}</Text><Text style={styles.muted}>{item.subtitle}</Text></View></View></Card.Content></Card>}
+   renderItem={({item})=><Card style={{backgroundColor:theme.colors.surface}} onPress={()=>router.push(`/entities/${kind}/${item.id}`)}><Card.Content><View style={styles.row}><RemoteAvatar size={44} url={item.iconUrl} label={item.name}/><View style={{flex:1}}><Text variant="titleMedium">{item.name}</Text><Text style={styles.muted}>{item.subtitle}</Text></View></View></Card.Content></Card>}
    ListEmptyComponent={q.isPending||q.isError?<QueryState loading={q.isPending} error={q.error} retry={()=>void q.refetch()}/>:<EmptyState title="暂无匹配资料" message="上游未返回匹配记录，请调整搜索。"/>}
    ListFooterComponent={q.data&&!q.isError?<View style={styles.between}><IconButton icon="chevron-left" accessibilityLabel="上一页" disabled={page===1} onPress={()=>setPage(p=>p-1)}/><Text>{page} / {Math.max(1,Math.ceil(q.data.total/q.data.pageSize))}</Text><IconButton icon="chevron-right" accessibilityLabel="下一页" disabled={!q.data.hasMore} onPress={()=>setPage(p=>p+1)}/></View>:undefined}/>
  </SafeAreaView>;

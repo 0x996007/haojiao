@@ -1,3 +1,4 @@
+import { theme } from '../../theme';
 import { RemoteAvatar } from '../../components/RemoteAvatar';
 import { CalendarMonth } from './CalendarMonth';
 import { useHotTournaments } from '../../data/live-repository';
@@ -42,10 +43,10 @@ export default function ScheduleScreen() {
   const changeDay = (value: string) => { setDay(value); setPage(1); };
   const header = <View style={{ gap: 18, paddingBottom: 16 }}>
     <SourceNotice source={result.data?.source} />
-    <View><Text variant="labelLarge" style={{ color: '#285C45', letterSpacing: 2 }}>VALORANT / 赛事中心</Text>
+    <View><Text variant="labelLarge" style={{ color: theme.colors.primary, letterSpacing: 2 }}>VALORANT / 赛事中心</Text>
       <Text variant="headlineLarge" style={{ fontWeight: '800', marginTop: 6 }}>每一场，都值得关注</Text>
       <Text style={[styles.muted, { marginTop: 6 }]}>赛程、对阵与数据，一站追踪。</Text></View>
-    {!result.isError && result.data?.source.mode === 'sample' && <Card mode="contained" style={{ backgroundColor: '#D0EBD9' }} onPress={() => router.push('/entities/tournament/demo-invitational')}>
+    {!result.isError && result.data?.source.mode === 'sample' && <Card mode="contained" style={{ backgroundColor: theme.colors.primaryContainer }} onPress={() => router.push('/entities/tournament/demo-invitational')}>
       <Card.Content style={{ gap: 8 }}><Text variant="labelMedium">精选赛事 · 演示专题</Text><Text variant="titleLarge" style={{ fontWeight: '700' }}>冬季邀请赛</Text><Text>12.09 — 12.11   /   A 级   /   中国赛区</Text><Text variant="labelMedium">查看赛事概览  ↗</Text></Card.Content>
     </Card>}
     {dataMode==='bff' && <View style={{gap:8}}><Text variant="titleMedium">热门赛事</Text>
@@ -68,7 +69,7 @@ export default function ScheduleScreen() {
     {result.isError && <QueryState loading={false} error={result.error} retry={() => void result.refetch()} />}
   </View>;
   return <SafeAreaView style={styles.page} edges={['top', 'bottom', 'left', 'right']}>
-    <Appbar.Header statusBarHeight={0} style={{ backgroundColor: '#F7F8F4' }}><Appbar.Content title="号角赛事" titleStyle={{ fontWeight: '800' }} /><Text variant="labelSmall">{dataMode === 'sample' ? '样例版' : 'BFF'}</Text><Appbar.Action icon="refresh" accessibilityLabel="刷新赛程" onPress={() => void result.refetch()} /></Appbar.Header>
+    <Appbar.Header statusBarHeight={0} style={{ backgroundColor: theme.colors.background }}><Appbar.Content title="号角赛事" titleStyle={{ fontWeight: '800' }} /><Text variant="labelSmall">{dataMode === 'sample' ? '样例版' : 'BFF'}</Text><Appbar.Action icon="refresh" accessibilityLabel="刷新赛程" onPress={() => void result.refetch()} /></Appbar.Header>
     <View><MainMenu active="schedule" /></View>
     <FlatList viewabilityConfig={viewabilityConfig} onViewableItemsChanged={onViewableItemsChanged} data={result.isError ? [] : result.data?.items ?? []} keyExtractor={item => item.id}
       contentContainerStyle={styles.content} ListHeaderComponent={header}
@@ -85,7 +86,7 @@ export default function ScheduleScreen() {
       <Dialog visible={dateOpen} onDismiss={() => setDateOpen(false)}><Dialog.Title>选择比赛日期</Dialog.Title><Dialog.ScrollArea><ScrollView contentContainerStyle={{paddingVertical:12,gap:8}}>
         {dateOpen&&dataMode==='bff'&&<CalendarMonth month={calendarMonth} onMonth={setCalendarMonth} selected={dateDraft} onSelect={d=>{setDateDraft(d);setDateError(false);}} filters={filters}/>}
         <TextInput mode="outlined" label="日期 YYYY-MM-DD" value={dateDraft} onChangeText={v=>{setDateDraft(v);if(dateSchema.safeParse(v).success)setCalendarMonth(v.slice(0,7));}} error={dateError} autoCapitalize="none" />
-        {dateError && <Text style={{ color: '#BA1A1A' }}>请输入有效日期，例如 2026-12-10</Text>}
+        {dateError && <Text style={{ color: theme.colors.error }}>请输入有效日期，例如 2026-12-10</Text>}
         <Button onPress={() => {const today=dateInShanghai(new Date().toISOString());setDateDraft(today);setCalendarMonth(today.slice(0,7));}}>回到今天</Button>{dataMode === 'sample' && <Button onPress={() => setDateDraft(SAMPLE_DAY)}>样例日期 · 12月10日</Button>}
       </ScrollView></Dialog.ScrollArea><Dialog.Actions><Button onPress={() => setDateOpen(false)}>取消</Button><Button onPress={() => { if (!dateSchema.safeParse(dateDraft).success) { setDateError(true); return; } changeDay(dateDraft); setScope('day'); setDateOpen(false); }}>完成</Button></Dialog.Actions></Dialog>
     </Portal>

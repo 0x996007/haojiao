@@ -1,3 +1,4 @@
+import { theme } from '../../theme';
 import { dataMode } from '../../data/repository';
 import LiveDirectoryScreen from './LiveDirectoryScreen';
 import { useMemo, useState } from 'react';
@@ -27,7 +28,7 @@ function SampleDirectoryScreen({ kind }: { kind: EntityKind }) {
   const { hideScores } = usePreferences();
   const title = config[kind];
   const choices = (field: keyof DirectoryQuery, options: [string, string][]) => <View style={{ gap: 8, flexDirection: 'row', flexWrap: 'wrap' }}>{options.map(([key, label]) => <Chip key={key} selected={draft[field] === key} onPress={() => setDraft({ ...draft, [field]: key })}>{label}</Chip>)}</View>;
-  const renderItem = ({ item }: { item: EntitySummary }) => <Card mode="contained" style={{ backgroundColor: '#FFFFFF', marginBottom: 12 }} onPress={() => router.push(`/entities/${kind}/${item.id}`)}><Card.Content style={{ gap: 12 }}>
+  const renderItem = ({ item }: { item: EntitySummary }) => <Card mode="contained" style={{ backgroundColor: theme.colors.surface, marginBottom: 12 }} onPress={() => router.push(`/entities/${kind}/${item.id}`)}><Card.Content style={{ gap: 12 }}>
     <View style={styles.row}><Avatar.Text size={44} label={item.name.slice(0, 2)} /><View style={{ flex: 1 }}><Text variant="titleMedium">{item.name}</Text><Text variant="bodySmall" style={styles.muted}>{item.subtitle}</Text></View></View>
     <View style={{ flexDirection: 'row', gap: 8, flexWrap: 'wrap' }}><Chip compact>{regionLabels[item.region]}</Chip><Chip compact>{entityStatusLabels[item.status]}</Chip>{item.level && <Chip compact>{item.level}级</Chip>}{item.role && <Chip compact>{roleLabels[item.role]}</Chip>}</View>
     {kind === 'tournament' && <Text variant="bodySmall" style={styles.muted}>{item.startDate} — {item.endDate}{item.champion ? `\n冠军：${hideScores ? '已隐藏' : item.champion.name}` : ''}</Text>}

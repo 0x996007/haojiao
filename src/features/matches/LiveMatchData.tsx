@@ -1,3 +1,4 @@
+import { theme } from '../../theme';
 import { useLiveSurface } from '../../components/use-live-surface';
 import { RemoteAvatar } from '../../components/RemoteAvatar';
 import {useState} from 'react';
@@ -37,7 +38,7 @@ export function LiveMatchData({id,hidden,status,homeName,awayName}:{id:string;hi
    {map!=='all'&&!selected&&<Text>该单图已不在最新响应中，请重新选择。</Text>}
    {selected&&<View style={styles.section}><Text variant="titleMedium">回合记录 · {selected.name}</Text>
     <Text variant="bodySmall">绿色：{names.home}获胜 · 棕色：{names.away}获胜 · 灰色：胜方未提供</Text>
-    {selected.rounds.length?<View style={{flexDirection:'row',flexWrap:'wrap',gap:6}}>{selected.rounds.map(r=><Pressable key={r.number} accessibilityRole="button" accessibilityLabel={`第${r.number}回合`} onPress={()=>setRound(r.number)} style={{width:40,height:44,borderRadius:10,alignItems:'center',justifyContent:'center',backgroundColor:r.winner==='home'?'#D0EBD9':r.winner==='away'?'#EEE7DA':'#EFF1EC'}}><Text>{r.number}</Text></Pressable>)}</View>:<Text>上游未提供该图回合记录。</Text>}
+    {selected.rounds.length?<View style={{flexDirection:'row',flexWrap:'wrap',gap:6}}>{selected.rounds.map(r=><Pressable key={r.number} accessibilityRole="button" accessibilityLabel={`第${r.number}回合`} onPress={()=>setRound(r.number)} style={{width:40,height:44,borderRadius:10,alignItems:'center',justifyContent:'center',backgroundColor:r.winner==='home'?theme.colors.primaryContainer:r.winner==='away'?theme.colors.tertiaryContainer:theme.colors.elevation.level1}}><Text>{r.number}</Text></Pressable>)}</View>:<Text>上游未提供该图回合记录。</Text>}
    </View>}
    <SegmentedButtons value={side} onValueChange={setSide} buttons={[{value:'all',label:'全部'},{value:'attack',label:'进攻'},{value:'defense',label:'防守'}]}/>
    {(['home','away'] as const).map(camp=><View key={camp} style={styles.section}><Text variant="titleMedium">{names[camp]}</Text>
