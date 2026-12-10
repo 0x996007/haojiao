@@ -24,6 +24,17 @@
     "scheme": "haojiao",
     "plugins": [
       "expo-router"
-    ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "51f5f117-56d2-4e85-a781-029081357e2f"
+      }
+    },
+    "owner": "solo-teach"
   }
 }
