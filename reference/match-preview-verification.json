@@ -1,0 +1,67 @@
+[
+  {
+    "path": "/api/v1/foresight/fight_big_match",
+    "match_id": "y2SNJJJmRwwrlTg7",
+    "range": "recent_10",
+    "counts": {
+      "matches": 0
+    }
+  },
+  {
+    "path": "/api/v1/foresight/recent_big_match",
+    "match_id": "y2SNJJJmRwwrlTg7",
+    "range": "recent_10",
+    "counts": {
+      "home": 10,
+      "away": 10
+    }
+  },
+  {
+    "path": "/api/v1/foresight/valorant_player",
+    "match_id": "y2SNJJJmRwwrlTg7",
+    "range": "season",
+    "counts": {
+      "players": 11
+    }
+  },
+  {
+    "path": "/api/v1/foresight/valorant_player",
+    "match_id": "y2SNJJJmRwwrlTg7",
+    "range": "recent_5",
+    "counts": {
+      "players": 12
+    }
+  },
+  {
+    "path": "/api/v1/foresight/valorant_player",
+    "match_id": "y2SNJJJmRwwrlTg7",
+    "range": "recent_10",
+    "counts": {
+      "players": 14
+    }
+  },
+  {
+    "path": "/api/v1/foresight/valorant_map",
+    "match_id": "y2SNJJJmRwwrlTg7",
+    "range": "season",
+    "counts": {
+      "maps": 13
+    }
+  },
+  {
+    "path": "/api/v1/foresight/valorant_map",
+    "match_id": "y2SNJJJmRwwrlTg7",
+    "range": "recent_5",
+    "counts": {
+      "maps": 13
+    }
+  },
+  {
+    "path": "/api/v1/foresight/valorant_map",
+    "match_id": "y2SNJJJmRwwrlTg7",
+    "range": "recent_10",
+    "counts": {
+      "maps": 13
+    }
+  }
+]

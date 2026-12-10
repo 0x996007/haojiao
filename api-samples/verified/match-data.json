@@ -1,0 +1,3405 @@
+{
+  "code": 200,
+  "data": {
+    "all": [
+      {
+        "rating": 0.973,
+        "acs": 203.11429,
+        "kast": 65.957146,
+        "adr": 138.11429,
+        "hs": 22.928572,
+        "fk": 9,
+        "fd": 5,
+        "kills": 51,
+        "deaths": 53,
+        "assists": 19,
+        "is_main": true,
+        "player_info": {
+          "person_id": "l4ex3PgVAAMOrdY9",
+          "id_name": "",
+          "real_name": "Jerome Literal"
+        },
+        "career_info": {
+          "id_name": "Mojer"
+        },
+        "hero": [
+          {
+            "hero_zh": "霓虹",
+            "hero_en": "Neon"
+          },
+          {
+            "hero_zh": "雷兹",
+            "hero_en": "Raze"
+          }
+        ],
+        "multi_kills": {
+          "available": true,
+          "two": 7,
+          "three": 4,
+          "four": 0,
+          "five": 0
+        },
+        "clutches": {
+          "available": true,
+          "one_v_one": 0,
+          "one_v_two": 0,
+          "one_v_three": 1,
+          "one_v_four": 0,
+          "one_v_five": 0
+        },
+        "side_stats": {
+          "available": true,
+          "list": [
+            {
+              "rating": 1.0135294,
+              "acs": 231.47058,
+              "kast": 61.558823,
+              "adr": 153.29411,
+              "hs": 19.617647,
+              "fk": 5,
+              "fd": 4,
+              "kills": 28,
+              "deaths": 25,
+              "assists": 8,
+              "side": 1
+            },
+            {
+              "rating": 0.9366667,
+              "acs": 177.33333,
+              "kast": 69.666664,
+              "adr": 124,
+              "hs": 26.666666,
+              "fk": 4,
+              "fd": 1,
+              "kills": 23,
+              "deaths": 28,
+              "assists": 11,
+              "side": 2
+            }
+          ]
+        }
+      },
+      {
+        "rating": 1.1358571,
+        "acs": 193.9,
+        "kast": 74.34286,
+        "adr": 125.75714,
+        "hs": 25.77143,
+        "fk": 0,
+        "fd": 1,
+        "kills": 49,
+        "deaths": 43,
+        "assists": 25,
+        "is_main": false,
+        "player_info": {
+          "person_id": "2NhyZwykHjLSOeIl",
+          "id_name": "",
+          "real_name": "ปัญญวัต ทรัพย์ศิริโรจน์"
+        },
+        "career_info": {
+          "id_name": "Sushiboys"
+        },
+        "hero": [
+          {
+            "hero_zh": "幽影",
+            "hero_en": "Omen"
+          }
+        ],
+        "multi_kills": {
+          "available": true,
+          "two": 12,
+          "three": 2,
+          "four": 0,
+          "five": 0
+        },
+        "clutches": {
+          "available": true,
+          "one_v_one": 0,
+          "one_v_two": 0,
+          "one_v_three": 1,
+          "one_v_four": 0,
+          "one_v_five": 0
+        },
+        "side_stats": {
+          "available": true,
+          "list": [
+            {
+              "rating": 1.13,
+              "acs": 180,
+              "kast": 80.333336,
+              "adr": 115.666664,
+              "hs": 26.666666,
+              "fk": 0,
+              "fd": 0,
+              "kills": 25,
+              "deaths": 19,
+              "assists": 9,
+              "side": 1
+            },
+            {
+              "rating": 1.1411765,
+              "acs": 209.94118,
+              "kast": 67.882355,
+              "adr": 136.73529,
+              "hs": 26.117647,
+              "fk": 0,
+              "fd": 1,
+              "kills": 24,
+              "deaths": 24,
+              "assists": 16,
+              "side": 2
+            }
+          ]
+        }
+      },
+      {
+        "rating": 0.7908572,
+        "acs": 173.94286,
+        "kast": 62.6,
+        "adr": 124.5,
+        "hs": 24.37143,
+        "fk": 6,
+        "fd": 14,
+        "kills": 42,
+        "deaths": 53,
+        "assists": 21,
+        "is_main": true,
+        "player_info": {
+          "person_id": "24Sk2VLwUFrIJC6g",
+          "id_name": "",
+          "real_name": "George Lachica"
+        },
+        "career_info": {
+          "id_name": "Georggyyy"
+        },
+        "hero": [
+          {
+            "hero_zh": "奇乐",
+            "hero_en": "Killjoy"
+          },
+          {
+            "hero_zh": "贤者",
+            "hero_en": "Sage"
+          },
+          {
+            "hero_zh": "幻棱",
+            "hero_en": "Waylay"
+          }
+        ],
+        "multi_kills": {
+          "available": true,
+          "two": 6,
+          "three": 3,
+          "four": 1,
+          "five": 0
+        },
+        "clutches": {
+          "available": true,
+          "one_v_one": 0,
+          "one_v_two": 0,
+          "one_v_three": 0,
+          "one_v_four": 0,
+          "one_v_five": 0
+        },
+        "side_stats": {
+          "available": true,
+          "list": [
+            {
+              "rating": 1.0167646,
+              "acs": 218.88235,
+              "kast": 70.882355,
+              "adr": 149.73529,
+              "hs": 21.147058,
+              "fk": 3,
+              "fd": 4,
+              "kills": 26,
+              "deaths": 24,
+              "assists": 14,
+              "side": 1
+            },
+            {
+              "rating": 0.58333325,
+              "acs": 133,
+              "kast": 55.333332,
+              "adr": 100.333336,
+              "hs": 44,
+              "fk": 3,
+              "fd": 10,
+              "kills": 16,
+              "deaths": 29,
+              "assists": 7,
+              "side": 2
+            }
+          ]
+        }
+      },
+      {
+        "rating": 1.1895715,
+        "acs": 241.14285,
+        "kast": 70.01428,
+        "adr": 155.88571,
+        "hs": 26.72857,
+        "fk": 11,
+        "fd": 7,
+        "kills": 62,
+        "deaths": 51,
+        "assists": 12,
+        "is_main": true,
+        "player_info": {
+          "person_id": "WuSFvYAi9VL3usBw",
+          "id_name": "",
+          "real_name": "Nathaniel Cabero"
+        },
+        "career_info": {
+          "id_name": "Nexi"
+        },
+        "hero": [
+          {
+            "hero_zh": "蝰蛇",
+            "hero_en": "Viper"
+          },
+          {
+            "hero_zh": "尚勃勒",
+            "hero_en": "Chamber"
+          }
+        ],
+        "multi_kills": {
+          "available": true,
+          "two": 8,
+          "three": 7,
+          "four": 0,
+          "five": 0
+        },
+        "clutches": {
+          "available": true,
+          "one_v_one": 2,
+          "one_v_two": 0,
+          "one_v_three": 0,
+          "one_v_four": 0,
+          "one_v_five": 0
+        },
+        "side_stats": {
+          "available": true,
+          "list": [
+            {
+              "rating": 1.1576471,
+              "acs": 197.91176,
+              "kast": 73.79412,
+              "adr": 130.23529,
+              "hs": 25.970589,
+              "fk": 5,
+              "fd": 5,
+              "kills": 27,
+              "deaths": 21,
+              "assists": 6,
+              "side": 1
+            },
+            {
+              "rating": 1.2233334,
+              "acs": 282.66666,
+              "kast": 66.666664,
+              "adr": 180.66667,
+              "hs": 28,
+              "fk": 6,
+              "fd": 2,
+              "kills": 35,
+              "deaths": 30,
+              "assists": 6,
+              "side": 2
+            }
+          ]
+        }
+      },
+      {
+        "rating": 1.0592858,
+        "acs": 206.35715,
+        "kast": 68.97143,
+        "adr": 142.77142,
+        "hs": 32.971428,
+        "fk": 7,
+        "fd": 4,
+        "kills": 50,
+        "deaths": 49,
+        "assists": 28,
+        "is_main": true,
+        "player_info": {
+          "person_id": "BBzC4ZwuVtuLcSzY",
+          "id_name": "",
+          "real_name": "Federico Evangelista"
+        },
+        "career_info": {
+          "id_name": "Papi"
+        },
+        "hero": [
+          {
+            "hero_zh": "幽影",
+            "hero_en": "Omen"
+          }
+        ],
+        "multi_kills": {
+          "available": true,
+          "two": 10,
+          "three": 2,
+          "four": 0,
+          "five": 0
+        },
+        "clutches": {
+          "available": true,
+          "one_v_one": 0,
+          "one_v_two": 0,
+          "one_v_three": 0,
+          "one_v_four": 0,
+          "one_v_five": 0
+        },
+        "side_stats": {
+          "available": true,
+          "list": [
+            {
+              "rating": 1.4985296,
+              "acs": 256.14706,
+              "kast": 82.35294,
+              "adr": 177.08824,
+              "hs": 34.441177,
+              "fk": 4,
+              "fd": 1,
+              "kills": 30,
+              "deaths": 18,
+              "assists": 19,
+              "side": 1
+            },
+            {
+              "rating": 0.6433333,
+              "acs": 160.33333,
+              "kast": 55.333332,
+              "adr": 110.333336,
+              "hs": 30.333334,
+              "fk": 3,
+              "fd": 3,
+              "kills": 20,
+              "deaths": 31,
+              "assists": 9,
+              "side": 2
+            }
+          ]
+        }
+      },
+      {
+        "rating": 0.8921429,
+        "acs": 152.65715,
+        "kast": 68.7,
+        "adr": 109.14286,
+        "hs": 30.9,
+        "fk": 4,
+        "fd": 3,
+        "kills": 36,
+        "deaths": 45,
+        "assists": 18,
+        "is_main": true,
+        "player_info": {
+          "person_id": "GUSvqyN8hcHy6tFD",
+          "id_name": "",
+          "real_name": "Michael James Lim Goopio"
+        },
+        "career_info": {
+          "id_name": "2ge"
+        },
+        "hero": [
+          {
+            "hero_zh": "猎枭",
+            "hero_en": "Sova"
+          },
+          {
+            "hero_zh": "黑梦",
+            "hero_en": "Fade"
+          }
+        ],
+        "multi_kills": {
+          "available": true,
+          "two": 7,
+          "three": 1,
+          "four": 0,
+          "five": 0
+        },
+        "clutches": {
+          "available": true,
+          "one_v_one": 1,
+          "one_v_two": 0,
+          "one_v_three": 0,
+          "one_v_four": 0,
+          "one_v_five": 0
+        },
+        "side_stats": {
+          "available": true,
+          "list": [
+            {
+              "rating": 0.9938235,
+              "acs": 165.23529,
+              "kast": 76.617645,
+              "adr": 117.5,
+              "hs": 33.64706,
+              "fk": 2,
+              "fd": 1,
+              "kills": 21,
+              "deaths": 19,
+              "assists": 9,
+              "side": 1
+            },
+            {
+              "rating": 0.7966667,
+              "acs": 142,
+              "kast": 61.333332,
+              "adr": 101.333336,
+              "hs": 29.666666,
+              "fk": 2,
+              "fd": 2,
+              "kills": 15,
+              "deaths": 26,
+              "assists": 9,
+              "side": 2
+            }
+          ]
+        }
+      },
+      {
+        "rating": 1.1058571,
+        "acs": 242.67143,
+        "kast": 75.77143,
+        "adr": 162.14285,
+        "hs": 34.57143,
+        "fk": 9,
+        "fd": 15,
+        "kills": 60,
+        "deaths": 50,
+        "assists": 14,
+        "is_main": false,
+        "player_info": {
+          "person_id": "RUrA1Kxw6MzUMzxk",
+          "id_name": "",
+          "real_name": "อภิวัฒน์ อภิรักษ์สุขุมาล"
+        },
+        "career_info": {
+          "id_name": "GarnetS"
+        },
+        "hero": [
+          {
+            "hero_zh": "霓虹",
+            "hero_en": "Neon"
+          },
+          {
+            "hero_zh": "雷兹",
+            "hero_en": "Raze"
+          }
+        ],
+        "multi_kills": {
+          "available": true,
+          "two": 15,
+          "three": 4,
+          "four": 0,
+          "five": 0
+        },
+        "clutches": {
+          "available": true,
+          "one_v_one": 0,
+          "one_v_two": 0,
+          "one_v_three": 0,
+          "one_v_four": 0,
+          "one_v_five": 0
+        },
+        "side_stats": {
+          "available": true,
+          "list": [
+            {
+              "rating": 1.2833333,
+              "acs": 278,
+              "kast": 83.333336,
+              "adr": 181.66667,
+              "hs": 39.666668,
+              "fk": 6,
+              "fd": 9,
+              "kills": 35,
+              "deaths": 24,
+              "assists": 7,
+              "side": 1
+            },
+            {
+              "rating": 0.9138235,
+              "acs": 206.35294,
+              "kast": 67.47059,
+              "adr": 140.88235,
+              "hs": 28.764706,
+              "fk": 3,
+              "fd": 6,
+              "kills": 25,
+              "deaths": 26,
+              "assists": 7,
+              "side": 2
+            }
+          ]
+        }
+      },
+      {
+        "rating": 1.099,
+        "acs": 210.35715,
+        "kast": 75.6,
+        "adr": 140.42857,
+        "hs": 31.671429,
+        "fk": 10,
+        "fd": 8,
+        "kills": 53,
+        "deaths": 47,
+        "assists": 15,
+        "is_main": false,
+        "player_info": {
+          "person_id": "zlrzgjhU8AW7uN2n",
+          "id_name": "",
+          "real_name": "จิรายุ สามนวล"
+        },
+        "career_info": {
+          "id_name": "KRX"
+        },
+        "hero": [
+          {
+            "hero_zh": "零",
+            "hero_en": "Cypher"
+          }
+        ],
+        "multi_kills": {
+          "available": true,
+          "two": 12,
+          "three": 1,
+          "four": 0,
+          "five": 1
+        },
+        "clutches": {
+          "available": true,
+          "one_v_one": 1,
+          "one_v_two": 0,
+          "one_v_three": 1,
+          "one_v_four": 0,
+          "one_v_five": 0
+        },
+        "side_stats": {
+          "available": true,
+          "list": [
+            {
+              "rating": 1.13,
+              "acs": 200.33333,
+              "kast": 66.666664,
+              "adr": 140,
+              "hs": 29.333334,
+              "fk": 6,
+              "fd": 3,
+              "kills": 27,
+              "deaths": 21,
+              "assists": 3,
+              "side": 1
+            },
+            {
+              "rating": 1.0629412,
+              "acs": 222.47058,
+              "kast": 85.52941,
+              "adr": 140.08824,
+              "hs": 34.617645,
+              "fk": 4,
+              "fd": 5,
+              "kills": 26,
+              "deaths": 26,
+              "assists": 12,
+              "side": 2
+            }
+          ]
+        }
+      },
+      {
+        "rating": 0.8598572,
+        "acs": 213.35715,
+        "kast": 72.97143,
+        "adr": 136.24286,
+        "hs": 34.842857,
+        "fk": 9,
+        "fd": 4,
+        "kills": 53,
+        "deaths": 59,
+        "assists": 16,
+        "is_main": false,
+        "player_info": {
+          "person_id": "AbzU5err4M8ENTQh",
+          "id_name": "",
+          "real_name": "Anupong Preamsak"
+        },
+        "career_info": {
+          "id_name": "thyy"
+        },
+        "hero": [
+          {
+            "hero_zh": "幻棱",
+            "hero_en": "Waylay"
+          },
+          {
+            "hero_zh": "雷兹",
+            "hero_en": "Raze"
+          },
+          {
+            "hero_zh": "霓虹",
+            "hero_en": "Neon"
+          }
+        ],
+        "multi_kills": {
+          "available": true,
+          "two": 5,
+          "three": 3,
+          "four": 1,
+          "five": 1
+        },
+        "clutches": {
+          "available": true,
+          "one_v_one": 0,
+          "one_v_two": 0,
+          "one_v_three": 0,
+          "one_v_four": 0,
+          "one_v_five": 0
+        },
+        "side_stats": {
+          "available": true,
+          "list": [
+            {
+              "rating": 1.05,
+              "acs": 258.66666,
+              "kast": 78,
+              "adr": 154.33333,
+              "hs": 34.333332,
+              "fk": 4,
+              "fd": 2,
+              "kills": 34,
+              "deaths": 28,
+              "assists": 7,
+              "side": 1
+            },
+            {
+              "rating": 0.665,
+              "acs": 166.76471,
+              "kast": 67.97059,
+              "adr": 117.617645,
+              "hs": 36.882355,
+              "fk": 5,
+              "fd": 2,
+              "kills": 19,
+              "deaths": 31,
+              "assists": 9,
+              "side": 2
+            }
+          ]
+        }
+      },
+      {
+        "rating": 0.98157144,
+        "acs": 156.31429,
+        "kast": 65.957146,
+        "adr": 102.27143,
+        "hs": 35.657143,
+        "fk": 5,
+        "fd": 9,
+        "kills": 36,
+        "deaths": 42,
+        "assists": 24,
+        "is_main": false,
+        "player_info": {
+          "person_id": "H3iGErM74STLFDy4",
+          "id_name": "",
+          "real_name": "อิทธิฤทธิ์ งามสอาด"
+        },
+        "career_info": {
+          "id_name": "foxz"
+        },
+        "hero": [
+          {
+            "hero_zh": "猎枭",
+            "hero_en": "Sova"
+          },
+          {
+            "hero_zh": "黑梦",
+            "hero_en": "Fade"
+          }
+        ],
+        "multi_kills": {
+          "available": true,
+          "two": 8,
+          "three": 2,
+          "four": 0,
+          "five": 0
+        },
+        "clutches": {
+          "available": true,
+          "one_v_one": 1,
+          "one_v_two": 0,
+          "one_v_three": 0,
+          "one_v_four": 0,
+          "one_v_five": 0
+        },
+        "side_stats": {
+          "available": true,
+          "list": [
+            {
+              "rating": 1.1933333,
+              "acs": 187.33333,
+              "kast": 72.333336,
+              "adr": 128,
+              "hs": 40.333332,
+              "fk": 2,
+              "fd": 4,
+              "kills": 23,
+              "deaths": 17,
+              "assists": 14,
+              "side": 1
+            },
+            {
+              "rating": 0.7552942,
+              "acs": 123.85294,
+              "kast": 58.64706,
+              "adr": 75.117645,
+              "hs": 32.35294,
+              "fk": 3,
+              "fd": 5,
+              "kills": 13,
+              "deaths": 25,
+              "assists": 10,
+              "side": 2
+            }
+          ]
+        }
+      }
+    ],
+    "list": [
+      {
+        "unique_id": "lSpxrdwOxY2vW56i",
+        "match_id": "y2SNJJJmRwwrlTg7",
+        "box_number": 1,
+        "is_end": true,
+        "is_drop": false,
+        "map": {
+          "map_id": "d3sIAlBYtJcgl1rW",
+          "name_zh": "隐世修所",
+          "name_en": "Haven"
+        },
+        "main_team": {
+          "team_id": "koTdGRJB86He394P",
+          "team_name": "Jade Lions"
+        },
+        "guest_team": {
+          "team_id": "2aOysZ1QaktiQEeF",
+          "team_name": "GODX"
+        },
+        "main_score": {
+          "total": 11
+        },
+        "guest_score": {
+          "total": 13
+        },
+        "round_detail": [
+          {
+            "win_team": 2,
+            "win_camp": 1,
+            "mode": 4
+          },
+          {
+            "win_team": 2,
+            "win_camp": 1,
+            "mode": 4
+          },
+          {
+            "win_team": 2,
+            "win_camp": 1,
+            "mode": 4
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 2
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 2
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          }
+        ],
+        "player_info": [
+          {
+            "rating": 1.08,
+            "acs": 239,
+            "kast": 58,
+            "adr": 159,
+            "hs": 27,
+            "fk": 2,
+            "fd": 4,
+            "kills": 20,
+            "deaths": 17,
+            "assists": 4,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "lSpxrdwOxY2vW56i",
+            "player_info": {
+              "person_id": "24Sk2VLwUFrIJC6g",
+              "id_name": "",
+              "real_name": "George Lachica"
+            },
+            "career_info": {
+              "id_name": "Georggyyy"
+            },
+            "hero": {
+              "hero_zh": "奇乐",
+              "hero_en": "Killjoy"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 4,
+              "three": 2,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.35,
+                  "acs": 303,
+                  "kast": 67,
+                  "adr": 185,
+                  "hs": 26,
+                  "fk": 1,
+                  "fd": 2,
+                  "kills": 13,
+                  "deaths": 8,
+                  "assists": 2,
+                  "side": 1
+                },
+                {
+                  "rating": 0.81,
+                  "acs": 177,
+                  "kast": 50,
+                  "adr": 132,
+                  "hs": 28,
+                  "fk": 1,
+                  "fd": 2,
+                  "kills": 7,
+                  "deaths": 9,
+                  "assists": 2,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.16,
+            "acs": 228,
+            "kast": 71,
+            "adr": 171,
+            "hs": 31,
+            "fk": 4,
+            "fd": 4,
+            "kills": 19,
+            "deaths": 18,
+            "assists": 7,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "lSpxrdwOxY2vW56i",
+            "player_info": {
+              "person_id": "WuSFvYAi9VL3usBw",
+              "id_name": "",
+              "real_name": "Nathaniel Cabero"
+            },
+            "career_info": {
+              "id_name": "Nexi"
+            },
+            "hero": {
+              "hero_zh": "蝰蛇",
+              "hero_en": "Viper"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 1,
+              "three": 2,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 1,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 0.86,
+                  "acs": 140,
+                  "kast": 67,
+                  "adr": 116,
+                  "hs": 25,
+                  "fk": 2,
+                  "fd": 3,
+                  "kills": 7,
+                  "deaths": 8,
+                  "assists": 3,
+                  "side": 1
+                },
+                {
+                  "rating": 1.46,
+                  "acs": 316,
+                  "kast": 75,
+                  "adr": 227,
+                  "hs": 35,
+                  "fk": 2,
+                  "fd": 1,
+                  "kills": 12,
+                  "deaths": 10,
+                  "assists": 4,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.01,
+            "acs": 185,
+            "kast": 67,
+            "adr": 127,
+            "hs": 31,
+            "fk": 2,
+            "fd": 2,
+            "kills": 15,
+            "deaths": 17,
+            "assists": 12,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "lSpxrdwOxY2vW56i",
+            "player_info": {
+              "person_id": "BBzC4ZwuVtuLcSzY",
+              "id_name": "",
+              "real_name": "Federico Evangelista"
+            },
+            "career_info": {
+              "id_name": "Papi"
+            },
+            "hero": {
+              "hero_zh": "幽影",
+              "hero_en": "Omen"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 2,
+              "three": 1,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.34,
+                  "acs": 228,
+                  "kast": 83,
+                  "adr": 147,
+                  "hs": 27,
+                  "fk": 1,
+                  "fd": 1,
+                  "kills": 8,
+                  "deaths": 7,
+                  "assists": 10,
+                  "side": 1
+                },
+                {
+                  "rating": 0.68,
+                  "acs": 143,
+                  "kast": 50,
+                  "adr": 106,
+                  "hs": 39,
+                  "fk": 1,
+                  "fd": 1,
+                  "kills": 7,
+                  "deaths": 10,
+                  "assists": 2,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.04,
+            "acs": 175,
+            "kast": 71,
+            "adr": 119,
+            "hs": 47,
+            "fk": 2,
+            "fd": 2,
+            "kills": 14,
+            "deaths": 15,
+            "assists": 2,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "lSpxrdwOxY2vW56i",
+            "player_info": {
+              "person_id": "GUSvqyN8hcHy6tFD",
+              "id_name": "",
+              "real_name": "Michael James Lim Goopio"
+            },
+            "career_info": {
+              "id_name": "2ge"
+            },
+            "hero": {
+              "hero_zh": "猎枭",
+              "hero_en": "Sova"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 2,
+              "three": 0,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.12,
+                  "acs": 184,
+                  "kast": 75,
+                  "adr": 123,
+                  "hs": 44,
+                  "fk": 1,
+                  "fd": 0,
+                  "kills": 8,
+                  "deaths": 7,
+                  "assists": 1,
+                  "side": 1
+                },
+                {
+                  "rating": 0.97,
+                  "acs": 168,
+                  "kast": 67,
+                  "adr": 115,
+                  "hs": 50,
+                  "fk": 1,
+                  "fd": 2,
+                  "kills": 6,
+                  "deaths": 8,
+                  "assists": 1,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 0.72,
+            "acs": 165,
+            "kast": 63,
+            "adr": 100,
+            "hs": 18,
+            "fk": 1,
+            "fd": 1,
+            "kills": 14,
+            "deaths": 19,
+            "assists": 8,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "lSpxrdwOxY2vW56i",
+            "player_info": {
+              "person_id": "l4ex3PgVAAMOrdY9",
+              "id_name": "",
+              "real_name": "Jerome Literal"
+            },
+            "career_info": {
+              "id_name": "Mojer"
+            },
+            "hero": {
+              "hero_zh": "霓虹",
+              "hero_en": "Neon"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 2,
+              "three": 1,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 0.91,
+                  "acs": 225,
+                  "kast": 58,
+                  "adr": 130,
+                  "hs": 18,
+                  "fk": 1,
+                  "fd": 0,
+                  "kills": 10,
+                  "deaths": 9,
+                  "assists": 1,
+                  "side": 1
+                },
+                {
+                  "rating": 0.53,
+                  "acs": 106,
+                  "kast": 67,
+                  "adr": 70,
+                  "hs": 19,
+                  "fk": 0,
+                  "fd": 1,
+                  "kills": 4,
+                  "deaths": 10,
+                  "assists": 7,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.28,
+            "acs": 266,
+            "kast": 83,
+            "adr": 172,
+            "hs": 28,
+            "fk": 6,
+            "fd": 5,
+            "kills": 23,
+            "deaths": 16,
+            "assists": 4,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "lSpxrdwOxY2vW56i",
+            "player_info": {
+              "person_id": "RUrA1Kxw6MzUMzxk",
+              "id_name": "",
+              "real_name": "อภิวัฒน์ อภิรักษ์สุขุมาล"
+            },
+            "career_info": {
+              "id_name": "GarnetS"
+            },
+            "hero": {
+              "hero_zh": "霓虹",
+              "hero_en": "Neon"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 7,
+              "three": 1,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.4,
+                  "acs": 271,
+                  "kast": 83,
+                  "adr": 184,
+                  "hs": 34,
+                  "fk": 3,
+                  "fd": 3,
+                  "kills": 12,
+                  "deaths": 7,
+                  "assists": 3,
+                  "side": 1
+                },
+                {
+                  "rating": 1.15,
+                  "acs": 262,
+                  "kast": 83,
+                  "adr": 159,
+                  "hs": 21,
+                  "fk": 3,
+                  "fd": 2,
+                  "kills": 11,
+                  "deaths": 9,
+                  "assists": 1,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 0.57,
+            "acs": 120,
+            "kast": 71,
+            "adr": 78,
+            "hs": 32,
+            "fk": 3,
+            "fd": 2,
+            "kills": 10,
+            "deaths": 18,
+            "assists": 7,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "lSpxrdwOxY2vW56i",
+            "player_info": {
+              "person_id": "zlrzgjhU8AW7uN2n",
+              "id_name": "",
+              "real_name": "จิรายุ สามนวล"
+            },
+            "career_info": {
+              "id_name": "KRX"
+            },
+            "hero": {
+              "hero_zh": "零",
+              "hero_en": "Cypher"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 2,
+              "three": 0,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 0.64,
+                  "acs": 135,
+                  "kast": 50,
+                  "adr": 89,
+                  "hs": 31,
+                  "fk": 3,
+                  "fd": 0,
+                  "kills": 6,
+                  "deaths": 8,
+                  "assists": 0,
+                  "side": 1
+                },
+                {
+                  "rating": 0.5,
+                  "acs": 106,
+                  "kast": 92,
+                  "adr": 66,
+                  "hs": 33,
+                  "fk": 0,
+                  "fd": 2,
+                  "kills": 4,
+                  "deaths": 10,
+                  "assists": 7,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 0.62,
+            "acs": 169,
+            "kast": 71,
+            "adr": 107,
+            "hs": 47,
+            "fk": 3,
+            "fd": 1,
+            "kills": 14,
+            "deaths": 21,
+            "assists": 6,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "lSpxrdwOxY2vW56i",
+            "player_info": {
+              "person_id": "AbzU5err4M8ENTQh",
+              "id_name": "",
+              "real_name": "Anupong Preamsak"
+            },
+            "career_info": {
+              "id_name": "thyy"
+            },
+            "hero": {
+              "hero_zh": "幻棱",
+              "hero_en": "Waylay"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 2,
+              "three": 0,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 0.53,
+                  "acs": 147,
+                  "kast": 75,
+                  "adr": 88,
+                  "hs": 50,
+                  "fk": 0,
+                  "fd": 1,
+                  "kills": 6,
+                  "deaths": 10,
+                  "assists": 4,
+                  "side": 1
+                },
+                {
+                  "rating": 0.72,
+                  "acs": 192,
+                  "kast": 67,
+                  "adr": 127,
+                  "hs": 44,
+                  "fk": 3,
+                  "fd": 0,
+                  "kills": 8,
+                  "deaths": 11,
+                  "assists": 2,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.09,
+            "acs": 178,
+            "kast": 63,
+            "adr": 121,
+            "hs": 35,
+            "fk": 1,
+            "fd": 3,
+            "kills": 13,
+            "deaths": 13,
+            "assists": 11,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "lSpxrdwOxY2vW56i",
+            "player_info": {
+              "person_id": "H3iGErM74STLFDy4",
+              "id_name": "",
+              "real_name": "อิทธิฤทธิ์ งามสอาด"
+            },
+            "career_info": {
+              "id_name": "foxz"
+            },
+            "hero": {
+              "hero_zh": "猎枭",
+              "hero_en": "Sova"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 6,
+              "three": 0,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 1,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.69,
+                  "acs": 282,
+                  "kast": 67,
+                  "adr": 197,
+                  "hs": 36,
+                  "fk": 1,
+                  "fd": 1,
+                  "kills": 11,
+                  "deaths": 5,
+                  "assists": 6,
+                  "side": 1
+                },
+                {
+                  "rating": 0.49,
+                  "acs": 75,
+                  "kast": 58,
+                  "adr": 46,
+                  "hs": 33,
+                  "fk": 0,
+                  "fd": 2,
+                  "kills": 2,
+                  "deaths": 8,
+                  "assists": 5,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.54,
+            "acs": 279,
+            "kast": 75,
+            "adr": 178,
+            "hs": 33,
+            "fk": 0,
+            "fd": 0,
+            "kills": 26,
+            "deaths": 14,
+            "assists": 8,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "lSpxrdwOxY2vW56i",
+            "player_info": {
+              "person_id": "2NhyZwykHjLSOeIl",
+              "id_name": "",
+              "real_name": "ปัญญวัต ทรัพย์ศิริโรจน์"
+            },
+            "career_info": {
+              "id_name": "Sushiboys"
+            },
+            "hero": {
+              "hero_zh": "幽影",
+              "hero_en": "Omen"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 9,
+              "three": 1,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.45,
+                  "acs": 241,
+                  "kast": 75,
+                  "adr": 162,
+                  "hs": 39,
+                  "fk": 0,
+                  "fd": 0,
+                  "kills": 12,
+                  "deaths": 6,
+                  "assists": 3,
+                  "side": 1
+                },
+                {
+                  "rating": 1.62,
+                  "acs": 318,
+                  "kast": 75,
+                  "adr": 194,
+                  "hs": 30,
+                  "fk": 0,
+                  "fd": 0,
+                  "kills": 14,
+                  "deaths": 8,
+                  "assists": 5,
+                  "side": 2
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "unique_id": "LwVryLLiAVyCZbbb",
+        "match_id": "y2SNJJJmRwwrlTg7",
+        "box_number": 2,
+        "is_end": true,
+        "is_drop": false,
+        "map": {
+          "map_id": "iJpja4tQCiaWmPle",
+          "name_zh": "日落之城",
+          "name_en": "Sunset"
+        },
+        "main_team": {
+          "team_id": "koTdGRJB86He394P",
+          "team_name": "Jade Lions"
+        },
+        "guest_team": {
+          "team_id": "2aOysZ1QaktiQEeF",
+          "team_name": "GODX"
+        },
+        "main_score": {
+          "total": 13
+        },
+        "guest_score": {
+          "total": 10
+        },
+        "round_detail": [
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 1,
+            "mode": 4
+          },
+          {
+            "win_team": 1,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 2
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          }
+        ],
+        "player_info": [
+          {
+            "rating": 0.79,
+            "acs": 156,
+            "kast": 65,
+            "adr": 109,
+            "hs": 22,
+            "fk": 2,
+            "fd": 3,
+            "kills": 13,
+            "deaths": 17,
+            "assists": 9,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "LwVryLLiAVyCZbbb",
+            "player_info": {
+              "person_id": "24Sk2VLwUFrIJC6g",
+              "id_name": "",
+              "real_name": "George Lachica"
+            },
+            "career_info": {
+              "id_name": "Georggyyy"
+            },
+            "hero": {
+              "hero_zh": "贤者",
+              "hero_en": "Sage"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 2,
+              "three": 0,
+              "four": 1,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 0.89,
+                  "acs": 146,
+                  "kast": 73,
+                  "adr": 102,
+                  "hs": 21,
+                  "fk": 1,
+                  "fd": 0,
+                  "kills": 6,
+                  "deaths": 6,
+                  "assists": 5,
+                  "side": 1
+                },
+                {
+                  "rating": 0.7,
+                  "acs": 167,
+                  "kast": 58,
+                  "adr": 116,
+                  "hs": 24,
+                  "fk": 1,
+                  "fd": 3,
+                  "kills": 7,
+                  "deaths": 11,
+                  "assists": 4,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.06,
+            "acs": 209,
+            "kast": 65,
+            "adr": 130,
+            "hs": 31,
+            "fk": 2,
+            "fd": 1,
+            "kills": 19,
+            "deaths": 16,
+            "assists": 1,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "LwVryLLiAVyCZbbb",
+            "player_info": {
+              "person_id": "WuSFvYAi9VL3usBw",
+              "id_name": "",
+              "real_name": "Nathaniel Cabero"
+            },
+            "career_info": {
+              "id_name": "Nexi"
+            },
+            "hero": {
+              "hero_zh": "尚勃勒",
+              "hero_en": "Chamber"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 3,
+              "three": 2,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 1,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.24,
+                  "acs": 175,
+                  "kast": 73,
+                  "adr": 113,
+                  "hs": 23,
+                  "fk": 1,
+                  "fd": 1,
+                  "kills": 8,
+                  "deaths": 5,
+                  "assists": 1,
+                  "side": 1
+                },
+                {
+                  "rating": 0.9,
+                  "acs": 241,
+                  "kast": 58,
+                  "adr": 147,
+                  "hs": 37,
+                  "fk": 1,
+                  "fd": 0,
+                  "kills": 11,
+                  "deaths": 11,
+                  "assists": 0,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.2,
+            "acs": 246,
+            "kast": 57,
+            "adr": 180,
+            "hs": 33,
+            "fk": 3,
+            "fd": 2,
+            "kills": 19,
+            "deaths": 15,
+            "assists": 5,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "LwVryLLiAVyCZbbb",
+            "player_info": {
+              "person_id": "BBzC4ZwuVtuLcSzY",
+              "id_name": "",
+              "real_name": "Federico Evangelista"
+            },
+            "career_info": {
+              "id_name": "Papi"
+            },
+            "hero": {
+              "hero_zh": "幽影",
+              "hero_en": "Omen"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 6,
+              "three": 1,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 2.15,
+                  "acs": 373,
+                  "kast": 82,
+                  "adr": 278,
+                  "hs": 39,
+                  "fk": 2,
+                  "fd": 0,
+                  "kills": 15,
+                  "deaths": 4,
+                  "assists": 3,
+                  "side": 1
+                },
+                {
+                  "rating": 0.32,
+                  "acs": 131,
+                  "kast": 33,
+                  "adr": 90,
+                  "hs": 19,
+                  "fk": 1,
+                  "fd": 2,
+                  "kills": 4,
+                  "deaths": 11,
+                  "assists": 2,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 0.56,
+            "acs": 109,
+            "kast": 61,
+            "adr": 85,
+            "hs": 20,
+            "fk": 2,
+            "fd": 0,
+            "kills": 8,
+            "deaths": 16,
+            "assists": 7,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "LwVryLLiAVyCZbbb",
+            "player_info": {
+              "person_id": "GUSvqyN8hcHy6tFD",
+              "id_name": "",
+              "real_name": "Michael James Lim Goopio"
+            },
+            "career_info": {
+              "id_name": "2ge"
+            },
+            "hero": {
+              "hero_zh": "猎枭",
+              "hero_en": "Sova"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 2,
+              "three": 0,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 0.89,
+                  "acs": 135,
+                  "kast": 82,
+                  "adr": 109,
+                  "hs": 36,
+                  "fk": 1,
+                  "fd": 0,
+                  "kills": 6,
+                  "deaths": 5,
+                  "assists": 4,
+                  "side": 1
+                },
+                {
+                  "rating": 0.25,
+                  "acs": 85,
+                  "kast": 42,
+                  "adr": 64,
+                  "hs": 7,
+                  "fk": 1,
+                  "fd": 0,
+                  "kills": 2,
+                  "deaths": 11,
+                  "assists": 3,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.37,
+            "acs": 296,
+            "kast": 83,
+            "adr": 211,
+            "hs": 33,
+            "fk": 6,
+            "fd": 2,
+            "kills": 25,
+            "deaths": 18,
+            "assists": 7,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "LwVryLLiAVyCZbbb",
+            "player_info": {
+              "person_id": "l4ex3PgVAAMOrdY9",
+              "id_name": "",
+              "real_name": "Jerome Literal"
+            },
+            "career_info": {
+              "id_name": "Mojer"
+            },
+            "hero": {
+              "hero_zh": "霓虹",
+              "hero_en": "Neon"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 4,
+              "three": 2,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 1,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.82,
+                  "acs": 368,
+                  "kast": 91,
+                  "adr": 265,
+                  "hs": 30,
+                  "fk": 3,
+                  "fd": 2,
+                  "kills": 15,
+                  "deaths": 7,
+                  "assists": 5,
+                  "side": 1
+                },
+                {
+                  "rating": 0.96,
+                  "acs": 230,
+                  "kast": 75,
+                  "adr": 162,
+                  "hs": 38,
+                  "fk": 3,
+                  "fd": 0,
+                  "kills": 10,
+                  "deaths": 11,
+                  "assists": 2,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 0.83,
+            "acs": 193,
+            "kast": 61,
+            "adr": 125,
+            "hs": 47,
+            "fk": 1,
+            "fd": 7,
+            "kills": 15,
+            "deaths": 18,
+            "assists": 5,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "LwVryLLiAVyCZbbb",
+            "player_info": {
+              "person_id": "RUrA1Kxw6MzUMzxk",
+              "id_name": "",
+              "real_name": "อภิวัฒน์ อภิรักษ์สุขุมาล"
+            },
+            "career_info": {
+              "id_name": "GarnetS"
+            },
+            "hero": {
+              "hero_zh": "霓虹",
+              "hero_en": "Neon"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 1,
+              "three": 3,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.34,
+                  "acs": 281,
+                  "kast": 75,
+                  "adr": 183,
+                  "hs": 47,
+                  "fk": 1,
+                  "fd": 5,
+                  "kills": 12,
+                  "deaths": 8,
+                  "assists": 3,
+                  "side": 1
+                },
+                {
+                  "rating": 0.27,
+                  "acs": 98,
+                  "kast": 45,
+                  "adr": 61,
+                  "hs": 45,
+                  "fk": 0,
+                  "fd": 2,
+                  "kills": 3,
+                  "deaths": 10,
+                  "assists": 2,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.5,
+            "acs": 298,
+            "kast": 78,
+            "adr": 196,
+            "hs": 35,
+            "fk": 3,
+            "fd": 2,
+            "kills": 24,
+            "deaths": 16,
+            "assists": 4,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "LwVryLLiAVyCZbbb",
+            "player_info": {
+              "person_id": "zlrzgjhU8AW7uN2n",
+              "id_name": "",
+              "real_name": "จิรายุ สามนวล"
+            },
+            "career_info": {
+              "id_name": "KRX"
+            },
+            "hero": {
+              "hero_zh": "零",
+              "hero_en": "Cypher"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 4,
+              "three": 1,
+              "four": 0,
+              "five": 1
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 1,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 2.08,
+                  "acs": 360,
+                  "kast": 83,
+                  "adr": 243,
+                  "hs": 33,
+                  "fk": 2,
+                  "fd": 0,
+                  "kills": 16,
+                  "deaths": 6,
+                  "assists": 2,
+                  "side": 1
+                },
+                {
+                  "rating": 0.86,
+                  "acs": 232,
+                  "kast": 73,
+                  "adr": 144,
+                  "hs": 40,
+                  "fk": 1,
+                  "fd": 2,
+                  "kills": 8,
+                  "deaths": 10,
+                  "assists": 2,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.11,
+            "acs": 261,
+            "kast": 78,
+            "adr": 176,
+            "hs": 38,
+            "fk": 2,
+            "fd": 1,
+            "kills": 22,
+            "deaths": 19,
+            "assists": 3,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "LwVryLLiAVyCZbbb",
+            "player_info": {
+              "person_id": "AbzU5err4M8ENTQh",
+              "id_name": "",
+              "real_name": "Anupong Preamsak"
+            },
+            "career_info": {
+              "id_name": "thyy"
+            },
+            "hero": {
+              "hero_zh": "雷兹",
+              "hero_en": "Raze"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 2,
+              "three": 2,
+              "four": 1,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.55,
+                  "acs": 357,
+                  "kast": 92,
+                  "adr": 231,
+                  "hs": 42,
+                  "fk": 1,
+                  "fd": 0,
+                  "kills": 16,
+                  "deaths": 9,
+                  "assists": 1,
+                  "side": 1
+                },
+                {
+                  "rating": 0.63,
+                  "acs": 158,
+                  "kast": 64,
+                  "adr": 116,
+                  "hs": 31,
+                  "fk": 1,
+                  "fd": 1,
+                  "kills": 6,
+                  "deaths": 10,
+                  "assists": 2,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.03,
+            "acs": 154,
+            "kast": 57,
+            "adr": 99,
+            "hs": 27,
+            "fk": 2,
+            "fd": 4,
+            "kills": 12,
+            "deaths": 15,
+            "assists": 7,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "LwVryLLiAVyCZbbb",
+            "player_info": {
+              "person_id": "H3iGErM74STLFDy4",
+              "id_name": "",
+              "real_name": "อิทธิฤทธิ์ งามสอาด"
+            },
+            "career_info": {
+              "id_name": "foxz"
+            },
+            "hero": {
+              "hero_zh": "黑梦",
+              "hero_en": "Fade"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 1,
+              "three": 2,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1,
+                  "acs": 119,
+                  "kast": 67,
+                  "adr": 79,
+                  "hs": 38,
+                  "fk": 1,
+                  "fd": 2,
+                  "kills": 5,
+                  "deaths": 5,
+                  "assists": 6,
+                  "side": 1
+                },
+                {
+                  "rating": 1.07,
+                  "acs": 192,
+                  "kast": 45,
+                  "adr": 121,
+                  "hs": 21,
+                  "fk": 1,
+                  "fd": 2,
+                  "kills": 7,
+                  "deaths": 10,
+                  "assists": 1,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 0.59,
+            "acs": 114,
+            "kast": 70,
+            "adr": 75,
+            "hs": 20,
+            "fk": 0,
+            "fd": 1,
+            "kills": 9,
+            "deaths": 16,
+            "assists": 5,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "LwVryLLiAVyCZbbb",
+            "player_info": {
+              "person_id": "2NhyZwykHjLSOeIl",
+              "id_name": "",
+              "real_name": "ปัญญวัต ทรัพย์ศิริโรจน์"
+            },
+            "career_info": {
+              "id_name": "Sushiboys"
+            },
+            "hero": {
+              "hero_zh": "幽影",
+              "hero_en": "Omen"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 1,
+              "three": 0,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 0.82,
+                  "acs": 126,
+                  "kast": 83,
+                  "adr": 73,
+                  "hs": 20,
+                  "fk": 0,
+                  "fd": 0,
+                  "kills": 6,
+                  "deaths": 6,
+                  "assists": 2,
+                  "side": 1
+                },
+                {
+                  "rating": 0.34,
+                  "acs": 103,
+                  "kast": 55,
+                  "adr": 77,
+                  "hs": 20,
+                  "fk": 0,
+                  "fd": 1,
+                  "kills": 3,
+                  "deaths": 10,
+                  "assists": 3,
+                  "side": 2
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "unique_id": "6rukh67SktQ1FRA7",
+        "match_id": "y2SNJJJmRwwrlTg7",
+        "box_number": 3,
+        "is_end": true,
+        "is_drop": false,
+        "map": {
+          "map_id": "CYcQSfWb3EEMiOcw",
+          "name_zh": "莲华古城",
+          "name_en": "Lotus"
+        },
+        "main_team": {
+          "team_id": "koTdGRJB86He394P",
+          "team_name": "Jade Lions"
+        },
+        "guest_team": {
+          "team_id": "2aOysZ1QaktiQEeF",
+          "team_name": "GODX"
+        },
+        "main_score": {
+          "total": 10
+        },
+        "guest_score": {
+          "total": 13
+        },
+        "round_detail": [
+          {
+            "win_team": 1,
+            "win_camp": 1,
+            "mode": 4
+          },
+          {
+            "win_team": 1,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 2
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 2
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 1,
+            "mode": 4
+          },
+          {
+            "win_team": 1,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 1,
+            "win_camp": 2,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 1,
+            "mode": 4
+          },
+          {
+            "win_team": 2,
+            "win_camp": 1,
+            "mode": 4
+          },
+          {
+            "win_team": 2,
+            "win_camp": 1,
+            "mode": 3
+          },
+          {
+            "win_team": 2,
+            "win_camp": 1,
+            "mode": 4
+          }
+        ],
+        "player_info": [
+          {
+            "rating": 0.49,
+            "acs": 124,
+            "kast": 65,
+            "adr": 104,
+            "hs": 24,
+            "fk": 2,
+            "fd": 7,
+            "kills": 9,
+            "deaths": 19,
+            "assists": 8,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "6rukh67SktQ1FRA7",
+            "player_info": {
+              "person_id": "24Sk2VLwUFrIJC6g",
+              "id_name": "",
+              "real_name": "George Lachica"
+            },
+            "career_info": {
+              "id_name": "Georggyyy"
+            },
+            "hero": {
+              "hero_zh": "幻棱",
+              "hero_en": "Waylay"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 0,
+              "three": 1,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 0.78,
+                  "acs": 200,
+                  "kast": 73,
+                  "adr": 159,
+                  "hs": 16,
+                  "fk": 1,
+                  "fd": 2,
+                  "kills": 7,
+                  "deaths": 10,
+                  "assists": 7,
+                  "side": 1
+                },
+                {
+                  "rating": 0.24,
+                  "acs": 55,
+                  "kast": 58,
+                  "adr": 53,
+                  "hs": 80,
+                  "fk": 1,
+                  "fd": 5,
+                  "kills": 2,
+                  "deaths": 9,
+                  "assists": 1,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.35,
+            "acs": 287,
+            "kast": 74,
+            "adr": 166,
+            "hs": 18,
+            "fk": 5,
+            "fd": 2,
+            "kills": 24,
+            "deaths": 17,
+            "assists": 4,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "6rukh67SktQ1FRA7",
+            "player_info": {
+              "person_id": "WuSFvYAi9VL3usBw",
+              "id_name": "",
+              "real_name": "Nathaniel Cabero"
+            },
+            "career_info": {
+              "id_name": "Nexi"
+            },
+            "hero": {
+              "hero_zh": "蝰蛇",
+              "hero_en": "Viper"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 4,
+              "three": 3,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.4,
+                  "acs": 284,
+                  "kast": 82,
+                  "adr": 163,
+                  "hs": 30,
+                  "fk": 2,
+                  "fd": 1,
+                  "kills": 12,
+                  "deaths": 8,
+                  "assists": 2,
+                  "side": 1
+                },
+                {
+                  "rating": 1.31,
+                  "acs": 291,
+                  "kast": 67,
+                  "adr": 168,
+                  "hs": 12,
+                  "fk": 3,
+                  "fd": 1,
+                  "kills": 12,
+                  "deaths": 9,
+                  "assists": 2,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 0.97,
+            "acs": 189,
+            "kast": 83,
+            "adr": 122,
+            "hs": 35,
+            "fk": 2,
+            "fd": 0,
+            "kills": 16,
+            "deaths": 17,
+            "assists": 11,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "6rukh67SktQ1FRA7",
+            "player_info": {
+              "person_id": "BBzC4ZwuVtuLcSzY",
+              "id_name": "",
+              "real_name": "Federico Evangelista"
+            },
+            "career_info": {
+              "id_name": "Papi"
+            },
+            "hero": {
+              "hero_zh": "幽影",
+              "hero_en": "Omen"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 2,
+              "three": 0,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.02,
+                  "acs": 170,
+                  "kast": 82,
+                  "adr": 109,
+                  "hs": 38,
+                  "fk": 1,
+                  "fd": 0,
+                  "kills": 7,
+                  "deaths": 7,
+                  "assists": 6,
+                  "side": 1
+                },
+                {
+                  "rating": 0.93,
+                  "acs": 207,
+                  "kast": 83,
+                  "adr": 135,
+                  "hs": 33,
+                  "fk": 1,
+                  "fd": 0,
+                  "kills": 9,
+                  "deaths": 10,
+                  "assists": 5,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.07,
+            "acs": 173,
+            "kast": 74,
+            "adr": 123,
+            "hs": 25,
+            "fk": 0,
+            "fd": 1,
+            "kills": 14,
+            "deaths": 14,
+            "assists": 9,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "6rukh67SktQ1FRA7",
+            "player_info": {
+              "person_id": "GUSvqyN8hcHy6tFD",
+              "id_name": "",
+              "real_name": "Michael James Lim Goopio"
+            },
+            "career_info": {
+              "id_name": "2ge"
+            },
+            "hero": {
+              "hero_zh": "黑梦",
+              "hero_en": "Fade"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 3,
+              "three": 1,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 1,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 0.96,
+                  "acs": 175,
+                  "kast": 73,
+                  "adr": 120,
+                  "hs": 20,
+                  "fk": 0,
+                  "fd": 1,
+                  "kills": 7,
+                  "deaths": 7,
+                  "assists": 4,
+                  "side": 1
+                },
+                {
+                  "rating": 1.17,
+                  "acs": 173,
+                  "kast": 75,
+                  "adr": 125,
+                  "hs": 32,
+                  "fk": 0,
+                  "fd": 0,
+                  "kills": 7,
+                  "deaths": 7,
+                  "assists": 5,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 0.84,
+            "acs": 150,
+            "kast": 52,
+            "adr": 105,
+            "hs": 18,
+            "fk": 2,
+            "fd": 2,
+            "kills": 12,
+            "deaths": 16,
+            "assists": 4,
+            "is_main": true,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "6rukh67SktQ1FRA7",
+            "player_info": {
+              "person_id": "l4ex3PgVAAMOrdY9",
+              "id_name": "",
+              "real_name": "Jerome Literal"
+            },
+            "career_info": {
+              "id_name": "Mojer"
+            },
+            "hero": {
+              "hero_zh": "雷兹",
+              "hero_en": "Raze"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 1,
+              "three": 1,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 0.32,
+                  "acs": 102,
+                  "kast": 36,
+                  "adr": 67,
+                  "hs": 11,
+                  "fk": 1,
+                  "fd": 2,
+                  "kills": 3,
+                  "deaths": 9,
+                  "assists": 2,
+                  "side": 1
+                },
+                {
+                  "rating": 1.32,
+                  "acs": 196,
+                  "kast": 67,
+                  "adr": 140,
+                  "hs": 23,
+                  "fk": 1,
+                  "fd": 0,
+                  "kills": 9,
+                  "deaths": 7,
+                  "assists": 2,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.2,
+            "acs": 268,
+            "kast": 83,
+            "adr": 189,
+            "hs": 29,
+            "fk": 2,
+            "fd": 3,
+            "kills": 22,
+            "deaths": 16,
+            "assists": 5,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "6rukh67SktQ1FRA7",
+            "player_info": {
+              "person_id": "RUrA1Kxw6MzUMzxk",
+              "id_name": "",
+              "real_name": "อภิวัฒน์ อภิรักษ์สุขุมาล"
+            },
+            "career_info": {
+              "id_name": "GarnetS"
+            },
+            "hero": {
+              "hero_zh": "雷兹",
+              "hero_en": "Raze"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 7,
+              "three": 0,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.11,
+                  "acs": 282,
+                  "kast": 92,
+                  "adr": 178,
+                  "hs": 38,
+                  "fk": 2,
+                  "fd": 1,
+                  "kills": 11,
+                  "deaths": 9,
+                  "assists": 1,
+                  "side": 1
+                },
+                {
+                  "rating": 1.3,
+                  "acs": 254,
+                  "kast": 73,
+                  "adr": 201,
+                  "hs": 21,
+                  "fk": 0,
+                  "fd": 2,
+                  "kills": 11,
+                  "deaths": 7,
+                  "assists": 4,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.25,
+            "acs": 217,
+            "kast": 78,
+            "adr": 150,
+            "hs": 28,
+            "fk": 4,
+            "fd": 4,
+            "kills": 19,
+            "deaths": 13,
+            "assists": 4,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "6rukh67SktQ1FRA7",
+            "player_info": {
+              "person_id": "zlrzgjhU8AW7uN2n",
+              "id_name": "",
+              "real_name": "จิรายุ สามนวล"
+            },
+            "career_info": {
+              "id_name": "KRX"
+            },
+            "hero": {
+              "hero_zh": "零",
+              "hero_en": "Cypher"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 6,
+              "three": 0,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 1,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 0.67,
+                  "acs": 106,
+                  "kast": 67,
+                  "adr": 88,
+                  "hs": 24,
+                  "fk": 1,
+                  "fd": 3,
+                  "kills": 5,
+                  "deaths": 7,
+                  "assists": 1,
+                  "side": 1
+                },
+                {
+                  "rating": 1.88,
+                  "acs": 340,
+                  "kast": 91,
+                  "adr": 217,
+                  "hs": 31,
+                  "fk": 3,
+                  "fd": 1,
+                  "kills": 14,
+                  "deaths": 6,
+                  "assists": 3,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 0.86,
+            "acs": 212,
+            "kast": 70,
+            "adr": 127,
+            "hs": 19,
+            "fk": 4,
+            "fd": 2,
+            "kills": 17,
+            "deaths": 19,
+            "assists": 7,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "6rukh67SktQ1FRA7",
+            "player_info": {
+              "person_id": "AbzU5err4M8ENTQh",
+              "id_name": "",
+              "real_name": "Anupong Preamsak"
+            },
+            "career_info": {
+              "id_name": "thyy"
+            },
+            "hero": {
+              "hero_zh": "霓虹",
+              "hero_en": "Neon"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 1,
+              "three": 1,
+              "four": 0,
+              "five": 1
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.07,
+                  "acs": 272,
+                  "kast": 67,
+                  "adr": 144,
+                  "hs": 11,
+                  "fk": 3,
+                  "fd": 1,
+                  "kills": 12,
+                  "deaths": 9,
+                  "assists": 2,
+                  "side": 1
+                },
+                {
+                  "rating": 0.64,
+                  "acs": 148,
+                  "kast": 73,
+                  "adr": 109,
+                  "hs": 35,
+                  "fk": 1,
+                  "fd": 1,
+                  "kills": 5,
+                  "deaths": 10,
+                  "assists": 5,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 0.82,
+            "acs": 136,
+            "kast": 78,
+            "adr": 86,
+            "hs": 45,
+            "fk": 2,
+            "fd": 2,
+            "kills": 11,
+            "deaths": 14,
+            "assists": 6,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "6rukh67SktQ1FRA7",
+            "player_info": {
+              "person_id": "H3iGErM74STLFDy4",
+              "id_name": "",
+              "real_name": "อิทธิฤทธิ์ งามสอาด"
+            },
+            "career_info": {
+              "id_name": "foxz"
+            },
+            "hero": {
+              "hero_zh": "黑梦",
+              "hero_en": "Fade"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 1,
+              "three": 0,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 0,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 0.89,
+                  "acs": 161,
+                  "kast": 83,
+                  "adr": 108,
+                  "hs": 47,
+                  "fk": 0,
+                  "fd": 1,
+                  "kills": 7,
+                  "deaths": 7,
+                  "assists": 2,
+                  "side": 1
+                },
+                {
+                  "rating": 0.73,
+                  "acs": 109,
+                  "kast": 73,
+                  "adr": 61,
+                  "hs": 43,
+                  "fk": 2,
+                  "fd": 1,
+                  "kills": 4,
+                  "deaths": 7,
+                  "assists": 4,
+                  "side": 2
+                }
+              ]
+            }
+          },
+          {
+            "rating": 1.26,
+            "acs": 185,
+            "kast": 78,
+            "adr": 122,
+            "hs": 24,
+            "fk": 0,
+            "fd": 0,
+            "kills": 14,
+            "deaths": 13,
+            "assists": 12,
+            "is_main": false,
+            "match_id": "y2SNJJJmRwwrlTg7",
+            "valorant_round_id": "6rukh67SktQ1FRA7",
+            "player_info": {
+              "person_id": "2NhyZwykHjLSOeIl",
+              "id_name": "",
+              "real_name": "ปัญญวัต ทรัพย์ศิริโรจน์"
+            },
+            "career_info": {
+              "id_name": "Sushiboys"
+            },
+            "hero": {
+              "hero_zh": "幽影",
+              "hero_en": "Omen"
+            },
+            "multi_kills": {
+              "available": true,
+              "two": 2,
+              "three": 1,
+              "four": 0,
+              "five": 0
+            },
+            "clutches": {
+              "available": true,
+              "one_v_one": 0,
+              "one_v_two": 0,
+              "one_v_three": 1,
+              "one_v_four": 0,
+              "one_v_five": 0
+            },
+            "side_stats": {
+              "available": true,
+              "list": [
+                {
+                  "rating": 1.12,
+                  "acs": 173,
+                  "kast": 83,
+                  "adr": 112,
+                  "hs": 21,
+                  "fk": 0,
+                  "fd": 0,
+                  "kills": 7,
+                  "deaths": 7,
+                  "assists": 4,
+                  "side": 1
+                },
+                {
+                  "rating": 1.42,
+                  "acs": 199,
+                  "kast": 73,
+                  "adr": 134,
+                  "hs": 28,
+                  "fk": 0,
+                  "fd": 0,
+                  "kills": 7,
+                  "deaths": 6,
+                  "assists": 8,
+                  "side": 2
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,3 +1,5 @@
+import { useLiveResume } from './live-poll';
+import { livePollAllowed, livePollInterval } from './live-poll-policy';
 import { useQuery } from '@tanstack/react-query';
 import { DataError, fetchJson } from './errors';
 import { dataMode } from './repository';
@@ -18,6 +20,20 @@ const requireBff = () => { if (dataMode !== 'bff') throw new DataError('config',
 export function useRecordingIndex() {
   return useQuery({ queryKey: ['recordings', dataMode], queryFn: ({ signal }) => { requireBff(); return recordedRepository.index(signal); }, staleTime: Infinity, retry: false });
 }
-export function useRecordedDetail(kind: RecordedKind, id: string, live = false) {
-  return useQuery({ queryKey: ['core-detail', live ? 'live' : 'recorded', dataMode, kind, id], queryFn: ({ signal }) => { requireBff(); return recordedRepository.detail(kind, id, signal, live); }, staleTime: live ? 60000 : Infinity, retry: false });
+export function useRecordedDetail(kind: RecordedKind, id: string, live = false, cardVisible?: boolean, active = true) {
+  const track = live && kind === 'match';
+  const onScreen = active && (cardVisible ?? true);
+  const status = (data: Awaited<ReturnType<typeof recordedRepository.detail>> | undefined) =>
+    data?.kind === 'match' ? data.statusCode : undefined;
+  const result = useQuery({
+    queryKey: ['core-detail', live ? 'live' : 'recorded', dataMode, kind, id],
+    queryFn: ({ signal }) => { requireBff(); return recordedRepository.detail(kind, id, signal, live); },
+    enabled: q => !track || (cardVisible === undefined ? onScreen : livePollAllowed(onScreen,status(q.state.data),true)),
+    staleTime: live ? 60000 : Infinity, retry: false,
+    refetchOnWindowFocus: !track,
+    refetchIntervalInBackground: false,
+    refetchInterval: q => livePollInterval(track && onScreen,status(q.state.data),q.state.status==='error'),
+  });
+  useLiveResume(track && onScreen,track && livePollAllowed(onScreen,status(result.data)),!!result.data,result.refetch);
+  return result;
 }

@@ -12,6 +12,7 @@ export default function RootLayout() {
   const [client] = useState(() => new QueryClient());
   useEffect(() => {
     if (Platform.OS === 'web') return;
+    if (AppState.currentState != null) focusManager.setFocused(AppState.currentState === 'active');
     const sub = AppState.addEventListener('change', state => focusManager.setFocused(state === 'active'));
     return () => sub.remove();
   }, []);

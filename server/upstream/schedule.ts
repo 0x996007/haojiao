@@ -1,6 +1,6 @@
 import { z } from 'zod';
 // Evidence-only projection of the two verified public responses. Not the full app schedule DTO.
-const camp = z.object({ participant_id: z.string(), name_main: z.string(), name_short: z.string() });
+const camp = z.object({ participant_id: z.string(), name_main: z.string(), name_short: z.string(), icon: z.string().nullish() });
 export const indexResponseSchema = z.object({ code: z.literal(200), data: z.array(z.object({
   unique_id: z.string().min(1), game_id: z.string().min(1), match_start_time: z.number().int(), match_status: z.number().int(), match_num_type: z.number().int(),
   tournament_info: z.object({ tournament_id: z.string(), display_name: z.string() }),

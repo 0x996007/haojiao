@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-10T14:24:12.671Z",
+  "checks": [
+    {
+      "menu": "tournament",
+      "search": "源能国际邀请赛",
+      "id": "aJ2a9NTGusnpq6cm",
+      "name": "源能国际邀请赛 厦门",
+      "iconUrl": "https://files.haojiao.cc/cms/20251117/1763359205266.png",
+      "map": "https://files.haojiao.cc/cms/20240613/1718259564729.png"
+    },
+    {
+      "menu": "team",
+      "search": "Leviatán",
+      "id": "1dcrEchr3gawICgu",
+      "name": "Leviatán",
+      "iconUrl": "https://files.haojiao.cc/cms/20240516/1715851165670.png"
+    },
+    {
+      "menu": "player",
+      "search": "erde",
+      "id": "rYivH2wSFKWYTIPj",
+      "name": "erde",
+      "iconUrl": "https://files.haojiao.cc/cms/20260925/1790343002308.png"
+    },
+    {
+      "menu": "schedule",
+      "date": "2026-12-10",
+      "total": 4,
+      "matchId": "rlaTiz3lkLw9LUR8",
+      "home": "T4ylU628DfGcc2cf",
+      "away": "9TDxKtGZzcShtYzS",
+      "tournament": "hBk371U4taKwDJ6G",
+      "matchMap": {
+        "id": "d3sIAlBYtJcgl1rW",
+        "iconUrl": "https://files.haojiao.cc/cms/20230519/1684479812495.jpg"
+      },
+      "scoreHidden": true
+    },
+    {
+      "asset": "https://files.haojiao.cc/cms/20240516/1715851165670.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "asset": "https://files.haojiao.cc/cms/20260925/1790343002308.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "asset": "https://files.haojiao.cc/cms/20240613/1718259564729.png",
+      "status": 200,
+      "contentType": "image/png"
+    }
+  ]
+}

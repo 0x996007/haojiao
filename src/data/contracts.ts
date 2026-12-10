@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
 export const statusSchema = z.enum(['scheduled', 'live', 'completed', 'postponed', 'cancelled', 'unknown']);
-export const teamSchema = z.object({ id: z.string(), name: z.string(), shortName: z.string() });
+export const teamSchema = z.object({ id: z.string(), name: z.string(), shortName: z.string(), iconUrl: z.string().nullable().optional() });
 export const sourceSchema = z.object({
   mode: z.enum(['sample', 'live']), label: z.string(), updatedAt: z.iso.datetime(),
   snapshotId: z.string(),
@@ -50,6 +50,7 @@ export const detailSchema = z.object({
 });
 export const dateSchema = z.iso.date();
 export const scheduleQuerySchema = z.object({
+  sort: z.enum(['earliest', 'latest']).optional(),
   date: dateSchema.optional(), anchorDate: dateSchema.optional(), region: z.enum(['all', 'CN', 'Pacific', 'Americas', 'EMEA']).default('all'),
   level: z.enum(['all', 'S', 'A', 'B', 'C']).default('all'),
   status: z.enum(['all', 'scheduled', 'live', 'completed', 'postponed', 'cancelled']).default('all'),

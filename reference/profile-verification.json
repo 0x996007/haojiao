@@ -1,0 +1,137 @@
+[
+  {
+    "kind": "team",
+    "id": "1dcrEchr3gawICgu",
+    "section": "career",
+    "groups": {
+      "现役阵容": 5,
+      "历史成员": 25,
+      "组织人员": 18
+    },
+    "matches": 0,
+    "hasMore": false,
+    "at": "2026-12-10T13:39:10.365Z"
+  },
+  {
+    "kind": "team",
+    "id": "1dcrEchr3gawICgu",
+    "section": "honors",
+    "groups": {
+      "荣誉": 12
+    },
+    "matches": 0,
+    "hasMore": true,
+    "at": "2026-12-10T13:39:10.546Z"
+  },
+  {
+    "kind": "team",
+    "id": "1dcrEchr3gawICgu",
+    "section": "matches",
+    "groups": {},
+    "matches": 12,
+    "hasMore": true,
+    "at": "2026-12-10T13:39:10.675Z"
+  },
+  {
+    "kind": "team",
+    "id": "1dcrEchr3gawICgu",
+    "section": "stats",
+    "groups": {
+      "地图与特工阵容": 4
+    },
+    "matches": 0,
+    "hasMore": false,
+    "at": "2026-12-10T13:39:10.762Z"
+  },
+  {
+    "kind": "player",
+    "id": "rYivH2wSFKWYTIPj",
+    "section": "career",
+    "groups": {
+      "历史归属": 5
+    },
+    "matches": 0,
+    "hasMore": false,
+    "at": "2026-12-10T13:39:10.881Z"
+  },
+  {
+    "kind": "player",
+    "id": "rYivH2wSFKWYTIPj",
+    "section": "honors",
+    "groups": {
+      "荣誉": 10
+    },
+    "matches": 0,
+    "hasMore": false,
+    "at": "2026-12-10T13:39:11.026Z"
+  },
+  {
+    "kind": "player",
+    "id": "rYivH2wSFKWYTIPj",
+    "section": "matches",
+    "groups": {},
+    "matches": 12,
+    "hasMore": true,
+    "at": "2026-12-10T13:39:11.128Z"
+  },
+  {
+    "kind": "player",
+    "id": "rYivH2wSFKWYTIPj",
+    "section": "stats",
+    "groups": {
+      "生涯统计": 1,
+      "特工统计": 2
+    },
+    "matches": 0,
+    "hasMore": false,
+    "at": "2026-12-10T13:39:11.201Z"
+  },
+  {
+    "section": "player-match-pagination",
+    "page2": 12,
+    "overlap": 0
+  },
+  {
+    "section": "player-regions",
+    "roots": 6,
+    "asiaChildren": 50
+  },
+  {
+    "section": "settings",
+    "empty": "rYivH2wSFKWYTIPj",
+    "filled": "8pE1b6eKyQdsbNSD",
+    "groups": [
+      "鼠标",
+      "准星",
+      "雷达",
+      "画面",
+      "键位"
+    ]
+  },
+  {
+    "section": "catalog",
+    "kind": "team",
+    "filters": {
+      "region": "CN",
+      "teamStatus": "1"
+    },
+    "total": 10
+  },
+  {
+    "section": "catalog",
+    "kind": "player",
+    "filters": {
+      "careerType": "2"
+    },
+    "total": 1517
+  },
+  {
+    "section": "catalog",
+    "kind": "player",
+    "filters": {
+      "country": "中国",
+      "careerType": "1"
+    },
+    "total": 11
+  }
+]

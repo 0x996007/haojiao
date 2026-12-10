@@ -46,7 +46,7 @@ export class UpstreamClient {
   lastSuccessAt: string | null = null;
   constructor(private readonly protocol: Protocol, private readonly fetcher: typeof fetch = fetch, private readonly timeoutMs = 10000) {}
   async request(path: string, method: 'GET' | 'POST', data: Record<string, unknown>, signal?: AbortSignal): Promise<{ payload: unknown; meta: RequestMeta }> {
-    if (![...Object.values(endpoints), '/api/v2/match/list_index', '/api/v1/match/match_calendar', '/api/v1/team/list', '/api/v1/player/list', '/api/v1/tournament/list'].includes(path)) throw new UpstreamError('UNSUPPORTED_ENDPOINT', 400);
+    if (![...Object.values(endpoints), '/api/v1/foresight/recent_big_match', '/api/v1/foresight/fight_big_match', '/api/v1/foresight/valorant_map', '/api/v1/foresight/valorant_player', '/api/v1/match/get_valorant_round', '/api/v1/match/list_visitor', '/api/v1/hot/tournament_recommend', '/api/v2/match/list_index', '/api/v1/match/match_calendar', '/api/v1/team/roster', '/api/v1/national/list', '/api/v1/player/list_by_national', '/api/v1/team/get_stats', '/api/v1/team/reward', '/api/v1/player/career_info', '/api/v1/player/achievement', '/api/v1/player/get_prosettings', '/api/v1/player/get_valorant_hero_data', '/api/v1/match/get_valorant_player_match', '/api/v1/team/list', '/api/v1/player/list', '/api/v1/tournament/stage_with_group', '/api/v1/tournament/stage_with_bracket', '/api/v1/tournament/get_bonus', '/api/v1/tournament/get_valorant_stats', '/api/v1/tournament/integral/table/v2', '/api/v1/tournament/list'].includes(path)) throw new UpstreamError('UNSUPPORTED_ENDPOINT', 400);
     const controller = new AbortController();
     let timedOut = false;
     const cancel = () => controller.abort();

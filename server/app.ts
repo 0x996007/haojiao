@@ -1,5 +1,15 @@
+import { loadProfile, loadPlayerRegions } from './upstream/profile-extras';
+import { profileKind, profilePage, profileSection } from '../src/data/profile-extras';
+import { loadAwards, loadTournamentStats, loadBracket } from './upstream/tournament-results';
+import { loadStages, loadStandings, loadStageMatches } from './upstream/tournament-stage';
+import { entityId, stageQuery, stageMatchesQuery, bracketQuery } from '../src/data/tournament-stage';
+import { loadPreview } from './upstream/match-preview';
+import { previewQuery } from '../src/data/match-preview';
+import { loadMatchData } from './upstream/match-data';
+import { calendarQuerySchema } from '../src/data/calendar';
+import { loadCalendar, loadHotTournaments } from './upstream/calendar';
 import { loadLiveSchedule, loadLiveDirectory } from './upstream/live-list';
-import { liveDirectoryQuerySchema } from '../src/data/live-contracts';
+import { playerDirectoryQuery, teamDirectoryQuery, tournamentDirectoryQuery } from '../src/data/live-contracts';
 import { UpstreamClient, UpstreamError } from './upstream/client';
 import { loadLiveDetail } from './upstream/details';
 import { recordedKindSchema } from '../src/data/recorded-contracts';
@@ -27,6 +37,78 @@ export function createBff(mode: string = 'sample', recordingLoader: RecordingLoa
     try {
       const url = new URL(req.url ?? '/', 'http://localhost');
       if (url.pathname === '/health') { send(200, { status: 'ok', mode, upstreamConfigured: !!upstream, upstreamConnected: !!upstream?.lastSuccessAt, lastUpstreamSuccessAt: upstream?.lastSuccessAt ?? null }); return; }
+      const preview = /^\/v1\/live\/match-preview\/([^/]+)$/.exec(url.pathname);
+      if (preview) {
+        const q = previewQuery.parse(Object.fromEntries(url.searchParams));
+        if (mode === 'sample' || !upstream) throw new UpstreamError('UPSTREAM_NOT_CONFIGURED', 503);
+        const controller = new AbortController();
+        const cancel = () => { if (!res.writableEnded) controller.abort(); };
+        res.once('close', cancel);
+        try { send(200, await loadPreview(upstream, decodeURIComponent(preview[1]), q, controller.signal)); }
+        finally { res.removeListener('close', cancel); }
+        return;
+      }
+      if (url.pathname === '/v1/live/player-regions') {
+        const {parent} = z.object({parent:entityId.optional()}).strict().parse(Object.fromEntries(url.searchParams));
+        if (mode === 'sample' || !upstream) throw new UpstreamError('UPSTREAM_NOT_CONFIGURED',503);
+        const controller = new AbortController();
+        const cancel = () => { if (!res.writableEnded) controller.abort(); };
+        res.once('close',cancel);
+        try { send(200,await loadPlayerRegions(upstream,parent,controller.signal)); }
+        finally { res.removeListener('close',cancel); }
+        return;
+      }
+      const profile = /^\/v1\/live\/profile\/(team|player)\/([^/]+)\/([^/]+)$/.exec(url.pathname);
+      if (profile) {
+        const kind = profileKind.parse(profile[1]);
+        const id = entityId.parse(decodeURIComponent(profile[2]));
+        const section = profileSection.parse(profile[3]);
+        const {page} = profilePage.parse(Object.fromEntries(url.searchParams));
+        if (page !== 1 && section !== 'honors' && section !== 'matches') throw new UpstreamError('INVALID_INPUT',400);
+        if (mode === 'sample' || !upstream) throw new UpstreamError('UPSTREAM_NOT_CONFIGURED',503);
+        const controller = new AbortController();
+        const cancel = () => { if (!res.writableEnded) controller.abort(); };
+        res.once('close',cancel);
+        try { send(200,await loadProfile(upstream,kind,id,section,page,controller.signal)); }
+        finally { res.removeListener('close',cancel); }
+        return;
+      }
+      const tournamentStage = /^\/v1\/live\/tournament-stage\/([^/]+)\/(stages|standings|matches|awards|stats|bracket)$/.exec(url.pathname);
+      if (tournamentStage) {
+        const id = entityId.parse(decodeURIComponent(tournamentStage[1]));
+        const params = Object.fromEntries(url.searchParams);
+        if (mode === 'sample' || !upstream) throw new UpstreamError('UPSTREAM_NOT_CONFIGURED', 503);
+        const controller = new AbortController();
+        const cancel = () => { if (!res.writableEnded) controller.abort(); };
+        res.once('close', cancel);
+        try {
+          if (tournamentStage[2] === 'stages') {
+            z.object({}).strict().parse(params);
+            send(200, await loadStages(upstream, id, controller.signal));
+          } else if (tournamentStage[2] === 'standings') {
+            send(200, await loadStandings(upstream, id, stageQuery.parse(params).stage, controller.signal));
+          } else if (tournamentStage[2] === 'bracket') {
+            const q = bracketQuery.parse(params);
+            send(200, await loadBracket(upstream, q.stage, q.group, controller.signal));
+          } else if (tournamentStage[2] === 'awards' || tournamentStage[2] === 'stats') {
+            z.object({}).strict().parse(params);
+            const load = tournamentStage[2] === 'awards' ? loadAwards : loadTournamentStats;
+            send(200, await load(upstream, id, controller.signal));
+          } else {
+            send(200, await loadStageMatches(upstream, id, stageMatchesQuery.parse(params), controller.signal));
+          }
+        } finally { res.removeListener('close', cancel); }
+        return;
+      }
+      const matchData=/^\/v1\/live\/match-data\/([^/]+)$/.exec(url.pathname);
+      if(matchData) {
+        z.object({}).strict().parse(Object.fromEntries(url.searchParams));
+        if(mode==='sample'||!upstream) throw new UpstreamError('UPSTREAM_NOT_CONFIGURED',503);
+        const controller=new AbortController();const cancel=()=>{if(!res.writableEnded)controller.abort();};res.once('close',cancel);
+        try {send(200,await loadMatchData(upstream,decodeURIComponent(matchData[1]),controller.signal));}
+        finally {res.removeListener('close',cancel);}
+        return;
+      }
       const liveDetail = /^\/v1\/live\/details\/(team|player|tournament|match)\/([^/]+)$/.exec(url.pathname);
       if (liveDetail) {
         z.object({}).strict().parse(Object.fromEntries(url.searchParams));
@@ -38,6 +120,17 @@ export function createBff(mode: string = 'sample', recordingLoader: RecordingLoa
         finally { res.removeListener('close', cancel); }
         return;
       }
+      if (url.pathname === '/v1/live/calendar' || url.pathname === '/v1/live/hot-tournaments') {
+        if(mode==='sample'||!upstream) throw new UpstreamError('UPSTREAM_NOT_CONFIGURED',503);
+        const controller=new AbortController();
+        const cancel=()=>{if(!res.writableEnded)controller.abort();};res.once('close',cancel);
+        try {
+          const params=Object.fromEntries(url.searchParams);
+          if(url.pathname==='/v1/live/calendar') send(200,await loadCalendar(upstream,calendarQuerySchema.strict().parse(params),controller.signal));
+          else { z.object({}).strict().parse(params);send(200,await loadHotTournaments(upstream,controller.signal)); }
+        } finally {res.removeListener('close',cancel);}
+        return;
+      }
       const liveCatalog = /^\/v1\/live\/catalog\/(team|player|tournament)$/.exec(url.pathname);
       if ((url.pathname === '/v1/schedule' && mode === 'live') || liveCatalog) {
         if (mode === 'sample' || !upstream) throw new UpstreamError('UPSTREAM_NOT_CONFIGURED', 503);
@@ -46,7 +139,7 @@ export function createBff(mode: string = 'sample', recordingLoader: RecordingLoa
         res.once('close', cancel);
         try {
           const params = Object.fromEntries(url.searchParams);
-          send(200, liveCatalog ? await loadLiveDirectory(upstream, liveCatalog[1] as 'team'|'player'|'tournament', liveDirectoryQuerySchema.strict().parse(params), controller.signal) : await loadLiveSchedule(upstream, scheduleQuerySchema.strict().parse(params), controller.signal));
+          send(200, liveCatalog ? await loadLiveDirectory(upstream, liveCatalog[1] as 'team'|'player'|'tournament', (liveCatalog[1] === 'tournament' ? tournamentDirectoryQuery : liveCatalog[1] === 'team' ? teamDirectoryQuery : playerDirectoryQuery).parse(params), controller.signal) : await loadLiveSchedule(upstream, scheduleQuerySchema.strict().parse(params), controller.signal));
         } finally { res.removeListener('close', cancel); }
         return;
       }

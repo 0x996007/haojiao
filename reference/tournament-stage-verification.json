@@ -1,0 +1,83 @@
+{
+  "tournamentId": "aJ2a9NTGusnpq6cm",
+  "filters": {
+    "region": "CN",
+    "level": "S",
+    "year": "2026",
+    "eventStatus": "3"
+  },
+  "directoryTotal": 3,
+  "stages": [
+    {
+      "id": "mJyAdIoidNij9eeh",
+      "name": "小组赛积分表",
+      "start": "2026-12-05T16:00:00.000Z",
+      "end": "2026-12-08T15:59:00.000Z",
+      "hasBracket": false,
+      "groups": [
+        {
+          "id": "PpQ5R6fENakGeSeW",
+          "name": "合作排名"
+        },
+        {
+          "id": "VBQh4Vr9nrKh5n8O",
+          "name": "战队排名"
+        }
+      ]
+    },
+    {
+      "id": "SxkP7CSJBIvxOlGG",
+      "name": "小组赛",
+      "start": "2026-12-05T16:00:00.000Z",
+      "end": "2026-12-07T16:00:00.000Z",
+      "hasBracket": false,
+      "groups": [
+        {
+          "id": "MKyFlDb1n1uMlzSC",
+          "name": "默认分组名"
+        }
+      ]
+    },
+    {
+      "id": "ZSx1S7g2SLnL6EQG",
+      "name": "淘汰赛",
+      "start": "2026-12-09T16:00:00.000Z",
+      "end": "2026-12-12T15:59:00.000Z",
+      "hasBracket": false,
+      "groups": [
+        {
+          "id": "pQwwA9b6eeR2tP4f",
+          "name": "默认分组名"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "dbsIwUjchzgzanHV",
+      "groupId": "PpQ5R6fENakGeSeW",
+      "rows": 3
+    },
+    {
+      "id": "dBI2bqQQTmcrW2bG",
+      "groupId": "VBQh4Vr9nrKh5n8O",
+      "rows": 6
+    }
+  ],
+  "emptyStageMatches": 0,
+  "groupMatches": [
+    {
+      "id": "eg2ZeBsRWYIldpSh",
+      "round": "淘汰赛 · 半决赛1"
+    },
+    {
+      "id": "LM59jooDvkSKPgj3",
+      "round": "淘汰赛 · 半决赛2"
+    },
+    {
+      "id": "OksQIYh9NY6WIDNs",
+      "round": "淘汰赛 · 总决赛"
+    }
+  ],
+  "verifiedAt": "2026-12-10T13:13:51.869Z"
+}

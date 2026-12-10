@@ -1,0 +1,57 @@
+{
+  "verifiedAt": "2026-12-10T13:19:54.789Z",
+  "id": "ROnDIFJUFQcvcffT",
+  "champion": {
+    "kind": "team",
+    "id": "UyZ5hCVrWnSbxZMJ",
+    "name": "TYLOO",
+    "available": true
+  },
+  "awards": 9,
+  "stats": 72,
+  "firstStat": {
+    "id": "dqnithSzRadiW32n",
+    "name": "swagzor",
+    "team": "NOVA",
+    "teamId": "lAvuB3JCl3CVSHmt",
+    "heroes": [
+      "霓虹",
+      "雷兹",
+      "幻棱"
+    ],
+    "metrics": {
+      "round_num": 494,
+      "acs": 252.78947368421052,
+      "adr": 162.32793522267207,
+      "kd": 1.1507936507936507,
+      "kda": 1.3862433862433863,
+      "kills": 435,
+      "deaths": 378,
+      "assists": 89,
+      "hs": 27.931174089068826,
+      "kast": 0,
+      "max_kills": 27,
+      "fk": 105,
+      "fd": 89
+    }
+  },
+  "globalPrize": "$1,000,000",
+  "bracketNodes": 0,
+  "additionalEmptyUpstreamBrackets": [
+    [
+      "ZQe3KLb9ntACnags",
+      "gy4IZj13RuIvpFnV",
+      "gljdrCTSxSg4ZLP5"
+    ],
+    [
+      "x58jnA1dv1CyStZm",
+      "Fr31Kk8vhcdEpGVf",
+      "IVPkDgxzMvujiTRD"
+    ],
+    [
+      "kHqFqBZv2hwv3K67",
+      "Q4bwwsy5H1OhAWgS",
+      "my16P4inVZFVMzKw"
+    ]
+  ]
+}

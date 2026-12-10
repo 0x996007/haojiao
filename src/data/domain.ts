@@ -27,7 +27,7 @@ export function scoreText(match: Match, hide: boolean) {
   if (['scheduled', 'postponed', 'cancelled'].includes(match.status)) return 'VS';
   return `${match.homeScore ?? '—'} : ${match.awayScore ?? '—'}`;
 }
-export function sortStats(rows: PlayerStats[], key: Metric, descending = true) {
+export function sortStats<T extends Pick<PlayerStats, 'metrics'>>(rows: T[], key: Metric, descending = true) {
   return [...rows].sort((a, b) => {
     const av = a.metrics[key], bv = b.metrics[key];
     if (av === null) return bv === null ? 0 : 1;

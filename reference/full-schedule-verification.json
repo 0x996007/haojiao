@@ -1,0 +1,1545 @@
+[
+  {
+    "name": "full-first",
+    "path": "/api/v1/match/list_visitor",
+    "method": "POST",
+    "request": {
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "page": 1,
+      "page_size": 12,
+      "zone_id": [],
+      "level": [],
+      "match_status": [],
+      "sort_by_start_time": 2,
+      "platform": "h5"
+    },
+    "httpStatus": 200,
+    "contentType": "text/plain",
+    "receivedAt": "2026-12-10T12:52:16.492Z",
+    "adapted": {
+      "items": [
+        {
+          "id": "FWUMPGkatzR39Sbw",
+          "tournamentId": "uzOIKwPiOZxSGYEy",
+          "tournament": "2026 无畏契约官方授权赛事 Project Blender",
+          "stage": "第三阶段总决赛 · 总决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-20T16:00:00.000Z",
+          "bestOf": 5,
+          "status": "scheduled",
+          "home": null,
+          "away": null,
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "gFmkr3E1WmySbNc5",
+          "tournamentId": "IYaB27HEvltlKoWt",
+          "tournament": "GES ASIA 无畏契约邀请赛",
+          "stage": "表演赛 · 第2天第2场",
+          "region": null,
+          "level": "B",
+          "startsAt": "2026-12-20T08:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "8LCK7oKxHAqmdVF1",
+            "name": "Nongshim RedForce",
+            "shortName": "NS"
+          },
+          "away": {
+            "id": "O4szUidjKwd66hYB",
+            "name": "QT DIG∞",
+            "shortName": "QTD"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "P24pF5vNoUvjJuWw",
+          "tournamentId": "tr18q88jD2R4Eriv",
+          "tournament": "2026 全国大赛 全国大赛总决赛",
+          "stage": "总决赛 · 总决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-20T05:00:00.000Z",
+          "bestOf": 5,
+          "status": "scheduled",
+          "home": null,
+          "away": null,
+          "homeScore": 0,
+          "awayScore": 0
+        },
+        {
+          "id": "WwcbIAVD6FDFe6Jb",
+          "tournamentId": "IYaB27HEvltlKoWt",
+          "tournament": "GES ASIA 无畏契约邀请赛",
+          "stage": "表演赛 · 第2天第1场",
+          "region": null,
+          "level": "B",
+          "startsAt": "2026-12-20T05:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "RwLLk3YUka34mcnV",
+            "name": "Gen.G Esports",
+            "shortName": "GEN"
+          },
+          "away": {
+            "id": "4nHQ9GnThOnSTAgS",
+            "name": "Rex Regum Qeon",
+            "shortName": "RRQ"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "uHMmjpbh8sSWRZlL",
+          "tournamentId": "uzOIKwPiOZxSGYEy",
+          "tournament": "2026 无畏契约官方授权赛事 Project Blender",
+          "stage": "第三阶段总决赛 · 半决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-19T16:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": null,
+          "away": null,
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "Obw9zfRbZ3reSOQc",
+          "tournamentId": "uzOIKwPiOZxSGYEy",
+          "tournament": "2026 无畏契约官方授权赛事 Project Blender",
+          "stage": "第三阶段总决赛 · 半决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-19T13:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": null,
+          "away": null,
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "PW4mDQYgPVdUcpbV",
+          "tournamentId": "tr18q88jD2R4Eriv",
+          "tournament": "2026 全国大赛 全国大赛总决赛",
+          "stage": "总决赛 · 半决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-19T08:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "zpNf6TQIUZNspYSj",
+            "name": "A Team",
+            "shortName": "AT"
+          },
+          "away": {
+            "id": "yNQA6IsaC1duAc9R",
+            "name": "VLG电子竞技俱乐部",
+            "shortName": "VLG"
+          },
+          "homeScore": 0,
+          "awayScore": 0
+        },
+        {
+          "id": "79NTaWDAcqoFibbt",
+          "tournamentId": "IYaB27HEvltlKoWt",
+          "tournament": "GES ASIA 无畏契约邀请赛",
+          "stage": "表演赛 · 第1天第2场",
+          "region": null,
+          "level": "B",
+          "startsAt": "2026-12-19T08:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "RwLLk3YUka34mcnV",
+            "name": "Gen.G Esports",
+            "shortName": "GEN"
+          },
+          "away": {
+            "id": "O4szUidjKwd66hYB",
+            "name": "QT DIG∞",
+            "shortName": "QTD"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "tPzW7kGCS9oBGr38",
+          "tournamentId": "tr18q88jD2R4Eriv",
+          "tournament": "2026 全国大赛 全国大赛总决赛",
+          "stage": "总决赛 · 半决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-19T05:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "jmkOJUpCxQfvBI8L",
+            "name": "AQ电子竞技俱乐部",
+            "shortName": "AQ"
+          },
+          "away": {
+            "id": "782O8CkhpyYB4LIW",
+            "name": "Unsettled Resentment",
+            "shortName": "UR"
+          },
+          "homeScore": 0,
+          "awayScore": 0
+        },
+        {
+          "id": "bs8S9xd7fnGYgQBn",
+          "tournamentId": "IYaB27HEvltlKoWt",
+          "tournament": "GES ASIA 无畏契约邀请赛",
+          "stage": "表演赛 · 第1天第1场",
+          "region": null,
+          "level": "B",
+          "startsAt": "2026-12-19T05:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "8LCK7oKxHAqmdVF1",
+            "name": "Nongshim RedForce",
+            "shortName": "NS"
+          },
+          "away": {
+            "id": "4nHQ9GnThOnSTAgS",
+            "name": "Rex Regum Qeon",
+            "shortName": "RRQ"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "pT5cPKMKqB5El7ws",
+          "tournamentId": "uzOIKwPiOZxSGYEy",
+          "tournament": "2026 无畏契约官方授权赛事 Project Blender",
+          "stage": "第三阶段总决赛 · 1/4决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-18T19:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "he4glo5N8INfVcDY",
+            "name": "BBL Esports",
+            "shortName": "BBL"
+          },
+          "away": {
+            "id": "GDMPEBAAxfQwWZPl",
+            "name": "Gentle Mates",
+            "shortName": "M8"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "l13InBFBg54e2eIm",
+          "tournamentId": "uzOIKwPiOZxSGYEy",
+          "tournament": "2026 无畏契约官方授权赛事 Project Blender",
+          "stage": "第三阶段总决赛 · 1/4决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-18T16:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "UUhHPJiY4npmsig4",
+            "name": "CGN Esports",
+            "shortName": "CGN"
+          },
+          "away": {
+            "id": "TQIYiwOhBPzCqPCF",
+            "name": "Team Liquid",
+            "shortName": "TL"
+          },
+          "homeScore": null,
+          "awayScore": null
+        }
+      ],
+      "total": 19870,
+      "page": 1,
+      "pageSize": 12,
+      "hasMore": true,
+      "source": {
+        "mode": "live",
+        "label": "号角实时接口 · 手动刷新",
+        "updatedAt": "2026-12-10T12:52:16.492Z",
+        "snapshotId": "2026-12-10T12:52:16.492Z"
+      }
+    }
+  },
+  {
+    "name": "full-second",
+    "path": "/api/v1/match/list_visitor",
+    "method": "POST",
+    "request": {
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "page": 2,
+      "page_size": 12,
+      "zone_id": [],
+      "level": [],
+      "match_status": [],
+      "sort_by_start_time": 2,
+      "platform": "h5"
+    },
+    "httpStatus": 200,
+    "contentType": "text/plain",
+    "receivedAt": "2026-12-10T12:52:16.744Z",
+    "adapted": {
+      "items": [
+        {
+          "id": "vNsgDdF8SNeqIwS1",
+          "tournamentId": "uzOIKwPiOZxSGYEy",
+          "tournament": "2026 无畏契约官方授权赛事 Project Blender",
+          "stage": "第三阶段总决赛 · 1/4决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-18T13:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "pgwQuLRai1otIy6q",
+            "name": "Eintracht Frankfurt",
+            "shortName": "SGE"
+          },
+          "away": {
+            "id": "KZSL6ILDpSbxIKn1",
+            "name": "Mandatory",
+            "shortName": "MDR"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "mkecg3lTmHW4ndVY",
+          "tournamentId": "ppJGLQTCWWZ8s9vA",
+          "tournament": "2026 解说主持杯 解说主持杯",
+          "stage": "淘汰赛 · 总决赛",
+          "region": null,
+          "level": "C",
+          "startsAt": "2026-12-18T11:00:00.000Z",
+          "bestOf": 5,
+          "status": "scheduled",
+          "home": {
+            "id": "P86s4ZGTfLDfHWkS",
+            "name": "好运来",
+            "shortName": "ATE"
+          },
+          "away": {
+            "id": "fFwSIVx2np76lWkJ",
+            "name": "黑铁集训营",
+            "shortName": "IRON"
+          },
+          "homeScore": 0,
+          "awayScore": 0
+        },
+        {
+          "id": "L8US6q3tCrvV385s",
+          "tournamentId": "uzOIKwPiOZxSGYEy",
+          "tournament": "2026 无畏契约官方授权赛事 Project Blender",
+          "stage": "第三阶段总决赛 · 1/4决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-18T10:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "9uLt3sTpPSvG8Pwq",
+            "name": "FUT Esports",
+            "shortName": "FUT"
+          },
+          "away": {
+            "id": "HpztMfGlhr5o3x2g",
+            "name": "Aurora Gaming",
+            "shortName": "AUR"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "fkP2qtbSgFEVftNA",
+          "tournamentId": "3yTSOQAK5fq1sT7g",
+          "tournament": "美洲启点赛 拉美预选赛决赛",
+          "stage": "淘汰赛 · 总决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-16T20:00:00.000Z",
+          "bestOf": 5,
+          "status": "scheduled",
+          "home": {
+            "id": "dpWyt86hRgKybwle",
+            "name": "9z Team",
+            "shortName": "9ZG"
+          },
+          "away": {
+            "id": "y3LGSkV7z4D51zWu",
+            "name": "LEONES",
+            "shortName": "LEO"
+          },
+          "homeScore": 0,
+          "awayScore": 0
+        },
+        {
+          "id": "V2ZCuSeSW17d5t3t",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "淘汰赛 · 总决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-14T01:00:00.000Z",
+          "bestOf": 5,
+          "status": "scheduled",
+          "home": null,
+          "away": null,
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "aKuxmjJRJQgZ7z3W",
+          "tournamentId": "kHqFqBZv2hwv3K67",
+          "tournament": "太平洋启点赛 东南亚预选赛季后赛",
+          "stage": "淘汰赛 · 决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-13T08:00:00.000Z",
+          "bestOf": 5,
+          "status": "scheduled",
+          "home": null,
+          "away": null,
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "2O3YlEvrCDzJ3By3",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "淘汰赛 · 半决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-13T03:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": null,
+          "away": null,
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "pJmWl9hSnMS3UYsx",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "淘汰赛 · 半决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-13T00:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": null,
+          "away": null,
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "dd6EYNjtNQefrtFl",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "淘汰赛 · 1/4决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-12T23:00:00.000Z",
+          "bestOf": 1,
+          "status": "scheduled",
+          "home": null,
+          "away": null,
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "oNqeJRUfBwiyz4EA",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "淘汰赛 · 1/4决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-12T22:00:00.000Z",
+          "bestOf": 1,
+          "status": "scheduled",
+          "home": null,
+          "away": null,
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "OksQIYh9NY6WIDNs",
+          "tournamentId": "aJ2a9NTGusnpq6cm",
+          "tournament": "源能国际邀请赛 厦门",
+          "stage": "淘汰赛 · 总决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-12T09:00:00.000Z",
+          "bestOf": 5,
+          "status": "scheduled",
+          "home": {
+            "id": "1dcrEchr3gawICgu",
+            "name": "Leviatán",
+            "shortName": "LEV"
+          },
+          "away": null,
+          "homeScore": 0,
+          "awayScore": 0
+        },
+        {
+          "id": "hYrEgZ5oPHsC5AoQ",
+          "tournamentId": "kHqFqBZv2hwv3K67",
+          "tournament": "太平洋启点赛 东南亚预选赛季后赛",
+          "stage": "淘汰赛 · 败者组 决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-12T08:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": null,
+          "away": null,
+          "homeScore": null,
+          "awayScore": null
+        }
+      ],
+      "total": 19870,
+      "page": 2,
+      "pageSize": 12,
+      "hasMore": true,
+      "source": {
+        "mode": "live",
+        "label": "号角实时接口 · 手动刷新",
+        "updatedAt": "2026-12-10T12:52:16.744Z",
+        "snapshotId": "2026-12-10T12:52:16.744Z"
+      }
+    }
+  },
+  {
+    "name": "full-filter",
+    "path": "/api/v1/match/list_visitor",
+    "method": "POST",
+    "request": {
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "page": 1,
+      "page_size": 12,
+      "zone_id": [
+        "IIerS4nJPeymSOTF"
+      ],
+      "level": [
+        "S"
+      ],
+      "match_status": [
+        3
+      ],
+      "sort_by_start_time": 2,
+      "platform": "h5"
+    },
+    "httpStatus": 200,
+    "contentType": "text/plain",
+    "receivedAt": "2026-12-10T12:52:16.885Z",
+    "adapted": {
+      "items": [
+        {
+          "id": "fSgmSNutBSTGirP5",
+          "tournamentId": "ROnDIFJUFQcvcffT",
+          "tournament": "2026 冠军巡回赛 CN联赛 第二赛段",
+          "stage": "季后赛 · 总决赛",
+          "region": null,
+          "level": "S",
+          "startsAt": "2026-08-23T08:00:00.000Z",
+          "bestOf": 5,
+          "status": "completed",
+          "home": {
+            "id": "S594hqSJBYBGbfEE",
+            "name": "JDG电子竞技俱乐部",
+            "shortName": "JDG"
+          },
+          "away": {
+            "id": "UyZ5hCVrWnSbxZMJ",
+            "name": "TYLOO",
+            "shortName": "TYL"
+          },
+          "homeScore": 1,
+          "awayScore": 3
+        },
+        {
+          "id": "qUvHx67LNIDp3iV9",
+          "tournamentId": "ROnDIFJUFQcvcffT",
+          "tournament": "2026 冠军巡回赛 CN联赛 第二赛段",
+          "stage": "季后赛 · 败者组 决赛",
+          "region": null,
+          "level": "S",
+          "startsAt": "2026-08-22T08:00:00.000Z",
+          "bestOf": 5,
+          "status": "completed",
+          "home": {
+            "id": "gdqnSUpLlx4iV6au",
+            "name": "广州花都BLG",
+            "shortName": "BLG"
+          },
+          "away": {
+            "id": "UyZ5hCVrWnSbxZMJ",
+            "name": "TYLOO",
+            "shortName": "TYL"
+          },
+          "homeScore": 0,
+          "awayScore": 3
+        },
+        {
+          "id": "kekqOnASZZGtm2bh",
+          "tournamentId": "ROnDIFJUFQcvcffT",
+          "tournament": "2026 冠军巡回赛 CN联赛 第二赛段",
+          "stage": "季后赛 · 败者组 半决赛",
+          "region": null,
+          "level": "S",
+          "startsAt": "2026-08-21T10:10:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "lAvuB3JCl3CVSHmt",
+            "name": "NOVA电子竞技俱乐部",
+            "shortName": "NOVA"
+          },
+          "away": {
+            "id": "UyZ5hCVrWnSbxZMJ",
+            "name": "TYLOO",
+            "shortName": "TYL"
+          },
+          "homeScore": 0,
+          "awayScore": 2
+        },
+        {
+          "id": "ctVoyRUm1coffMbW",
+          "tournamentId": "ROnDIFJUFQcvcffT",
+          "tournament": "2026 冠军巡回赛 CN联赛 第二赛段",
+          "stage": "季后赛 · 胜者组 决赛",
+          "region": null,
+          "level": "S",
+          "startsAt": "2026-08-21T08:00:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "S594hqSJBYBGbfEE",
+            "name": "JDG电子竞技俱乐部",
+            "shortName": "JDG"
+          },
+          "away": {
+            "id": "gdqnSUpLlx4iV6au",
+            "name": "广州花都BLG",
+            "shortName": "BLG"
+          },
+          "homeScore": 2,
+          "awayScore": 0
+        },
+        {
+          "id": "d1O5vBQsTYEhmJUk",
+          "tournamentId": "ROnDIFJUFQcvcffT",
+          "tournament": "2026 冠军巡回赛 CN联赛 第二赛段",
+          "stage": "季后赛 · 败者组 次轮",
+          "region": null,
+          "level": "S",
+          "startsAt": "2026-08-20T10:35:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "N9vFlF5iWKDVEnBn",
+            "name": "XLG电竞俱乐部",
+            "shortName": "XLG"
+          },
+          "away": {
+            "id": "lAvuB3JCl3CVSHmt",
+            "name": "NOVA电子竞技俱乐部",
+            "shortName": "NOVA"
+          },
+          "homeScore": 1,
+          "awayScore": 2
+        },
+        {
+          "id": "WoNjSzqainPSyULS",
+          "tournamentId": "ROnDIFJUFQcvcffT",
+          "tournament": "2026 冠军巡回赛 CN联赛 第二赛段",
+          "stage": "季后赛 · 败者组 次轮",
+          "region": null,
+          "level": "S",
+          "startsAt": "2026-08-20T08:00:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "UyZ5hCVrWnSbxZMJ",
+            "name": "TYLOO",
+            "shortName": "TYL"
+          },
+          "away": {
+            "id": "f9evIvOaEpLosAGm",
+            "name": "AG电子竞技俱乐部",
+            "shortName": "AG"
+          },
+          "homeScore": 2,
+          "awayScore": 0
+        },
+        {
+          "id": "zniSpJdbfHSWpiIm",
+          "tournamentId": "ROnDIFJUFQcvcffT",
+          "tournament": "2026 冠军巡回赛 CN联赛 第二赛段",
+          "stage": "季后赛 · 胜者组 次轮",
+          "region": null,
+          "level": "S",
+          "startsAt": "2026-08-19T11:30:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "gdqnSUpLlx4iV6au",
+            "name": "广州花都BLG",
+            "shortName": "BLG"
+          },
+          "away": {
+            "id": "N9vFlF5iWKDVEnBn",
+            "name": "XLG电竞俱乐部",
+            "shortName": "XLG"
+          },
+          "homeScore": 2,
+          "awayScore": 1
+        },
+        {
+          "id": "23UzFuGdJpUDzUYA",
+          "tournamentId": "ROnDIFJUFQcvcffT",
+          "tournament": "2026 冠军巡回赛 CN联赛 第二赛段",
+          "stage": "季后赛 · 胜者组 次轮",
+          "region": null,
+          "level": "S",
+          "startsAt": "2026-08-19T08:00:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "S594hqSJBYBGbfEE",
+            "name": "JDG电子竞技俱乐部",
+            "shortName": "JDG"
+          },
+          "away": {
+            "id": "UyZ5hCVrWnSbxZMJ",
+            "name": "TYLOO",
+            "shortName": "TYL"
+          },
+          "homeScore": 2,
+          "awayScore": 1
+        },
+        {
+          "id": "Y2CmS6bYY7oGqGJs",
+          "tournamentId": "ROnDIFJUFQcvcffT",
+          "tournament": "2026 冠军巡回赛 CN联赛 第二赛段",
+          "stage": "季后赛 · 败者组 首轮",
+          "region": null,
+          "level": "S",
+          "startsAt": "2026-08-16T10:30:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "oGJeZMVL7VeCbo5q",
+            "name": "TE溯电子竞技俱乐部",
+            "shortName": "TE"
+          },
+          "away": {
+            "id": "f9evIvOaEpLosAGm",
+            "name": "AG电子竞技俱乐部",
+            "shortName": "AG"
+          },
+          "homeScore": 1,
+          "awayScore": 2
+        },
+        {
+          "id": "NbKD4bwYx3kVqUkV",
+          "tournamentId": "ROnDIFJUFQcvcffT",
+          "tournament": "2026 冠军巡回赛 CN联赛 第二赛段",
+          "stage": "季后赛 · 败者组 首轮",
+          "region": null,
+          "level": "S",
+          "startsAt": "2026-08-16T08:00:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "lAvuB3JCl3CVSHmt",
+            "name": "NOVA电子竞技俱乐部",
+            "shortName": "NOVA"
+          },
+          "away": {
+            "id": "chUmTusw7Dvop1gn",
+            "name": "无锡TEC",
+            "shortName": "TEC"
+          },
+          "homeScore": 2,
+          "awayScore": 0
+        },
+        {
+          "id": "6pGvR7xuGuATMO2D",
+          "tournamentId": "ROnDIFJUFQcvcffT",
+          "tournament": "2026 冠军巡回赛 CN联赛 第二赛段",
+          "stage": "季后赛 · 胜者组 首轮",
+          "region": null,
+          "level": "S",
+          "startsAt": "2026-08-15T11:30:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "N9vFlF5iWKDVEnBn",
+            "name": "XLG电竞俱乐部",
+            "shortName": "XLG"
+          },
+          "away": {
+            "id": "f9evIvOaEpLosAGm",
+            "name": "AG电子竞技俱乐部",
+            "shortName": "AG"
+          },
+          "homeScore": 2,
+          "awayScore": 1
+        },
+        {
+          "id": "pbqeVThQxPo1KFvx",
+          "tournamentId": "ROnDIFJUFQcvcffT",
+          "tournament": "2026 冠军巡回赛 CN联赛 第二赛段",
+          "stage": "季后赛 · 胜者组 首轮",
+          "region": null,
+          "level": "S",
+          "startsAt": "2026-08-15T08:00:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "gdqnSUpLlx4iV6au",
+            "name": "广州花都BLG",
+            "shortName": "BLG"
+          },
+          "away": {
+            "id": "oGJeZMVL7VeCbo5q",
+            "name": "TE溯电子竞技俱乐部",
+            "shortName": "TE"
+          },
+          "homeScore": 2,
+          "awayScore": 1
+        }
+      ],
+      "total": 340,
+      "page": 1,
+      "pageSize": 12,
+      "hasMore": true,
+      "source": {
+        "mode": "live",
+        "label": "号角实时接口 · 手动刷新",
+        "updatedAt": "2026-12-10T12:52:16.885Z",
+        "snapshotId": "2026-12-10T12:52:16.885Z"
+      }
+    }
+  },
+  {
+    "name": "full-upcoming",
+    "path": "/api/v1/match/list_visitor",
+    "method": "POST",
+    "request": {
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "page": 1,
+      "page_size": 12,
+      "zone_id": [],
+      "level": [],
+      "match_status": [
+        1,
+        2,
+        4
+      ],
+      "sort_by_start_time": 1,
+      "platform": "h5"
+    },
+    "httpStatus": 200,
+    "contentType": "text/plain",
+    "receivedAt": "2026-12-10T12:52:16.972Z",
+    "adapted": {
+      "items": [
+        {
+          "id": "Dd2DakjhQA3WEUaq",
+          "tournamentId": "kHqFqBZv2hwv3K67",
+          "tournament": "太平洋启点赛 东南亚预选赛季后赛",
+          "stage": "淘汰赛 · 败者组 次轮",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-10T11:35:00.000Z",
+          "bestOf": 3,
+          "status": "live",
+          "home": {
+            "id": "iKBGtEihcxpFT9Oy",
+            "name": "Oasis Gaming",
+            "shortName": "OAS"
+          },
+          "away": {
+            "id": "byFqfVNOi1DGriqW",
+            "name": "Sharper Esports",
+            "shortName": "SPE"
+          },
+          "homeScore": 0,
+          "awayScore": 1
+        },
+        {
+          "id": "yxW7eYBbdmSMeSxk",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "小组赛 · 第一天",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-10T18:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "5Ss1jgpef747683W",
+            "name": "YFP",
+            "shortName": "YFP"
+          },
+          "away": {
+            "id": "gsVaNnjL3nFbmGWt",
+            "name": "G2 Esports",
+            "shortName": "G2"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "efugIFlLNoxLPDJ3",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "小组赛 · 第一天",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-10T18:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "HxkjQHJh4mC9GuS1",
+            "name": "LOUD",
+            "shortName": "LOUD"
+          },
+          "away": {
+            "id": "Eht7Jvbf3vaG5ugi",
+            "name": "Sentinels",
+            "shortName": "SEN"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "ZoTDHRDfVslr5yqx",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "小组赛 · 第一天",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-10T18:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "FubgsazIPnVJGH9P",
+            "name": "Shopify Rebellion Black",
+            "shortName": "SRB"
+          },
+          "away": {
+            "id": "mgun17auDGE97UBs",
+            "name": "100 Thieves",
+            "shortName": "100T"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "uS6QCNpSnJHSdcKC",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "小组赛 · 第一天",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-10T21:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "Z4adpFSuqGUHoFSn",
+            "name": "ENVY",
+            "shortName": "NV"
+          },
+          "away": {
+            "id": "YfvO6O1LfwI6D7Ic",
+            "name": "Fnatic",
+            "shortName": "FNC"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "ctFyOpT38xOBG9lh",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "小组赛 · 第一天",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-10T21:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "cfAviHGOJWxDtJsn",
+            "name": "ZETA DIVISION",
+            "shortName": "ZETA"
+          },
+          "away": {
+            "id": "Eht7Jvbf3vaG5ugi",
+            "name": "Sentinels",
+            "shortName": "SEN"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "Gc9smKwYVa5WjSCd",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "小组赛 · 第一天",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-11T00:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "ApibJApHhzchMkT3",
+            "name": "T1",
+            "shortName": "T1"
+          },
+          "away": {
+            "id": "gsVaNnjL3nFbmGWt",
+            "name": "G2 Esports",
+            "shortName": "G2"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "euzrJni8E7wxzxZ7",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "小组赛 · 第一天",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-11T00:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "5Ss1jgpef747683W",
+            "name": "YFP",
+            "shortName": "YFP"
+          },
+          "away": {
+            "id": "YfvO6O1LfwI6D7Ic",
+            "name": "Fnatic",
+            "shortName": "FNC"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "hWjrSeFQICp96dv4",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "小组赛 · 第一天",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-11T00:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "HxkjQHJh4mC9GuS1",
+            "name": "LOUD",
+            "shortName": "LOUD"
+          },
+          "away": {
+            "id": "mgun17auDGE97UBs",
+            "name": "100 Thieves",
+            "shortName": "100T"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "qjrAJLhgSWxPvnKs",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "小组赛 · 第一天",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-11T03:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "Z4adpFSuqGUHoFSn",
+            "name": "ENVY",
+            "shortName": "NV"
+          },
+          "away": {
+            "id": "ApibJApHhzchMkT3",
+            "name": "T1",
+            "shortName": "T1"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "uK1whnxWqzPvS5Bz",
+          "tournamentId": "tNpmnUsV8xoH2UCS",
+          "tournament": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "stage": "小组赛 · 第一天",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-11T03:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "FubgsazIPnVJGH9P",
+            "name": "Shopify Rebellion Black",
+            "shortName": "SRB"
+          },
+          "away": {
+            "id": "cfAviHGOJWxDtJsn",
+            "name": "ZETA DIVISION",
+            "shortName": "ZETA"
+          },
+          "homeScore": null,
+          "awayScore": null
+        },
+        {
+          "id": "WkSrozCMxtP3Up9S",
+          "tournamentId": "SQI4jNVLGE3EwppK",
+          "tournament": "太平洋启点赛 日本预选赛季后赛",
+          "stage": "季后赛 · 胜者组决赛",
+          "region": null,
+          "level": "A",
+          "startsAt": "2026-12-11T04:00:00.000Z",
+          "bestOf": 3,
+          "status": "scheduled",
+          "home": {
+            "id": "YhMr8jcqQfixbjF2",
+            "name": "MURASH GAMING",
+            "shortName": "MRG"
+          },
+          "away": {
+            "id": "O4szUidjKwd66hYB",
+            "name": "QT DIG∞",
+            "shortName": "QTD"
+          },
+          "homeScore": null,
+          "awayScore": null
+        }
+      ],
+      "total": 51,
+      "page": 1,
+      "pageSize": 12,
+      "hasMore": true,
+      "source": {
+        "mode": "live",
+        "label": "号角实时接口 · 手动刷新",
+        "updatedAt": "2026-12-10T12:52:16.972Z",
+        "snapshotId": "2026-12-10T12:52:16.972Z"
+      }
+    }
+  },
+  {
+    "name": "calendar-default",
+    "path": "/api/v1/match/match_calendar",
+    "method": "POST",
+    "request": {
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "date": [
+        "2026-11",
+        "2026-12",
+        "2027-01"
+      ],
+      "platform": "h5"
+    },
+    "httpStatus": 200,
+    "contentType": "text/plain",
+    "receivedAt": "2026-12-10T12:52:17.046Z",
+    "adapted": {
+      "month": "2026-12",
+      "days": [
+        {
+          "date": "2026-12-01",
+          "count": 23
+        },
+        {
+          "date": "2026-12-02",
+          "count": 28
+        },
+        {
+          "date": "2026-12-03",
+          "count": 33
+        },
+        {
+          "date": "2026-12-04",
+          "count": 35
+        },
+        {
+          "date": "2026-12-05",
+          "count": 22
+        },
+        {
+          "date": "2026-12-06",
+          "count": 16
+        },
+        {
+          "date": "2026-12-07",
+          "count": 15
+        },
+        {
+          "date": "2026-12-08",
+          "count": 12
+        },
+        {
+          "date": "2026-12-09",
+          "count": 5
+        },
+        {
+          "date": "2026-12-10",
+          "count": 4
+        },
+        {
+          "date": "2026-12-11",
+          "count": 15
+        },
+        {
+          "date": "2026-12-12",
+          "count": 13
+        },
+        {
+          "date": "2026-12-13",
+          "count": 5
+        },
+        {
+          "date": "2026-12-14",
+          "count": 1
+        },
+        {
+          "date": "2026-12-15",
+          "count": null
+        },
+        {
+          "date": "2026-12-16",
+          "count": null
+        },
+        {
+          "date": "2026-12-17",
+          "count": 1
+        },
+        {
+          "date": "2026-12-18",
+          "count": 3
+        },
+        {
+          "date": "2026-12-19",
+          "count": 7
+        },
+        {
+          "date": "2026-12-20",
+          "count": 4
+        },
+        {
+          "date": "2026-12-21",
+          "count": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": null
+        },
+        {
+          "date": "2026-12-23",
+          "count": null
+        },
+        {
+          "date": "2026-12-24",
+          "count": null
+        },
+        {
+          "date": "2026-12-25",
+          "count": null
+        },
+        {
+          "date": "2026-12-26",
+          "count": null
+        },
+        {
+          "date": "2026-12-27",
+          "count": null
+        },
+        {
+          "date": "2026-12-28",
+          "count": null
+        },
+        {
+          "date": "2026-12-29",
+          "count": null
+        },
+        {
+          "date": "2026-12-30",
+          "count": null
+        },
+        {
+          "date": "2026-12-31",
+          "count": null
+        }
+      ],
+      "source": {
+        "mode": "live",
+        "label": "号角实时接口 · 手动刷新",
+        "updatedAt": "2026-12-10T12:52:17.046Z",
+        "snapshotId": "2026-12-10T12:52:17.046Z"
+      }
+    }
+  },
+  {
+    "name": "calendar-filter",
+    "path": "/api/v1/match/match_calendar",
+    "method": "POST",
+    "request": {
+      "game_id": "t2Ud5pOQlscKLbRC",
+      "date": [
+        "2026-11",
+        "2026-12",
+        "2027-01"
+      ],
+      "levels": [
+        "S"
+      ],
+      "zone_ids": [
+        "IIerS4nJPeymSOTF"
+      ],
+      "start_time": 1793462400000,
+      "end_time": 1801411199999,
+      "platform": "h5"
+    },
+    "httpStatus": 200,
+    "contentType": "text/plain",
+    "receivedAt": "2026-12-10T12:52:17.122Z",
+    "adapted": {
+      "month": "2026-12",
+      "days": [
+        {
+          "date": "2026-12-01",
+          "count": null
+        },
+        {
+          "date": "2026-12-02",
+          "count": null
+        },
+        {
+          "date": "2026-12-03",
+          "count": null
+        },
+        {
+          "date": "2026-12-04",
+          "count": null
+        },
+        {
+          "date": "2026-12-05",
+          "count": null
+        },
+        {
+          "date": "2026-12-06",
+          "count": null
+        },
+        {
+          "date": "2026-12-07",
+          "count": null
+        },
+        {
+          "date": "2026-12-08",
+          "count": null
+        },
+        {
+          "date": "2026-12-09",
+          "count": null
+        },
+        {
+          "date": "2026-12-10",
+          "count": null
+        },
+        {
+          "date": "2026-12-11",
+          "count": null
+        },
+        {
+          "date": "2026-12-12",
+          "count": null
+        },
+        {
+          "date": "2026-12-13",
+          "count": null
+        },
+        {
+          "date": "2026-12-14",
+          "count": null
+        },
+        {
+          "date": "2026-12-15",
+          "count": null
+        },
+        {
+          "date": "2026-12-16",
+          "count": null
+        },
+        {
+          "date": "2026-12-17",
+          "count": null
+        },
+        {
+          "date": "2026-12-18",
+          "count": null
+        },
+        {
+          "date": "2026-12-19",
+          "count": null
+        },
+        {
+          "date": "2026-12-20",
+          "count": null
+        },
+        {
+          "date": "2026-12-21",
+          "count": null
+        },
+        {
+          "date": "2026-12-22",
+          "count": null
+        },
+        {
+          "date": "2026-12-23",
+          "count": null
+        },
+        {
+          "date": "2026-12-24",
+          "count": null
+        },
+        {
+          "date": "2026-12-25",
+          "count": null
+        },
+        {
+          "date": "2026-12-26",
+          "count": null
+        },
+        {
+          "date": "2026-12-27",
+          "count": null
+        },
+        {
+          "date": "2026-12-28",
+          "count": null
+        },
+        {
+          "date": "2026-12-29",
+          "count": null
+        },
+        {
+          "date": "2026-12-30",
+          "count": null
+        },
+        {
+          "date": "2026-12-31",
+          "count": null
+        }
+      ],
+      "source": {
+        "mode": "live",
+        "label": "号角实时接口 · 手动刷新",
+        "updatedAt": "2026-12-10T12:52:17.122Z",
+        "snapshotId": "2026-12-10T12:52:17.122Z"
+      }
+    }
+  },
+  {
+    "name": "hot",
+    "path": "/api/v1/hot/tournament_recommend",
+    "method": "GET",
+    "request": {
+      "game_id": "t2Ud5pOQlscKLbRC"
+    },
+    "httpStatus": 200,
+    "contentType": "application/json; charset=utf-8",
+    "receivedAt": "2026-12-10T12:52:17.193Z",
+    "adapted": {
+      "items": [
+        {
+          "id": "tNpmnUsV8xoH2UCS",
+          "name": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "startDate": "2026-12-11",
+          "endDate": "2026-12-14"
+        },
+        {
+          "id": "aJ2a9NTGusnpq6cm",
+          "name": "源能国际邀请赛 厦门",
+          "startDate": "2026-12-06",
+          "endDate": "2026-12-12"
+        },
+        {
+          "id": "tr18q88jD2R4Eriv",
+          "name": "2026 全国大赛 全国大赛总决赛 第七届",
+          "startDate": "2026-12-01",
+          "endDate": "2026-12-20"
+        },
+        {
+          "id": "kHqFqBZv2hwv3K67",
+          "name": "太平洋启点赛 东南亚预选赛季后赛",
+          "startDate": "2026-12-07",
+          "endDate": "2026-12-14"
+        },
+        {
+          "id": "SQI4jNVLGE3EwppK",
+          "name": "太平洋启点赛 日本预选赛季后赛",
+          "startDate": "2026-12-02",
+          "endDate": "2026-12-12"
+        },
+        {
+          "id": "J6GASBQCtKmsc8lJ",
+          "name": "2026 Spike Series Convergence - France",
+          "startDate": "2026-10-19",
+          "endDate": "2026-12-18"
+        },
+        {
+          "id": "zpJgmEUwnjh3ET5E",
+          "name": "2026 Spike Series Convergence - Türkiye",
+          "startDate": "2026-10-19",
+          "endDate": "2026-12-19"
+        },
+        {
+          "id": "hBk371U4taKwDJ6G",
+          "name": "2026 Spike Series Convergence - DACH",
+          "startDate": "2026-10-19",
+          "endDate": "2026-12-18"
+        },
+        {
+          "id": "y49IlGbH2YYyIM17",
+          "name": "2026 Spike Series Convergence - IBIT+",
+          "startDate": "2026-10-19",
+          "endDate": "2026-12-18"
+        },
+        {
+          "id": "ppJGLQTCWWZ8s9vA",
+          "name": "2026 解说主持杯 解说主持杯",
+          "startDate": "2026-11-23",
+          "endDate": "2026-12-18"
+        }
+      ],
+      "source": {
+        "mode": "live",
+        "label": "号角实时接口 · 手动刷新",
+        "updatedAt": "2026-12-10T12:52:17.193Z",
+        "snapshotId": "2026-12-10T12:52:17.193Z"
+      }
+    }
+  }
+]

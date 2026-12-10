@@ -1,0 +1,96 @@
+[
+  {
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/match/get_valorant_round",
+      "match_id": "y2SNJJJmRwwrlTg7",
+      "platform": "h5"
+    },
+    "route": "/v1/live/match-data/y2SNJJJmRwwrlTg7",
+    "source": {
+      "mode": "live",
+      "label": "号角实时接口 · 手动刷新",
+      "updatedAt": "2026-12-10T12:58:56.827Z",
+      "snapshotId": "2026-12-10T12:58:56.827Z"
+    },
+    "maps": [
+      {
+        "id": "lSpxrdwOxY2vW56i",
+        "mapId": "d3sIAlBYtJcgl1rW",
+        "number": 1,
+        "name": "隐世修所",
+        "homeRounds": 11,
+        "awayRounds": 13,
+        "rounds": 24
+      },
+      {
+        "id": "LwVryLLiAVyCZbbb",
+        "mapId": "iJpja4tQCiaWmPle",
+        "number": 2,
+        "name": "日落之城",
+        "homeRounds": 13,
+        "awayRounds": 10,
+        "rounds": 23
+      },
+      {
+        "id": "6rukh67SktQ1FRA7",
+        "mapId": "CYcQSfWb3EEMiOcw",
+        "number": 3,
+        "name": "莲华古城",
+        "homeRounds": 10,
+        "awayRounds": 13,
+        "rounds": 23
+      }
+    ],
+    "statsScopes": [
+      {
+        "mapId": null,
+        "all": 10,
+        "attack": 10,
+        "defense": 10
+      },
+      {
+        "mapId": "lSpxrdwOxY2vW56i",
+        "all": 10,
+        "attack": 10,
+        "defense": 10
+      },
+      {
+        "mapId": "LwVryLLiAVyCZbbb",
+        "all": 10,
+        "attack": 10,
+        "defense": 10
+      },
+      {
+        "mapId": "6rukh67SktQ1FRA7",
+        "all": 10,
+        "attack": 10,
+        "defense": 10
+      }
+    ]
+  },
+  {
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/match/get_valorant_round",
+      "match_id": "FWUMPGkatzR39Sbw",
+      "platform": "h5"
+    },
+    "route": "/v1/live/match-data/FWUMPGkatzR39Sbw",
+    "source": {
+      "mode": "live",
+      "label": "号角实时接口 · 手动刷新",
+      "updatedAt": "2026-12-10T12:58:56.937Z",
+      "snapshotId": "2026-12-10T12:58:56.937Z"
+    },
+    "maps": [],
+    "statsScopes": [
+      {
+        "mapId": null,
+        "all": 0,
+        "attack": 0,
+        "defense": 0
+      }
+    ]
+  }
+]

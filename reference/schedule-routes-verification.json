@@ -1,0 +1,521 @@
+[
+  {
+    "route": "/v1/schedule",
+    "sort": "earliest",
+    "result": {
+      "items": [
+        {
+          "id": "mJSR3ReS6Wux2mCJ",
+          "tournamentId": "wJulzM5qQWm3fICn",
+          "tournament": "2021 冠军巡回赛 拉丁美洲南部赛区 第一阶段",
+          "stage": "小组赛 · 胜者组 首轮",
+          "region": null,
+          "level": "B",
+          "startsAt": "2021-01-26T16:00:00.000Z",
+          "bestOf": 1,
+          "status": "completed",
+          "home": {
+            "id": "dpWyt86hRgKybwle",
+            "name": "9z Team",
+            "shortName": "9ZG"
+          },
+          "away": {
+            "id": "eTMxEWtidiH6eojR",
+            "name": "Kaos Latin Gamers",
+            "shortName": "KLG"
+          },
+          "homeScore": 1,
+          "awayScore": 0
+        },
+        {
+          "id": "4HJey5Y4oiKLIee3",
+          "tournamentId": "wJulzM5qQWm3fICn",
+          "tournament": "2021 冠军巡回赛 拉丁美洲南部赛区 第一阶段",
+          "stage": "小组赛 · 胜者组 首轮",
+          "region": null,
+          "level": "B",
+          "startsAt": "2021-01-26T16:00:00.000Z",
+          "bestOf": 1,
+          "status": "completed",
+          "home": {
+            "id": "m5u6GUirnqIrmgTz",
+            "name": "Wygers Argentina",
+            "shortName": "WYG.AR"
+          },
+          "away": {
+            "id": "RQdIHLldcPa3MQP1",
+            "name": "Stampede Gaming",
+            "shortName": "STP"
+          },
+          "homeScore": 1,
+          "awayScore": 0
+        },
+        {
+          "id": "1SOsyNUq1lLMaM4S",
+          "tournamentId": "wJulzM5qQWm3fICn",
+          "tournament": "2021 冠军巡回赛 拉丁美洲南部赛区 第一阶段",
+          "stage": "小组赛 · 败者组 首轮",
+          "region": null,
+          "level": "B",
+          "startsAt": "2021-01-26T16:00:00.000Z",
+          "bestOf": 1,
+          "status": "completed",
+          "home": {
+            "id": "RQdIHLldcPa3MQP1",
+            "name": "Stampede Gaming",
+            "shortName": "STP"
+          },
+          "away": {
+            "id": "eTMxEWtidiH6eojR",
+            "name": "Kaos Latin Gamers",
+            "shortName": "KLG"
+          },
+          "homeScore": 0,
+          "awayScore": 1
+        },
+        {
+          "id": "9KMkkppYDiofBW7y",
+          "tournamentId": "wJulzM5qQWm3fICn",
+          "tournament": "2021 冠军巡回赛 拉丁美洲南部赛区 第一阶段",
+          "stage": "小组赛 · 胜者组 决赛",
+          "region": null,
+          "level": "B",
+          "startsAt": "2021-01-26T16:00:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "m5u6GUirnqIrmgTz",
+            "name": "Wygers Argentina",
+            "shortName": "WYG.AR"
+          },
+          "away": {
+            "id": "dpWyt86hRgKybwle",
+            "name": "9z Team",
+            "shortName": "9ZG"
+          },
+          "homeScore": 2,
+          "awayScore": 0
+        },
+        {
+          "id": "9din5TCtd55fSVaR",
+          "tournamentId": "wJulzM5qQWm3fICn",
+          "tournament": "2021 冠军巡回赛 拉丁美洲南部赛区 第一阶段",
+          "stage": "小组赛 · 败者组 决赛",
+          "region": null,
+          "level": "B",
+          "startsAt": "2021-01-26T16:00:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "dpWyt86hRgKybwle",
+            "name": "9z Team",
+            "shortName": "9ZG"
+          },
+          "away": {
+            "id": "eTMxEWtidiH6eojR",
+            "name": "Kaos Latin Gamers",
+            "shortName": "KLG"
+          },
+          "homeScore": 2,
+          "awayScore": 0
+        },
+        {
+          "id": "ks7BptzhkyO4SA2b",
+          "tournamentId": "wJulzM5qQWm3fICn",
+          "tournament": "2021 冠军巡回赛 拉丁美洲南部赛区 第一阶段",
+          "stage": "小组赛 · 总决赛",
+          "region": null,
+          "level": "B",
+          "startsAt": "2021-01-26T16:00:00.000Z",
+          "bestOf": 3,
+          "status": "completed",
+          "home": {
+            "id": "m5u6GUirnqIrmgTz",
+            "name": "Wygers Argentina",
+            "shortName": "WYG.AR"
+          },
+          "away": {
+            "id": "dpWyt86hRgKybwle",
+            "name": "9z Team",
+            "shortName": "9ZG"
+          },
+          "homeScore": 2,
+          "awayScore": 0
+        },
+        {
+          "id": "sj386SbScWdc7Ail",
+          "tournamentId": "wJulzM5qQWm3fICn",
+          "tournament": "2021 冠军巡回赛 拉丁美洲南部赛区 第一阶段",
+          "stage": "小组赛 · 胜者组 首轮",
+          "region": null,
+          "level": "B",
+          "startsAt": "2021-01-26T20:00:00.000Z",
+          "bestOf": 1,
+          "status": "completed",
+          "home": {
+            "id": "ZhFPwuqQWONiGDIv",
+            "name": "Furious Gaming",
+            "shortName": "FG"
+          },
+          "away": {
+            "id": "WeVbZ3IsaffUYbC3",
+            "name": "Australs",
+            "shortName": "AUS"
+          },
+          "homeScore": 1,
+          "awayScore": 0
+        },
+        {
+          "id": "ML45BGMfmYvbA5Rx",
+          "tournamentId": "QFS2d6SZTBkBjnej",
+          "tournament": "2021 冠军巡回赛 拉丁美洲北部赛区 第一阶段",
+          "stage": "小组赛 · 胜者组 首轮",
+          "region": null,
+          "level": "B",
+          "startsAt": "2021-01-26T21:00:00.000Z",
+          "bestOf": 1,
+          "status": "completed",
+          "home": {
+            "id": "FAJkeSMD9RimgFz7",
+            "name": "Infinity",
+            "shortName": "IFN"
+          },
+          "away": {
+            "id": "fad125t7fhkrBvJI",
+            "name": "Ryze Gaming",
+            "shortName": "RYZ"
+          },
+          "homeScore": 1,
+          "awayScore": 0
+        },
+        {
+          "id": "Suzb38YqELdkTulC",
+          "tournamentId": "wJulzM5qQWm3fICn",
+          "tournament": "2021 冠军巡回赛 拉丁美洲南部赛区 第一阶段",
+          "stage": "小组赛 · 胜者组 首轮",
+          "region": null,
+          "level": "B",
+          "startsAt": "2021-01-26T21:00:00.000Z",
+          "bestOf": 1,
+          "status": "completed",
+          "home": {
+            "id": "NdioJf4DsYOW3jJ4",
+            "name": "KRÜ Esports",
+            "shortName": "KRÜ"
+          },
+          "away": {
+            "id": "M4F4BzVJQ6bAkcgW",
+            "name": "Typhoon",
+            "shortName": "TP"
+          },
+          "homeScore": 1,
+          "awayScore": 0
+        },
+        {
+          "id": "aIWBgfCzcmlU8RKE",
+          "tournamentId": "QFS2d6SZTBkBjnej",
+          "tournament": "2021 冠军巡回赛 拉丁美洲北部赛区 第一阶段",
+          "stage": "小组赛 · 胜者组 首轮",
+          "region": null,
+          "level": "B",
+          "startsAt": "2021-01-26T23:00:00.000Z",
+          "bestOf": 1,
+          "status": "completed",
+          "home": {
+            "id": "kN4clMw4my1qV4YZ",
+            "name": "LDM Esports",
+            "shortName": "LDM"
+          },
+          "away": {
+            "id": "LAOpmcAGMjxxCOU6",
+            "name": "Kaizen Esports",
+            "shortName": "KZN"
+          },
+          "homeScore": 1,
+          "awayScore": 0
+        },
+        {
+          "id": "gq4Hy7gGwoNSaBrE",
+          "tournamentId": "QFS2d6SZTBkBjnej",
+          "tournament": "2021 冠军巡回赛 拉丁美洲北部赛区 第一阶段",
+          "stage": "小组赛 · 胜者组 首轮",
+          "region": null,
+          "level": "B",
+          "startsAt": "2021-01-27T00:00:00.000Z",
+          "bestOf": 1,
+          "status": "completed",
+          "home": {
+            "id": "7Ockri4UObuVp77V",
+            "name": "E-Xolos LAZER",
+            "shortName": "EXL"
+          },
+          "away": {
+            "id": "BB7Oi31ddp8ayfE5",
+            "name": "Janus Esports",
+            "shortName": "JNS"
+          },
+          "homeScore": 1,
+          "awayScore": 0
+        },
+        {
+          "id": "iKZOm8ycCqxS6xMU",
+          "tournamentId": "QFS2d6SZTBkBjnej",
+          "tournament": "2021 冠军巡回赛 拉丁美洲北部赛区 第一阶段",
+          "stage": "小组赛 · 败者组 首轮",
+          "region": null,
+          "level": "B",
+          "startsAt": "2021-01-27T00:00:00.000Z",
+          "bestOf": 1,
+          "status": "completed",
+          "home": {
+            "id": "fad125t7fhkrBvJI",
+            "name": "Ryze Gaming",
+            "shortName": "RYZ"
+          },
+          "away": {
+            "id": "LAOpmcAGMjxxCOU6",
+            "name": "Kaizen Esports",
+            "shortName": "KZN"
+          },
+          "homeScore": 1,
+          "awayScore": 0
+        }
+      ],
+      "total": 19870,
+      "page": 1,
+      "pageSize": 12,
+      "hasMore": true,
+      "source": {
+        "mode": "live",
+        "label": "号角实时接口 · 手动刷新",
+        "updatedAt": "2026-12-10T12:52:53.870Z",
+        "snapshotId": "2026-12-10T12:52:53.870Z"
+      }
+    }
+  },
+  {
+    "route": "/v1/live/calendar",
+    "region": "Pacific",
+    "level": "A",
+    "result": {
+      "month": "2026-12",
+      "days": [
+        {
+          "date": "2026-12-01",
+          "count": 3
+        },
+        {
+          "date": "2026-12-02",
+          "count": 5
+        },
+        {
+          "date": "2026-12-03",
+          "count": 4
+        },
+        {
+          "date": "2026-12-04",
+          "count": 4
+        },
+        {
+          "date": "2026-12-05",
+          "count": 3
+        },
+        {
+          "date": "2026-12-06",
+          "count": 4
+        },
+        {
+          "date": "2026-12-07",
+          "count": 2
+        },
+        {
+          "date": "2026-12-08",
+          "count": 3
+        },
+        {
+          "date": "2026-12-09",
+          "count": 3
+        },
+        {
+          "date": "2026-12-10",
+          "count": 2
+        },
+        {
+          "date": "2026-12-11",
+          "count": 4
+        },
+        {
+          "date": "2026-12-12",
+          "count": 2
+        },
+        {
+          "date": "2026-12-13",
+          "count": 1
+        },
+        {
+          "date": "2026-12-14",
+          "count": null
+        },
+        {
+          "date": "2026-12-15",
+          "count": null
+        },
+        {
+          "date": "2026-12-16",
+          "count": null
+        },
+        {
+          "date": "2026-12-17",
+          "count": null
+        },
+        {
+          "date": "2026-12-18",
+          "count": null
+        },
+        {
+          "date": "2026-12-19",
+          "count": null
+        },
+        {
+          "date": "2026-12-20",
+          "count": null
+        },
+        {
+          "date": "2026-12-21",
+          "count": null
+        },
+        {
+          "date": "2026-12-22",
+          "count": null
+        },
+        {
+          "date": "2026-12-23",
+          "count": null
+        },
+        {
+          "date": "2026-12-24",
+          "count": null
+        },
+        {
+          "date": "2026-12-25",
+          "count": null
+        },
+        {
+          "date": "2026-12-26",
+          "count": null
+        },
+        {
+          "date": "2026-12-27",
+          "count": null
+        },
+        {
+          "date": "2026-12-28",
+          "count": null
+        },
+        {
+          "date": "2026-12-29",
+          "count": null
+        },
+        {
+          "date": "2026-12-30",
+          "count": null
+        },
+        {
+          "date": "2026-12-31",
+          "count": null
+        }
+      ],
+      "source": {
+        "mode": "live",
+        "label": "号角实时接口 · 手动刷新",
+        "updatedAt": "2026-12-10T12:52:53.957Z",
+        "snapshotId": "2026-12-10T12:52:53.957Z"
+      }
+    }
+  },
+  {
+    "route": "/v1/live/hot-tournaments",
+    "result": {
+      "items": [
+        {
+          "id": "tNpmnUsV8xoH2UCS",
+          "name": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+          "startDate": "2026-12-11",
+          "endDate": "2026-12-14"
+        },
+        {
+          "id": "aJ2a9NTGusnpq6cm",
+          "name": "源能国际邀请赛 厦门",
+          "startDate": "2026-12-06",
+          "endDate": "2026-12-12"
+        },
+        {
+          "id": "tr18q88jD2R4Eriv",
+          "name": "2026 全国大赛 全国大赛总决赛 第七届",
+          "startDate": "2026-12-01",
+          "endDate": "2026-12-20"
+        },
+        {
+          "id": "kHqFqBZv2hwv3K67",
+          "name": "太平洋启点赛 东南亚预选赛季后赛",
+          "startDate": "2026-12-07",
+          "endDate": "2026-12-14"
+        },
+        {
+          "id": "SQI4jNVLGE3EwppK",
+          "name": "太平洋启点赛 日本预选赛季后赛",
+          "startDate": "2026-12-02",
+          "endDate": "2026-12-12"
+        },
+        {
+          "id": "J6GASBQCtKmsc8lJ",
+          "name": "2026 Spike Series Convergence - France",
+          "startDate": "2026-10-19",
+          "endDate": "2026-12-18"
+        },
+        {
+          "id": "zpJgmEUwnjh3ET5E",
+          "name": "2026 Spike Series Convergence - Türkiye",
+          "startDate": "2026-10-19",
+          "endDate": "2026-12-19"
+        },
+        {
+          "id": "hBk371U4taKwDJ6G",
+          "name": "2026 Spike Series Convergence - DACH",
+          "startDate": "2026-10-19",
+          "endDate": "2026-12-18"
+        },
+        {
+          "id": "y49IlGbH2YYyIM17",
+          "name": "2026 Spike Series Convergence - IBIT+",
+          "startDate": "2026-10-19",
+          "endDate": "2026-12-18"
+        },
+        {
+          "id": "ppJGLQTCWWZ8s9vA",
+          "name": "2026 解说主持杯 解说主持杯",
+          "startDate": "2026-11-23",
+          "endDate": "2026-12-18"
+        }
+      ],
+      "source": {
+        "mode": "live",
+        "label": "号角实时接口 · 手动刷新",
+        "updatedAt": "2026-12-10T12:52:54.029Z",
+        "snapshotId": "2026-12-10T12:52:54.029Z"
+      }
+    }
+  },
+  {
+    "route": "/v1/live/details/tournament/:id",
+    "id": "tNpmnUsV8xoH2UCS",
+    "name": "2026 \"红牛主场\"公开赛 \"红牛主场\"公开赛",
+    "source": {
+      "mode": "live",
+      "label": "实时请求 · 上游真实响应",
+      "snapshotId": "tournament:tNpmnUsV8xoH2UCS:2026-12-10T12:52:54.104Z",
+      "receivedAt": "2026-12-10T12:52:54.104Z",
+      "endpoint": "/api/v1/tournament/base"
+    }
+  }
+]

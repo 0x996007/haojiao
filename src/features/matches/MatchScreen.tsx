@@ -1,3 +1,4 @@
+import { PreviewRangeButtons } from './PreviewRangeButtons';
 import { useState } from 'react';
 import { Pressable, RefreshControl, ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -63,7 +64,7 @@ export default function MatchScreen({ id }: { id: string }) {
           <View style={styles.section}><Text variant="titleMedium">近期状态 · 最近 5 场</Text>{[detail.preview.recentHome, detail.preview.recentAway].map((form, i) => <View key={i} style={{ gap: 8 }}><Text>{(i ? match.away : match.home)?.name ?? '待定队伍'}</Text><View style={styles.row}>{form.length ? form.map((r, j) => <Chip compact key={j} style={{ backgroundColor: r === 'W' ? '#D0EBD9' : '#EEE7DA' }}>{r === 'W' ? '胜' : '负'}</Chip>) : <Text>暂无样本</Text>}</View></View>)}</View>
           <View style={styles.section}><Text variant="titleMedium">选手与地图对比 · 样例</Text>
             {!comparison && <Text style={styles.muted}>当前范围暂无选手与地图对比数据。</Text>}
-            {detail.preview.scopes.length > 0 && <SegmentedButtons value={previewScope} onValueChange={setPreviewScope} buttons={detail.preview.scopes.map(s => ({ value: s.id, label: s.label }))} />}
+            {detail.preview.scopes.length > 0 && <PreviewRangeButtons value={previewScope} onChange={setPreviewScope} options={detail.preview.scopes} />}
             <Text variant="bodySmall" style={styles.muted}>演示口径 · {comparison?.sampleSize ?? '—'} 场样本 · 展示双方样例首发的对比值；上游字段与选人规则待核验。</Text>
             <View style={styles.between}><Text>{detail.stats.find(p => p.teamId === match.home?.id)?.name ?? '样例选手 A'}</Text><Text>{match.away ? detail.stats.find(p => p.teamId === match.away?.id)?.name ?? '样例选手 B' : '对手待定'}</Text></View>
             {comparison?.comparisons.map(c => <View key={c.label} style={{ gap: 6 }}><View style={styles.between}><Text variant="titleSmall">{c.home === null ? '—' : `${Number(c.home.toFixed(2))}${c.unit}`}</Text><Text variant="labelMedium" style={styles.muted}>{c.label}</Text><Text variant="titleSmall">{c.away === null ? '—' : `${Number(c.away.toFixed(2))}${c.unit}`}</Text></View><Divider /></View>)}

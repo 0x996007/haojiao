@@ -12,7 +12,7 @@ const columns: { key: Metric; label: string; suffix?: string }[] = [
   { key: 'fk', label: 'FK' }, { key: 'fd', label: 'FD' }, { key: 'clutch', label: 'Clutch' },
   { key: 'multiKills', label: '多杀' }, { key: 'ace', label: 'Ace' },
 ];
-export function StatsTable({ players }: { players: PlayerStats[] }) {
+export function StatsTable({ players, live = false }: { players: Omit<PlayerStats, 'teamId' | 'mapId' | 'side'>[]; live?: boolean }) {
   const [sort, setSort] = useState<Metric>('acs');
   const [descending, setDescending] = useState(true);
   const rows = sortStats(players, sort, descending);
@@ -24,7 +24,7 @@ export function StatsTable({ players }: { players: PlayerStats[] }) {
       </View>
       <ScrollView horizontal showsHorizontalScrollIndicator style={{ flex: 1 }}><View>
         <View style={{ flexDirection: 'row', backgroundColor: '#E9EDE5' }}>{columns.map(c => <Pressable key={c.key} accessibilityRole="button" accessibilityLabel={`按${c.label}排序`} style={cell} onPress={() => { setSort(c.key); setDescending(c.key === sort ? !descending : true); }}><Text variant="labelMedium">{c.label}{sort === c.key ? descending ? ' ↓' : ' ↑' : ''}</Text></Pressable>)}</View>
-        {rows.map(p => <View key={p.playerId} style={{ flexDirection: 'row' }}>{columns.map(c => <View key={c.key} style={cell}><Text variant="bodySmall">{p.metrics[c.key] === null ? '—' : `${p.metrics[c.key]}${c.suffix ?? ''}`}</Text></View>)}</View>)}
+        {rows.map(p => <View key={p.playerId} style={{ flexDirection: 'row' }}>{columns.map(c => <View key={c.key} style={cell}><Text variant="bodySmall">{p.metrics[c.key] === null ? '—' : `${live ? Number(p.metrics[c.key]!.toFixed(c.key === 'rating' ? 2 : 1)) : p.metrics[c.key]}${c.suffix ?? ''}`}</Text></View>)}</View>)}
       </View></ScrollView>
     </View></View>;
 }

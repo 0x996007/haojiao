@@ -1,6 +1,14 @@
-import { createContext, useContext } from 'react';
+import { useLiveSurface } from '../../components/use-live-surface';
+import { MatchScrollView } from '../../components/MatchViewport';
+import { RemoteAvatar } from '../../components/RemoteAvatar';
+import { LiveProfileExtras } from '../entities/LiveProfileExtras';
+import { LiveTournamentResults } from '../entities/LiveTournamentResults';
+import { LiveTournamentStages } from '../entities/LiveTournamentStages';
+import { LiveMatchPreview } from '../matches/LiveMatchPreview';
+import { LiveMatchData } from '../matches/LiveMatchData';
+import { createContext, useContext, useState } from 'react';
 import { RefreshControl, ScrollView, View } from 'react-native';
-import { Appbar, Avatar, Button, Chip, List, Switch, Text } from 'react-native-paper';
+import { Appbar, Button, Chip, List, SegmentedButtons, Switch, Text } from 'react-native-paper';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import { EmptyState, QueryState, styles } from '../../components/common';
@@ -16,6 +24,7 @@ function RefRow({ reference }: { reference: RecordedRef }) {
   const live = useContext(LiveContext);
   return <List.Item title={reference.name} titleNumberOfLines={3} description={`${labels[reference.kind]} · ${reference.available ? live ? '请求上游详情' : '查看已录制详情' : '详情未录制'}`}
     onPress={reference.available ? () => router.push(live ? reference.kind === 'match' ? `/matches/${reference.id}` : `/entities/${reference.kind}/${reference.id}` : `/recordings/${reference.kind}/${reference.id}`) : undefined}
+    left={reference.iconUrl ? () => <RemoteAvatar size={32} url={reference.iconUrl} label={reference.name} /> : undefined}
     right={reference.available ? p => <List.Icon {...p} icon="chevron-right" /> : undefined} />;
 }
 function Field({ label, value }: { label: string; value: string | number | null }) {
@@ -34,9 +43,9 @@ function Body({ detail: d, hidden }: { detail: RecordedDetail; hidden: boolean }
   if (d.kind === 'tournament') return <>
     <View style={styles.section}><Field label="届次" value={d.edition} /><Field label="日期（原始日期精度）" value={`${d.startDate ?? '未提供'} — ${d.endDate ?? '未提供'}`} />
       <Field label="赛区" value={d.regionLabel} /><Field label="等级" value={d.levelLabel} /><Field label="主办方" value={d.organizer} /><Field label="地点" value={d.location} />
-      <Field label="奖金" value={d.prize} />{hidden ? <Text>防剧透：赛事介绍已隐藏。</Text> : <Field label="介绍" value={d.description} />}<Field label="规则原文" value={d.rules} />
+      {!hidden && <><Field label="赛事总奖金" value={d.prize} /><Text variant="titleMedium">冠军</Text>{d.champion ? <RefRow reference={d.champion} /> : <Text>上游未提供冠军。</Text>}</>}{hidden ? <Text>防剧透：赛事介绍已隐藏。</Text> : <Field label="介绍" value={d.description} />}<Field label="规则原文" value={d.rules} />
     </View>
-    <View style={styles.section}><Text variant="titleMedium">地图池</Text><View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>{d.maps.map(m => <Chip key={m.id}>{m.name}</Chip>)}</View>{!d.maps.length && <Text>未录制地图池</Text>}</View>
+    <View style={styles.section}><Text variant="titleMedium">地图池</Text><View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>{d.maps.map(m => <Chip key={m.id} avatar={<RemoteAvatar size={24} url={m.iconUrl} label={m.name} />}>{m.name}</Chip>)}</View>{!d.maps.length && <Text>未录制地图池</Text>}</View>
     <View style={styles.section}><Text variant="titleMedium">参赛队伍与赛事报名名单</Text><Text style={styles.muted}>名单仅属于本赛事快照，不表示当前阵容；合作小组保留原名。</Text>
       {d.participants.map(p => <View key={p.team.id}><RefRow reference={p.team} />{p.players.map((player, i) => <View key={`${player.person.id}-${player.rosterRole}-${i}`} style={{ paddingLeft: 12 }}><RefRow reference={player.person} /><Text variant="bodySmall" style={styles.muted}>{({ starter: '首发名单', substitute: '替补名单', coach: '教练名单' })[player.rosterRole]} · {player.position ?? '位置未提供'}</Text></View>)}</View>)}
       {!d.participants.length && <Text>未录制参赛队伍</Text>}
@@ -71,19 +80,31 @@ export function RecordingIndexScreen({ live = false }: { live?: boolean }) {
     </ScrollView></SafeAreaView></LiveContext.Provider>;
 }
 export function RecordedScreen({ kind, id, live = false }: { kind: RecordedKind; id: string; live?: boolean }) {
-  const query = useRecordedDetail(kind, id, live);
+  const active = useLiveSurface();
+  const query = useRecordedDetail(kind, id, live, undefined, active);
   const { hideScores, setHideScores } = usePreferences();
   const d = query.data;
+  const [matchTab, setMatchTab] = useState('data');
   return <LiveContext.Provider value={live}><SafeAreaView style={styles.page}><Appbar.Header statusBarHeight={0}><Appbar.BackAction onPress={back} /><Appbar.Content title={`${labels[kind]} · ${live ? '实时详情' : '录制详情'}`} /><Appbar.Action icon="refresh" accessibilityLabel={live ? "刷新实时详情" : "刷新录制详情"} onPress={() => void query.refetch()} /></Appbar.Header>
-    <ScrollView contentContainerStyle={styles.content} refreshControl={<RefreshControl refreshing={query.isRefetching} onRefresh={() => void query.refetch()} />}>
+    <MatchScrollView contentContainerStyle={styles.content} refreshControl={<RefreshControl refreshing={query.isRefetching} onRefresh={() => void query.refetch()} />}>
       {query.isPending || query.isError || !d ? <QueryState loading={query.isPending} error={query.error} retry={() => void query.refetch()} /> : <>
-        <View style={[styles.section, { backgroundColor: '#D0EBD9' }]}><Text variant="labelLarge">{d.source.label}</Text><Text>{d.source.mode === 'live' ? `请求时间 ${dateInShanghai(d.source.receivedAt)} ${timeInShanghai(d.source.receivedAt)} UTC+8 · 手动刷新` : `录制日期 ${d.source.capturedOn} · 非实时，不轮询`}</Text>
-          <View style={styles.row}><Avatar.Text size={48} label={d.name.slice(0, 2)} /><Text variant="headlineSmall" style={{ flex: 1 }}>{d.name}</Text></View><Text variant="bodySmall">图片源地址尚未核验，使用文字占位。</Text>
+        <View style={[styles.section, { backgroundColor: '#D0EBD9' }]}><Text variant="labelLarge">{d.source.label}</Text><Text>{d.source.mode === 'live' ? `请求时间 ${dateInShanghai(d.source.receivedAt)} ${timeInShanghai(d.source.receivedAt)} UTC+8` : `录制日期 ${d.source.capturedOn} · 非实时，不轮询`}</Text>
+          <View style={styles.row}><RemoteAvatar size={48} label={d.name} url={d.iconUrl} /><Text variant="headlineSmall" style={{ flex: 1 }}>{d.name}</Text></View>
         </View>
         <View style={styles.between}><Text>防剧透</Text><Switch value={hideScores} onValueChange={setHideScores} accessibilityLabel="防剧透" /></View>
         <Body detail={d} hidden={hideScores} />
+        {live && (d.kind === 'team' || d.kind === 'player') && <LiveProfileExtras key={d.id} kind={d.kind} id={d.id} hidden={hideScores} />}
+        {live && d.kind === 'tournament' && <>
+          <LiveTournamentStages id={d.id} hidden={hideScores} />
+          {hideScores ? <Text style={styles.muted}>防剧透已隐藏冠军、奖金、名次与统计。</Text> : <LiveTournamentResults id={d.id} statsAvailable={d.statsAvailable} />}
+        </>}
+        {live && d.kind === 'match' && <>
+          <SegmentedButtons value={matchTab} onValueChange={setMatchTab} buttons={[{ value: 'data', label: '比赛数据' }, { value: 'preview', label: '赛前前瞻' }]} />
+          {matchTab === 'data' ? <LiveMatchData id={d.id} status={d.statusCode} hidden={hideScores} homeName={d.home.map(t => t.name).join(' / ') || '主队未提供'} awayName={d.away.map(t => t.name).join(' / ') || '客队未提供'} />
+            : <LiveMatchPreview teamIds={[d.home.map(t => t.id), d.away.map(t => t.id)]} id={d.id} hidden={hideScores} home={d.home.map(t => t.name).join(' / ') || '主队未提供'} away={d.away.map(t => t.name).join(' / ') || '客队未提供'} />}
+        </>}
         <View style={styles.section}><Text variant="titleMedium">当前数据缺口</Text>{d.missing.map(message => <Text key={message} style={styles.muted}>{message}</Text>)}</View>
-        <Button onPress={() => router.push(live ? '/' : '/recordings')}>{live ? '返回真实赛程' : '查看其他已录制详情'}</Button>
+        <Button onPress={live ? back : () => router.push('/recordings')}>{live ? '返回上一页' : '查看其他已录制详情'}</Button>
       </>}
-    </ScrollView></SafeAreaView></LiveContext.Provider>;
+    </MatchScrollView></SafeAreaView></LiveContext.Provider>;
 }
