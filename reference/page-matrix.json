@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-10",
+  "evidencePolicy": "功能与数据覆盖台账；不要求原站视觉一致。旧文档结论保留来源，不视为本轮新验证。",
+  "navigation": [
+    "赛程",
+    "赛事",
+    "战队",
+    "选手"
+  ],
+  "pages": [
+    {
+      "id": "S01",
+      "title": "首页/周历",
+      "requirements": "原页面横幅、热门赛事、周历/更多日期、按日期分组、比赛卡片",
+      "priorDocumentEvidence": "已查；日期弹层待核",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_implemented_pending_expo_go",
+      "evidence": "src/features/ + README.md; no live upstream integration"
+    },
+    {
+      "id": "S02",
+      "title": "完整赛程",
+      "requirements": "赛区/等级/状态筛选、分页、日期分组、时间/BO/双方/比分、关联跳转",
+      "priorDocumentEvidence": "已查",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_implemented_pending_expo_go",
+      "evidence": "src/features/ + README.md; no live upstream integration"
+    },
+    {
+      "id": "M01",
+      "title": "比赛框架",
+      "requirements": "赛事层级、阶段、时间、BO、状态、队伍/总比分；前瞻/数据",
+      "priorDocumentEvidence": "已查",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_implemented_pending_expo_go",
+      "evidence": "src/features/ + README.md; no live upstream integration"
+    },
+    {
+      "id": "M02",
+      "title": "比赛数据",
+      "requirements": "BP顺序、全场/单图、攻防筛选、回合结果、双方选手表、排序、实体链接",
+      "priorDocumentEvidence": "已查；回合弹层待核",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_implemented_pending_expo_go",
+      "evidence": "src/features/ + README.md; no live upstream integration"
+    },
+    {
+      "id": "M03",
+      "title": "前瞻",
+      "requirements": "交手记录、近期状态、选手八项对比、常用特工、地图对比；本赛季/近5/10场",
+      "priorDocumentEvidence": "已查",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_implemented_pending_expo_go",
+      "evidence": "src/features/ + README.md; no live upstream integration"
+    },
+    {
+      "id": "E01",
+      "title": "赛事目录",
+      "requirements": "赛区、S/A/B/C等级、年份、状态；赛事时间、阶段、冠军",
+      "priorDocumentEvidence": "已查",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_partial_pending_expo_go",
+      "evidence": "src/features/entities/; tests/entities.test.ts; README.md。深度上游字段/复杂赛制未完成，P04为明确空态。"
+    },
+    {
+      "id": "E02",
+      "title": "简介",
+      "requirements": "主办方、地点、奖金、时间、赛区、冠军、地图池、规则、介绍、参赛队伍/选手",
+      "priorDocumentEvidence": "已查",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_partial_pending_expo_go",
+      "evidence": "src/features/entities/; tests/entities.test.ts; README.md。深度上游字段/复杂赛制未完成，P04为明确空态。"
+    },
+    {
+      "id": "E03",
+      "title": "阶段",
+      "requirements": "小组积分、晋级状态、阶段时间、轮次/对阵图、特殊赛制",
+      "priorDocumentEvidence": "已查基础；完整赛制待核",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_partial_pending_expo_go",
+      "evidence": "src/features/entities/; tests/entities.test.ts; README.md。深度上游字段/复杂赛制未完成，P04为明确空态。"
+    },
+    {
+      "id": "E04",
+      "title": "赛事比赛",
+      "requirements": "阶段/状态筛选、日期分组、比赛/队伍跳转",
+      "priorDocumentEvidence": "已查",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_partial_pending_expo_go",
+      "evidence": "src/features/entities/; tests/entities.test.ts; README.md。深度上游字段/复杂赛制未完成，P04为明确空态。"
+    },
+    {
+      "id": "E05",
+      "title": "排名/数据",
+      "requirements": "最终名次、奖金或其他实际字段、赛事统计",
+      "priorDocumentEvidence": "入口",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_partial_pending_expo_go",
+      "evidence": "src/features/entities/; tests/entities.test.ts; README.md。深度上游字段/复杂赛制未完成，P04为明确空态。"
+    },
+    {
+      "id": "T01",
+      "title": "战队目录",
+      "requirements": "名称搜索、赛区、在役/已解散",
+      "priorDocumentEvidence": "已查",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_partial_pending_expo_go",
+      "evidence": "src/features/entities/; tests/entities.test.ts; README.md。深度上游字段/复杂赛制未完成，P04为明确空态。"
+    },
+    {
+      "id": "T02",
+      "title": "总览",
+      "requirements": "资料、现役阵容与角色、成绩、近期比赛、近三个月地图摘要",
+      "priorDocumentEvidence": "已查",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_partial_pending_expo_go",
+      "evidence": "src/features/entities/; tests/entities.test.ts; README.md。深度上游字段/复杂赛制未完成，P04为明确空态。"
+    },
+    {
+      "id": "T03",
+      "title": "数据/选手/荣誉/赛程",
+      "requirements": "保留原子页及筛选，人员关系、历史与比赛关联",
+      "priorDocumentEvidence": "入口",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_partial_pending_expo_go",
+      "evidence": "src/features/entities/; tests/entities.test.ts; README.md。深度上游字段/复杂赛制未完成，P04为明确空态。"
+    },
+    {
+      "id": "P01",
+      "title": "人员目录",
+      "requirements": "选手/管理身份、地区、ID/真实姓名搜索",
+      "priorDocumentEvidence": "已查",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_partial_pending_expo_go",
+      "evidence": "src/features/entities/; tests/entities.test.ts; README.md。深度上游字段/复杂赛制未完成，P04为明确空态。"
+    },
+    {
+      "id": "P02",
+      "title": "统计",
+      "requirements": "资料/所属队伍、生涯摘要、S级范围、荣誉、近期比赛、常用特工",
+      "priorDocumentEvidence": "已查",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_partial_pending_expo_go",
+      "evidence": "src/features/entities/; tests/entities.test.ts; README.md。深度上游字段/复杂赛制未完成，P04为明确空态。"
+    },
+    {
+      "id": "P03",
+      "title": "数据/生涯/荣誉/赛程",
+      "requirements": "原字段、范围、分页、队伍历史",
+      "priorDocumentEvidence": "入口",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_partial_pending_expo_go",
+      "evidence": "src/features/entities/; tests/entities.test.ts; README.md。深度上游字段/复杂赛制未完成，P04为明确空态。"
+    },
+    {
+      "id": "P04",
+      "title": "游戏设置",
+      "requirements": "对有内容样例核验装备、参数等实际字段；空内容保留原状态",
+      "priorDocumentEvidence": "空样本已查",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "sample_partial_pending_expo_go",
+      "evidence": "src/features/entities/; tests/entities.test.ts; README.md。深度上游字段/复杂赛制未完成，P04为明确空态。"
+    },
+    {
+      "id": "C01",
+      "title": "共用能力",
+      "requirements": "原站防剧透、筛选、日期、状态、加载/空/错误态、链接与返回状态",
+      "priorDocumentEvidence": "防剧透等细节待核",
+      "functionalVerification": "pending_module_verification",
+      "implementationStatus": "partial_sample_spoiler_filters_states"
+    }
+  ],
+  "uiApproach": "Material Design 3 / React Native Paper",
+  "validation": "user Expo Go",
+  "removedScope": {
+    "ids": [
+      "X01",
+      "A01",
+      "A02",
+      "A03",
+      "H01",
+      "R01"
+    ],
+    "reason": "用户取消四个独立模块；不再安排实现。比赛和档案内部地图/特工/统计字段保留。"
+  }
+}

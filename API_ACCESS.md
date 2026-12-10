@@ -1,4 +1,8 @@
+> 有效范围：赛程、赛事、战队、选手及比赛详情。独立转会/地图/特工/全局统计接口不再列为接入任务；保留页面内部需要的统计接口仍需核验。
+
 # 数据与接口契约
+
+当前版本为演示MVP；本文件保留真实接入的研究证据和待办，不要求全量接入后才能演示，不包含部署、上线或生产验证。
 
 ## 当前可用数据
 
@@ -33,11 +37,10 @@ python3 tools/probe_haojiao_api.py --bundle work/api-check/app.js --out work/api
 | 赛事目录 | POST /api/v1/tournament/list；GET /api/v1/tournament/series_list | 年份、赛区、等级、系列、状态 |
 | 赛事阶段 | GET /api/v1/tournament/stage_with_group；GET /api/v1/tournament/integral/table/v2 | 组别、积分规则、阶段关联 |
 | 战队/人员 | POST /api/v1/team/list；GET /api/v1/player/list | 搜索、身份、地区、分页 |
-| 转会 | POST /api/v1/player/transfer | 事件枚举、原队/新队、时间 |
 | 回合 | POST /api/v1/match/get_valorant_round_batch | match_ids、地图/回合关系、缺失情况 |
-| 统计 | POST /api/v1/tournament/get_valorant_stats；POST /api/v1/player/get_stats | 样本范围、最小回合、排序、聚合字段 |
+| 赛事/选手档案内统计 | POST /api/v1/tournament/get_valorant_stats；POST /api/v1/player/get_stats | 样本范围、最小回合、排序、聚合字段 |
 
-阶段对阵、战队深度页、选手生涯/荣誉/设置、地图/特工、比赛前瞻的完整调用链仍需按页面补验。发现名字不等于可用契约。
+阶段对阵、战队深度页、选手生涯/荣誉/设置、比赛前瞻的完整调用链仍需按页面补验。发现名字不等于可用契约。
 
 每个接口台账记录：页面ID、方法/URL、参数类型/默认值/枚举、分页游标、排序、成功/空/失败响应schema、源字段→显示字段、时间单位/时区、样本口径、资源URL规则、刷新能力、证据文件、验证状态。
 
@@ -49,10 +52,10 @@ python3 tools/probe_haojiao_api.py --bundle work/api-check/app.js --out work/api
 | Match / MatchMap / Round | 比赛→地图→回合，系列比分与回合比分分开 |
 | MapVeto | 队伍、Pick/Ban/决胜图、顺序 |
 | Team / Person | 稳定ID、中英名/简称/别名、图像、角色 |
-| RosterMembership / TransferEvent | 归属时间区间、角色与人员变化，不能覆盖历史 |
+| RosterMembership | 归属时间区间与角色，不能覆盖历史；不开发独立转会事件流 |
 | PlayerMapStats | 某场某图某人的原始统计，可按攻防拆分 |
 | Standing / Placement | 阶段积分与最终排名分离，不硬编码单一赛制 |
-| Map / Agent | 基础资料、地图池有效时间、角色与技能实际字段 |
+| Map / Agent 引用 | 仅为比赛地图、赛事地图池和常用特工提供正确名称/资源引用；不开发独立目录、详情或技能页面 |
 | StatsScope / Aggregate | 时间/赛区/赛季/阶段、最小样本、指标、样本量、更新时间 |
 
 以源数据为准，不重算或改变Rating/ACS/KAST等公式；比例聚合必须按原口径。unknown/null/未采集与0分开。时间转换不改变原开始时刻。资源相对路径的前缀必须从正常网页请求核验，不能猜域名。
@@ -64,5 +67,24 @@ python3 tools/probe_haojiao_api.py --bundle work/api-check/app.js --out work/api
 - 缓存按数据变化频率配置，记录updatedAt与stale；TTL和轮询间隔在验证后确定，不臆造SLA。
 - 比分、单图、表格按同一快照协调，避免混用新旧响应；后台暂停可见页轮询，前台刷新。
 - 网络错误、HTTP错误、业务错误、解码失败、schema漂移分别记录；日志脱敏，不静默造数据。
-- 固定样例用于测试和视觉复现，线上展示实时查询；样例不能冒充最新比分。
-- 上线前确认完整模块覆盖、请求量策略和生产使用条件。被拒绝时停止该请求并记录，不以更换身份绕过。
+- 固定样例用于测试和当前MVP显式演示；未来接入真实查询时仍区分来源，样例不能冒充最新比分。
+- 真实接口研发只验证当前接入范围的参数、响应和字段映射。被拒绝时停止该请求并记录，不以更换身份绕过。
+
+## 当前实现契约与BFF（2026-12-10）
+
+已建立 `src/data/contracts.ts`：Match、MatchMap、Round、PlayerStats、ScheduleQuery、Schedule、MatchDetail及source来源；Zod进行运行时校验。UTC存储/北京时间展示，系列比分与地图回合分开，统计允许null，前瞻口径在UI标明合成示例。
+
+`src/data/fixtures.ts` 为demo-v1合成样例；不从录制响应推断未经核验的枚举。`repository.ts`显式选择sample或bff，TanStack Query key包含筛选、日期、分页和模式。样例不轮询；错误不回退。
+
+BFF已实现赛程/详情样例HTTP接口，以及四个已有录制响应的只读端点（标记recorded）。见server/README.md。四个录制响应仍未完成真实adapter和完整深层schema；真实协议、响应解码、字段映射及缓存属于接入研发项，不涉及生产连接验证。本轮未调用上游接口，未验证新增上游契约。
+
+前瞻八项、范围与地图攻守是可交互样板数据结构，非已核验上游前瞻契约；接入该真实接口时须按成功响应校正。回合弹层仅展示样例回合序号/胜方/攻防，装备与击杀时间线未实现。
+
+
+## 赛事／战队／选手样例契约
+
+`entity-contracts.ts`新增三类目录/详情、阶段/名次、阵容归属区间与统计摘要；均为本项目演示DTO，未经核验部分不声称上游正式schema。`identities.ts`统一队伍与选手名称；`entity-domain.ts`先过滤后分页，并以UTC有效区间关联历史比赛。
+
+BFF新增 `GET /v1/catalog/{tournament|team|player}` 和 `GET /v1/entities/{kind}/{id}`。目录参数search、region、level、year、status、role、country、page、pageSize全部进入query key；参数由Zod验证。客户端数据源仍显式sample/bff切换，服务live模式仍503，未在本轮访问上游。
+
+全部比赛关联的赛事、队伍与选手ID已通过样例关系完整性测试。冠军/名次/荣誉指向同一赛事和队伍；现役阵容与历史归属分开，不使用当前队伍倒推历史。

@@ -1,0 +1,48 @@
+{
+  "capturedAt": "2026-12-10T10:52:01.064799+00:00",
+  "url": "https://web.haojiao.cc/m/match/t2Ud5pOQlscKLbRC/y2SNJJJmRwwrlTg7",
+  "method": "anonymous HTTP GET of public HTML only",
+  "bytes": 1747,
+  "sha256": "bd6d04fe04c8b3ee080e4764dbb678bce539063b955699dd7d60cb409e7ec6c5",
+  "hasAppMount": false,
+  "resources": [
+    {
+      "type": "shortcut icon",
+      "url": "https://files.haojiao.cc/frontend/commons/favicon.ico"
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://at.alicdn.com/t/c/font_4035192_7p93u2ofib.css"
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://files.haojiao.cc/frontend/commons/antd.variable.min.css?versionId=CAEQNxiBgIC59d7klhgiIGJkZjMwMzA3OGYyNzRmYjZhOTBjNmRjZWVmMjEyMjdi"
+    },
+    {
+      "type": "script",
+      "url": "https://res.wx.qq.com/connect/zh_CN/htmledition/js/wxLogin.js"
+    },
+    {
+      "type": "stylesheet",
+      "url": "/releases/20261210092839-2b2d534/css/0e3e304e1a79155e22f2.css"
+    },
+    {
+      "type": "script",
+      "url": "/releases/20261210092839-2b2d534/js/63d74743e15c72663d89.js"
+    },
+    {
+      "type": "script",
+      "url": "/releases/20261210092839-2b2d534/js/antd.3a3d9de8477f1211912c.js"
+    },
+    {
+      "type": "script",
+      "url": "/releases/20261210092839-2b2d534/js/vendors~app.45f65298fe6fceeb1686.js"
+    },
+    {
+      "type": "script",
+      "url": "/releases/20261210092839-2b2d534/js/app.a887d5d1dbbb5f8ff80c.js"
+    }
+  ],
+  "visualEvidence": false,
+  "note": "HTML外壳可读取，不代表动态内容、登录状态或布局已验证。未保存Cookie、请求头或脚本内容。"
+}
