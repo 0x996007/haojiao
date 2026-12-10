@@ -76,7 +76,7 @@ python3 tools/probe_haojiao_api.py --bundle work/api-check/app.js --out work/api
 
 `src/data/fixtures.ts` 为demo-v1合成样例；不从录制响应推断未经核验的枚举。`repository.ts`显式选择sample或bff，TanStack Query key包含筛选、日期、分页和模式。样例不轮询；错误不回退。
 
-BFF已实现赛程/详情样例HTTP接口，以及四个已有录制响应的只读端点（标记recorded）。见server/README.md。四个录制响应仍未完成真实adapter和完整深层schema；真实协议、响应解码、字段映射及缓存属于接入研发项，不涉及生产连接验证。本轮未调用上游接口，未验证新增上游契约。
+BFF已实现赛程/详情样例HTTP接口，以及四个已有录制响应的只读端点（标记recorded）。见server/README.md。四个录制响应已完成核心字段adapter与已消费字段的嵌套schema，详见CORE_FIELD_MAPPING.md。在线请求协议、响应解码、深层指标及必要缓存仍待实现，不涉及生产连接验证。本轮未调用上游接口，未验证新增上游契约。
 
 前瞻八项、范围与地图攻守是可交互样板数据结构，非已核验上游前瞻契约；接入该真实接口时须按成功响应校正。回合弹层仅展示样例回合序号/胜方/攻防，装备与击杀时间线未实现。
 
@@ -88,3 +88,9 @@ BFF已实现赛程/详情样例HTTP接口，以及四个已有录制响应的只
 BFF新增 `GET /v1/catalog/{tournament|team|player}` 和 `GET /v1/entities/{kind}/{id}`。目录参数search、region、level、year、status、role、country、page、pageSize全部进入query key；参数由Zod验证。客户端数据源仍显式sample/bff切换，服务live模式仍503，未在本轮访问上游。
 
 全部比赛关联的赛事、队伍与选手ID已通过样例关系完整性测试。冠军/名次/荣誉指向同一赛事和队伍；现役阵容与历史归属分开，不使用当前队伍倒推历史。
+
+## 录制核心详情adapter
+
+本轮无网络请求。新增server/adapters/recorded.ts、server/recordings.ts及src/data/recorded-contracts.ts，将已有四份解码后的响应适配为核心详情；不是在线抓取，也未验证公共协议头/解码的服务端实现。字段级证据和未接通范围见CORE_FIELD_MAPPING.md。
+
+同一BFF提供分开的来源：/v1/schedule及原有目录/详情仍sample；/v1/recordings和/v1/adapted/:kind/:id是recorded；/v1/recorded/:kind仍是原始录制。所有录制结果标注非实时，缺失深层字段不拿合成数值补齐。关联仅按真实kind+id匹配已录制详情。

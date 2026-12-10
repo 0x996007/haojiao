@@ -1,0 +1,86 @@
+import { RefreshControl, ScrollView, View } from 'react-native';
+import { Appbar, Avatar, Button, Chip, List, Switch, Text } from 'react-native-paper';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { router } from 'expo-router';
+import { EmptyState, QueryState, styles } from '../../components/common';
+import { useRecordedDetail, useRecordingIndex } from '../../data/recorded-repository';
+import type { RecordedDetail, RecordedKind, RecordedRef } from '../../data/recorded-contracts';
+import { dateInShanghai, timeInShanghai } from '../../data/domain';
+import { usePreferences } from '../../state/preferences';
+
+const labels: Record<RecordedKind, string> = { team: '战队', player: '选手', tournament: '赛事', match: '比赛' };
+const back = () => router.canGoBack() ? router.back() : router.replace('/');
+function RefRow({ reference }: { reference: RecordedRef }) {
+  return <List.Item title={reference.name} titleNumberOfLines={3} description={`${labels[reference.kind]} · ${reference.available ? '查看已录制详情' : '详情未录制'}`}
+    onPress={reference.available ? () => router.push(`/recordings/${reference.kind}/${reference.id}`) : undefined}
+    right={reference.available ? p => <List.Icon {...p} icon="chevron-right" /> : undefined} />;
+}
+function Field({ label, value }: { label: string; value: string | number | null }) {
+  return <View style={{ gap: 4 }}><Text variant="labelMedium" style={styles.muted}>{label}</Text><Text selectable>{value ?? '未提供'}</Text></View>;
+}
+function Body({ detail: d, hidden }: { detail: RecordedDetail; hidden: boolean }) {
+  if (d.kind === 'team') return <View style={styles.section}>
+    <Field label="简介" value={d.description} /><Field label="简称" value={d.shortName} /><Field label="赛区" value={d.regionLabel} />
+    <Field label="城市" value={d.city} /><Field label="成立日期" value={d.foundedOn} /><Field label="解散日期" value={d.dissolvedOn} />
+  </View>;
+  if (d.kind === 'player') return <View style={styles.section}>
+    <Field label="姓名" value={d.realName} /><Field label="国籍" value={d.country} /><Field label="位置" value={d.position} /><Field label="简介" value={d.description} />
+    <Text variant="titleMedium">录制时所属队伍</Text>{d.currentTeam ? <RefRow reference={d.currentTeam} /> : <Text>未提供所属队伍</Text>}
+    <Text style={styles.muted}>当前关联不能用于推断历史比赛归属。</Text>
+  </View>;
+  if (d.kind === 'tournament') return <>
+    <View style={styles.section}><Field label="届次" value={d.edition} /><Field label="日期（原始日期精度）" value={`${d.startDate ?? '未提供'} — ${d.endDate ?? '未提供'}`} />
+      <Field label="赛区" value={d.regionLabel} /><Field label="等级" value={d.levelLabel} /><Field label="主办方" value={d.organizer} /><Field label="地点" value={d.location} />
+      <Field label="奖金" value={d.prize} />{hidden ? <Text>防剧透：赛事介绍已隐藏。</Text> : <Field label="介绍" value={d.description} />}<Field label="规则原文" value={d.rules} />
+    </View>
+    <View style={styles.section}><Text variant="titleMedium">地图池</Text><View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>{d.maps.map(m => <Chip key={m.id}>{m.name}</Chip>)}</View>{!d.maps.length && <Text>未录制地图池</Text>}</View>
+    <View style={styles.section}><Text variant="titleMedium">参赛队伍与赛事报名名单</Text><Text style={styles.muted}>名单仅属于本赛事快照，不表示当前阵容；合作小组保留原名。</Text>
+      {d.participants.map(p => <View key={p.team.id}><RefRow reference={p.team} />{p.players.map((player, i) => <View key={`${player.person.id}-${player.rosterRole}-${i}`} style={{ paddingLeft: 12 }}><RefRow reference={player.person} /><Text variant="bodySmall" style={styles.muted}>{({ starter: '首发名单', substitute: '替补名单', coach: '教练名单' })[player.rosterRole]} · {player.position ?? '位置未提供'}</Text></View>)}</View>)}
+      {!d.participants.length && <Text>未录制参赛队伍</Text>}
+    </View>
+  </>;
+  const teams = [...d.home, ...d.away];
+  return <>
+    <View style={styles.section}><RefRow reference={d.tournament} /><Field label="阶段" value={d.stageName} /><Field label="轮次" value={d.roundName} />
+      <Field label="开始时间 · 北京时间 UTC+8" value={d.startsAt ? `${dateInShanghai(d.startsAt)} ${timeInShanghai(d.startsAt)}` : null} />
+      <Text variant="titleMedium">对阵</Text>{teams.map((t, i) => <RefRow key={`${t.id}-${i}`} reference={t} />)}
+      <Text variant="headlineLarge" style={{ textAlign: 'center' }}>{hidden ? '比分已隐藏' : `${d.homeScore ?? '—'} : ${d.awayScore ?? '—'}`}</Text>
+      <Text style={styles.muted}>录制系列比分，不是单图回合比分；比赛状态与赛制待核验。</Text>
+    </View>
+    <View style={styles.section}><Text variant="titleMedium">地图 BP · 录制快照</Text>
+      {hidden ? <Text>防剧透：BP与结果已隐藏。</Text> : d.bpAvailable && d.veto.length ? d.veto.map(v => <View key={v.sequence} style={{ gap: 4 }}>
+        <Text>{v.sequence}. {v.action === 'REMAIN' ? '剩余地图' : v.action} · {v.mapName}</Text>
+        <Text style={styles.muted}>{v.operatorTeamId ? teams.find(t => t.id === v.operatorTeamId)?.name ?? '操作队伍未录制' : '未指定操作队伍'}</Text>
+      </View>) : <Text>暂无可用 BP 记录</Text>}
+    </View>
+  </>;
+}
+export function RecordingIndexScreen() {
+  const query = useRecordingIndex();
+  return <SafeAreaView style={styles.page}><Appbar.Header statusBarHeight={0}><Appbar.BackAction onPress={back} /><Appbar.Content title="已录制真实详情" /></Appbar.Header>
+    <ScrollView contentContainerStyle={styles.content} refreshControl={<RefreshControl refreshing={query.isRefetching} onRefresh={() => void query.refetch()} />}>
+      <Text style={styles.muted}>此处读取本地保存的真实接口响应，不请求实时上游。赛程和目录仍为合成演示，二者不混合补值。</Text>
+      {query.isPending || query.isError || !query.data ? <QueryState loading={query.isPending} error={query.error} retry={() => void query.refetch()} /> : <>
+        <Text>{query.data.source.label} · {query.data.source.capturedOn}</Text>
+        {query.data.items.map(item => <View key={`${item.kind}:${item.id}`} style={styles.section}><RefRow reference={item} /></View>)}
+        {!query.data.items.length && <EmptyState title="暂无录制详情" message="本地数据服务未提供可用记录。" />}
+      </>}
+    </ScrollView></SafeAreaView>;
+}
+export function RecordedScreen({ kind, id }: { kind: RecordedKind; id: string }) {
+  const query = useRecordedDetail(kind, id);
+  const { hideScores, setHideScores } = usePreferences();
+  const d = query.data;
+  return <SafeAreaView style={styles.page}><Appbar.Header statusBarHeight={0}><Appbar.BackAction onPress={back} /><Appbar.Content title={`${labels[kind]} · 录制详情`} /><Appbar.Action icon="refresh" accessibilityLabel="刷新录制详情" onPress={() => void query.refetch()} /></Appbar.Header>
+    <ScrollView contentContainerStyle={styles.content} refreshControl={<RefreshControl refreshing={query.isRefetching} onRefresh={() => void query.refetch()} />}>
+      {query.isPending || query.isError || !d ? <QueryState loading={query.isPending} error={query.error} retry={() => void query.refetch()} /> : <>
+        <View style={[styles.section, { backgroundColor: '#D0EBD9' }]}><Text variant="labelLarge">{d.source.label}</Text><Text>录制日期 {d.source.capturedOn} · 非实时，不轮询</Text>
+          <View style={styles.row}><Avatar.Text size={48} label={d.name.slice(0, 2)} /><Text variant="headlineSmall" style={{ flex: 1 }}>{d.name}</Text></View><Text variant="bodySmall">图片源地址尚未核验，使用文字占位。</Text>
+        </View>
+        <View style={styles.between}><Text>防剧透</Text><Switch value={hideScores} onValueChange={setHideScores} accessibilityLabel="防剧透" /></View>
+        <Body detail={d} hidden={hideScores} />
+        <View style={styles.section}><Text variant="titleMedium">当前数据缺口</Text>{d.missing.map(message => <Text key={message} style={styles.muted}>{message}</Text>)}</View>
+        <Button onPress={() => router.push('/recordings')}>查看其他已录制详情</Button>
+      </>}
+    </ScrollView></SafeAreaView>;
+}

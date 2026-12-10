@@ -30,12 +30,13 @@ export default function ScheduleScreen() {
   const changeDay = (value: string) => { setDay(value); setPage(1); };
   const header = <View style={{ gap: 18, paddingBottom: 16 }}>
     <SourceNotice source={result.data?.source} />
+    {dataMode === 'bff' && <Button mode="outlined" icon="database-check-outline" onPress={() => router.push('/recordings')}>已录制真实详情 · 非实时</Button>}
     <View><Text variant="labelLarge" style={{ color: '#285C45', letterSpacing: 2 }}>VALORANT / 赛事中心</Text>
       <Text variant="headlineLarge" style={{ fontWeight: '800', marginTop: 6 }}>每一场，都值得关注</Text>
       <Text style={[styles.muted, { marginTop: 6 }]}>赛程、对阵与数据，一站追踪。</Text></View>
-    <Card mode="contained" style={{ backgroundColor: '#D0EBD9' }} onPress={() => router.push('/entities/tournament/demo-invitational')}>
+    {!result.isError && result.data?.source.mode === 'sample' && <Card mode="contained" style={{ backgroundColor: '#D0EBD9' }} onPress={() => router.push('/entities/tournament/demo-invitational')}>
       <Card.Content style={{ gap: 8 }}><Text variant="labelMedium">精选赛事 · 演示专题</Text><Text variant="titleLarge" style={{ fontWeight: '700' }}>冬季邀请赛</Text><Text>12.09 — 12.11   /   A 级   /   中国赛区</Text><Text variant="labelMedium">查看赛事概览  ↗</Text></Card.Content>
-    </Card>
+    </Card>}
     <SegmentedButtons value={scope} onValueChange={v => { setScope(v); setPage(1); }} buttons={[{ value: 'day', label: '每日赛程' }, { value: 'all', label: '完整赛程' }]} />
     <View style={styles.between}><Text variant="titleMedium">{scope === 'day' ? day.replaceAll('-', '.') : '全部比赛'}</Text>
       <Button compact icon="calendar-month-outline" onPress={() => { setDateDraft(day); setDateError(false); setDateOpen(true); }}>选择日期</Button></View>
@@ -45,18 +46,18 @@ export default function ScheduleScreen() {
     <View style={styles.between}><Button mode="outlined" icon="filter-variant" onPress={() => { setDraft(filters); setFilterOpen(true); }}>筛选{activeFilters ? ` · ${activeFilters}` : ''}</Button>
       <View style={styles.row}><Text variant="labelMedium">防剧透</Text><Switch value={hideScores} onValueChange={setHideScores} accessibilityLabel="防剧透" /></View></View>
     {activeFilters > 0 && <Text variant="bodySmall" style={styles.muted}>{regionLabels[filters.region]} · {filters.level === 'all' ? '全部等级' : filters.level + '级'} · {statusLabels[filters.status]}</Text>}
-    <View style={styles.between}><Text variant="labelMedium">{result.data ? `${result.data.total} 场比赛` : '比赛列表'}</Text><Text variant="labelSmall" style={styles.muted}>北京时间 UTC+8</Text></View>
+    <View style={styles.between}><Text variant="labelMedium">{result.data && !result.isError ? `${result.data.total} 场比赛` : '比赛列表'}</Text><Text variant="labelSmall" style={styles.muted}>北京时间 UTC+8</Text></View>
     {result.data?.source.mode === 'sample' && <Text variant="bodySmall" style={styles.muted}>固定样例日期：12月9–11日。进行中状态为演示，不实时更新。</Text>}
     {result.isError && <QueryState loading={false} error={result.error} retry={() => void result.refetch()} />}
   </View>;
-  return <SafeAreaView style={styles.page} edges={['top', 'left', 'right']}>
+  return <SafeAreaView style={styles.page} edges={['top', 'bottom', 'left', 'right']}>
     <Appbar.Header statusBarHeight={0} style={{ backgroundColor: '#F7F8F4' }}><Appbar.Content title="号角赛事" titleStyle={{ fontWeight: '800' }} /><Text variant="labelSmall">{dataMode === 'sample' ? '样例版' : 'BFF'}</Text><Appbar.Action icon="refresh" accessibilityLabel="刷新赛程" onPress={() => void result.refetch()} /></Appbar.Header>
     <View><MainMenu active="schedule" /></View>
     <FlatList data={result.isError ? [] : result.data?.items ?? []} keyExtractor={item => item.id}
       contentContainerStyle={styles.content} ListHeaderComponent={header}
       refreshing={result.isRefetching} onRefresh={() => void result.refetch()}
       renderItem={({ item, index }) => <View>{(index === 0 || dateInShanghai(result.data!.items[index - 1].startsAt) !== dateInShanghai(item.startsAt)) && scope === 'all' && <Text variant="titleSmall" style={{ marginBottom: 10 }}>{dateInShanghai(item.startsAt)}</Text>}<MatchCard match={item} /></View>}
-      ListEmptyComponent={result.isPending ? <QueryState loading error={null} retry={() => {}} /> : !result.isError ? <EmptyState title="当前范围没有比赛" message="试试其他日期，或清除筛选查看全部样例。" action="查看全部样例" onAction={() => { setScope('all'); setFilters({ region: 'all', level: 'all', status: 'all' }); setPage(1); }} /> : undefined}
+      ListEmptyComponent={result.isPending ? <QueryState loading error={null} retry={() => {}} /> : !result.isError ? <EmptyState title="当前范围没有比赛" message="试试其他日期，或清除筛选查看全部比赛。" action="查看全部比赛" onAction={() => { setScope('all'); setFilters({ region: 'all', level: 'all', status: 'all' }); setPage(1); }} /> : undefined}
       ListFooterComponent={result.data && !result.isError && result.data.total > 0 ? <View style={styles.between}><IconButton icon="chevron-left" accessibilityLabel="上一页" disabled={page <= 1} onPress={() => setPage(p => p - 1)} /><Text>第 {page} / {Math.max(1, Math.ceil(result.data.total / 3))} 页</Text><IconButton icon="chevron-right" accessibilityLabel="下一页" disabled={!result.data.hasMore} onPress={() => setPage(p => p + 1)} /></View> : undefined} />
     <Portal>
       <Dialog visible={filterOpen} onDismiss={() => setFilterOpen(false)}><Dialog.Title>筛选比赛</Dialog.Title><Dialog.ScrollArea><ScrollView contentContainerStyle={{ paddingVertical: 12, gap: 12 }}>

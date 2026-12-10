@@ -1,6 +1,7 @@
 import { ScrollView, StyleSheet, View } from 'react-native';
 import { ActivityIndicator, Button, Chip, Icon, Surface, Text, useTheme } from 'react-native-paper';
 import { router } from 'expo-router';
+import { dataErrorMessage } from '../data/errors';
 import type { Source } from '../data/contracts';
 
 export const menus = [
@@ -16,7 +17,7 @@ export function SourceNotice({ source }: { source?: Source }) {
   const t = useTheme();
   return <View style={[styles.notice, { backgroundColor: t.colors.secondaryContainer }]}>
     <Icon source="flask-outline" size={18} color={t.colors.onSecondaryContainer} />
-    <Text variant="labelMedium" style={{ flex: 1 }}>{source?.label ?? '数据来源待加载'}{source ? '  ·  ' + source.snapshotId : ''}</Text>
+    <Text variant="labelMedium" style={{ flex: 1 }}>{source ? `${source.mode === 'sample' ? '合成演示 · 非实时数据' : '真实数据'} · ${source.label}` : '数据来源待加载'}{source ? '  ·  ' + source.snapshotId : ''}</Text>
   </View>;
 }
 export function EmptyState({ title, message, action, onAction }: { title: string; message: string; action?: string; onAction?: () => void }) {
@@ -28,7 +29,7 @@ export function EmptyState({ title, message, action, onAction }: { title: string
 }
 export function QueryState({ loading, error, retry }: { loading: boolean; error: Error | null; retry: () => void }) {
   return loading ? <View style={styles.empty}><ActivityIndicator /><Text>正在读取数据…</Text></View> :
-    <EmptyState title="暂时无法读取" message={error?.message ?? '数据暂不可用'} action="重试" onAction={retry} />;
+    <EmptyState title="暂时无法读取" message={dataErrorMessage(error)} action="重试" onAction={retry} />;
 }
 export const styles = StyleSheet.create({
   page: { flex: 1, backgroundColor: '#F7F8F4' },

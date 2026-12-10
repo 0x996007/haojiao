@@ -28,14 +28,14 @@ export default function DirectoryScreen({ kind }: { kind: EntityKind }) {
     {kind === 'tournament' && <Text variant="bodySmall" style={styles.muted}>{item.startDate} — {item.endDate}{item.champion ? `\n冠军：${hideScores ? '已隐藏' : item.champion.name}` : ''}</Text>}
     {item.country && <Text variant="bodySmall" style={styles.muted}>{item.country} · 点击查看档案</Text>}
   </Card.Content></Card>;
-  return <SafeAreaView style={styles.page} edges={['top', 'left', 'right']}>
+  return <SafeAreaView style={styles.page} edges={['top', 'bottom', 'left', 'right']}>
     <Appbar.Header statusBarHeight={0}><Appbar.Content title={title.title} /><Appbar.Action icon="refresh" onPress={() => void result.refetch()} accessibilityLabel="刷新目录" /></Appbar.Header>
     <View><MainMenu active={title.menu} /></View>
     <FlatList data={result.isError ? [] : result.data?.items ?? []} keyExtractor={item => item.id} renderItem={renderItem} contentContainerStyle={styles.content}
       refreshing={result.isRefetching} onRefresh={() => void result.refetch()}
       ListHeaderComponent={<View style={{ gap: 16, paddingBottom: 16 }}><SourceNotice source={result.data?.source} /><Text variant="headlineMedium" style={{ fontWeight: '800' }}>{title.title}资料库</Text><Text style={styles.muted}>{title.caption}</Text>
-        <Searchbar placeholder={kind === 'player' ? '搜索选手 ID / 姓名' : `搜索${title.title}名称 / 简称`} value={search} onChangeText={v => { setSearch(v); setPage(1); }} />
-        <View style={styles.between}><Button mode="outlined" icon="filter-variant" onPress={() => { setDraft(filters); setOpen(true); }}>筛选</Button><Text variant="labelMedium">{result.data?.total ?? '—'} 项</Text><Button onPress={() => { setFilters(directoryQuerySchema.parse({})); setSearch(''); setPage(1); }}>清除</Button></View>
+        <Searchbar maxLength={100} placeholder={kind === 'player' ? '搜索选手 ID / 姓名' : `搜索${title.title}名称 / 简称`} value={search} onChangeText={v => { setSearch(v); setPage(1); }} />
+        <View style={styles.between}><Button mode="outlined" icon="filter-variant" onPress={() => { setDraft(filters); setOpen(true); }}>筛选</Button><Text variant="labelMedium">{result.isError ? '—' : result.data?.total ?? '—'} 项</Text><Button onPress={() => { setFilters(directoryQuerySchema.parse({})); setSearch(''); setPage(1); }}>清除</Button></View>
         <Text variant="bodySmall" style={styles.muted}>{regionLabels[filters.region]} · {entityStatusLabels[filters.status]}{kind === 'tournament' ? ` · ${filters.level === 'all' ? '全部等级' : filters.level + '级'} · ${filters.year === 'all' ? '全部年份' : filters.year}` : kind === 'player' ? ` · ${filters.country === 'all' ? '全部地区' : filters.country} · ${filters.role === 'all' ? '全部身份' : roleLabels[filters.role]}` : ''}</Text>
       </View>}
       ListEmptyComponent={result.isPending || result.isError ? <QueryState loading={result.isPending} error={result.error} retry={() => void result.refetch()} /> : <EmptyState title="没有匹配的资料" message="调整搜索或筛选条件后再试。" />}

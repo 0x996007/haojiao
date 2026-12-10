@@ -1,3 +1,4 @@
+import { DataError, fetchJson } from './errors';
 import { directoryQuerySchema, directorySchema, entityDetailSchema, type Directory, type DirectoryQuery, type EntityDetail, type EntityKind } from './entity-contracts';
 import { sampleEntities, sampleSummaries } from './entity-fixtures';
 import { filterDirectory } from './entity-domain';
@@ -27,26 +28,9 @@ export const sampleRepository: Repository = {
     return detailSchema.parse(detail);
   },
 };
-async function get(path: string, signal?: AbortSignal) {
-  if (!baseUrl || !/^https?:\/\//.test(baseUrl)) throw new Error('BFF 模式需要配置 EXPO_PUBLIC_BFF_URL（手机可访问的 HTTP/HTTPS 地址）。');
-  const controller = new AbortController();
-  const abort = () => controller.abort();
-  if (signal?.aborted) controller.abort();
-  signal?.addEventListener('abort', abort);
-  const timeout = setTimeout(abort, 10000);
-  try {
-    const response = await fetch(`${baseUrl}${path}`, { signal: controller.signal });
-    if (!response.ok) {
-      const body = await response.json().catch(() => null);
-      throw new Error(body?.error?.message ?? `数据服务返回 HTTP ${response.status}`);
-    }
-    return await response.json();
-  } finally {
-    clearTimeout(timeout);
-    signal?.removeEventListener('abort', abort);
-  }
-}
-export const bffRepository: Repository = {
+export function createBffRepository(url: string | undefined): Repository {
+  const get = (path: string, signal?: AbortSignal) => fetchJson(url, path, signal);
+  return {
   async directory(kind, q, signal) { return directorySchema.parse(await get(`/v1/catalog/${kind}?${new URLSearchParams(Object.entries(q).map(([k,v]) => [k, String(v)]))}`, signal)); },
   async entity(kind, id, signal) {
     const detail = entityDetailSchema.parse(await get(`/v1/entities/${kind}/${encodeURIComponent(id)}`, signal));
@@ -54,8 +38,14 @@ export const bffRepository: Repository = {
     return detail;
   },
   async schedule(q, signal) { return scheduleSchema.parse(await get(`/v1/schedule?${new URLSearchParams(Object.entries(q).filter(([,v]) => v !== undefined).map(([k,v]) => [k,String(v)]))}`, signal)); },
-  async match(id, signal) { return detailSchema.parse(await get(`/v1/matches/${encodeURIComponent(id)}`, signal)); },
+  async match(id, signal) {
+    const detail = detailSchema.parse(await get(`/v1/matches/${encodeURIComponent(id)}`, signal));
+    if (detail.match.id !== id) throw new DataError('mismatch', '服务返回了不匹配的比赛，请返回赛程重新选择。');
+    return detail;
+  },
 };
+}
+export const bffRepository = createBffRepository(baseUrl);
 const invalidRepository: Repository = {
   async directory() { throw new Error('无效数据模式：仅支持 sample / bff。'); },
   async entity() { throw new Error('无效数据模式：仅支持 sample / bff。'); },

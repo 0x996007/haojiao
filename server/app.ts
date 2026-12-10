@@ -1,3 +1,5 @@
+import { loadRecordings, RecordingError, type RecordingLoader } from './recordings';
+import { recordedSource } from './adapters/recorded';
 import { directoryQuerySchema } from '../src/data/entity-contracts';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
@@ -6,7 +8,7 @@ import { scheduleQuerySchema } from '../src/data/contracts';
 import { sampleRepository } from '../src/data/repository';
 
 // This BFF deliberately does not guess upstream request parameters or credentials.
-export function createBff(mode: string = 'sample') {
+export function createBff(mode: string = 'sample', recordingLoader: RecordingLoader = loadRecordings) {
   if (!['sample', 'live'].includes(mode)) throw new Error('BFF_DATA_MODE must be sample or live');
   const recorded: Record<string, string> = { team: 'team.json', player: 'player.json', tournament: 'tournament.json', match: 'match.json' };
   return createServer(async (req, res) => {
@@ -22,6 +24,17 @@ export function createBff(mode: string = 'sample') {
       if (url.pathname === '/health') { send(200, { status: 'ok', mode, upstreamConnected: false }); return; }
       if (mode === 'live') {
         send(503, { error: { code: 'UPSTREAM_NOT_CONFIGURED', message: '真实上游 adapter 尚未接入；不会自动返回样例。' } }); return;
+      }
+      if (url.pathname === '/v1/recordings' || /^\/v1\/adapted\/(team|player|tournament|match)\/[^/]+$/.test(url.pathname)) {
+        z.object({}).strict().parse(Object.fromEntries(url.searchParams));
+        const records = await recordingLoader();
+        if (url.pathname === '/v1/recordings') {
+          send(200, { items: records.map(d => ({ kind: d.kind, id: d.id, name: d.name, available: true })), source: recordedSource() }); return;
+        }
+        const [, , , kind, encodedId] = url.pathname.split('/');
+        const detail = records.find(d => d.kind === kind && d.id === decodeURIComponent(encodedId));
+        if (!detail) { send(404, { error: { code: 'RECORDING_NOT_FOUND', message: 'No recorded detail for this ID.' } }); return; }
+        send(200, detail); return;
       }
       if (url.pathname === '/v1/schedule') {
         const params = Object.fromEntries(url.searchParams);
@@ -54,7 +67,9 @@ export function createBff(mode: string = 'sample') {
       }
       send(404, { error: { code: 'NOT_FOUND', message: '接口不存在。' } });
     } catch (error) {
-      if (error instanceof z.ZodError) send(400, { error: { code: 'INVALID_INPUT', message: '参数格式或范围不正确。' } });
+      if (error instanceof RecordingError) send(502, { error: { code: 'RECORDING_INVALID', message: error.message } });
+      else if (error instanceof URIError) send(400, { error: { code: 'INVALID_INPUT', message: 'Invalid URL encoding.' } });
+      else if (error instanceof z.ZodError) send(400, { error: { code: 'INVALID_INPUT', message: '参数格式或范围不正确。' } });
       else send(500, { error: { code: 'INTERNAL_ERROR', message: '数据服务暂时不可用。' } });
     }
   });

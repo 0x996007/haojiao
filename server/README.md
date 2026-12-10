@@ -23,7 +23,7 @@ npm run bff
 
 BFF与客户端共享 `src/data/contracts.ts` 的Zod契约及样例provider。`recorded`接口只验证外层code/data并返回原始录制payload，不代表完整领域映射已完成；source.mode=recorded。正常样例接口source.mode=sample，前端持续展示来源。
 
-`BFF_DATA_MODE=live npm run bff` 仅用于验证错误处理：当前真实adapter尚未实现，业务接口返回503 UPSTREAM_NOT_CONFIGURED，绝不退回样例。健康接口仍可用且upstreamConnected=false。
+`BFF_DATA_MODE=live npm run bff` 仅用于验证错误处理：当前在线上游请求adapter尚未实现，业务接口返回503 UPSTREAM_NOT_CONFIGURED，绝不退回样例。健康接口仍可用且upstreamConnected=false。
 
 ## Expo Go联调
 
@@ -44,3 +44,18 @@ BFF与客户端共享 `src/data/contracts.ts` 的Zod契约及样例provider。`r
 - 目录参数：search（<=100字符）、region（all/CN/Pacific/Americas/EMEA）、level（all/S/A/B/C）、year（all或4位年份）、status（all/upcoming/live/completed/active/dissolved/retired）、role（all/player/coach/manager）、country（all/中国/韩国/日本）、page>=1、pageSize=1..50（默认6）。不适用的维度保持all。
 - 以上是本项目样例契约；不是上游查询参数。未知参数400，未知/类型不匹配实体404，live模式503；所有成功响应带source。
 - 样例履历使用UTC半开区间[from,until)，历史人员比赛以比赛开始时间判定归属。
+
+## 四详情核心适配与预览
+
+默认 `BFF_DATA_MODE=sample` 同时提供两组明确隔离的数据：既有/v1/schedule、/v1/catalog、/v1/entities与/v1/matches保持合成演示；新增端点提供已录制真实响应，不发生自动fallback。
+
+| GET路径 | 内容 |
+| --- | --- |
+| /v1/recordings | 四份可用录制详情索引，含真实kind/id/name和录制日期 |
+| /v1/adapted/{team\|player\|tournament\|match}/:id | 经过输入/输出schema校验的核心详情；source.mode=recorded |
+
+adapter仅读取api-samples四份本地JSON。来源日期2026-12-10、非实时，不伪造精确更新时间。未知枚举保留原码；图片仅存相对路径；未录制关联禁用跳转。详见CORE_FIELD_MAPPING.md。
+
+读取或转换失败返回502 RECORDING_INVALID；未知ID404；额外查询参数400；方法错误405。live模式仍统一503，health.upstreamConnected仍false。无上游调用、缓存/轮询、部署变更。
+
+客户端按上方配置bff模式，赛程页点击“已录制真实详情 · 非实时”。可以查看四份资料、赛事报名名单中的erde以及其所属Leviatán；比赛关联赛事/双方战队未录制，显示不可用，不跳转到合成档案。

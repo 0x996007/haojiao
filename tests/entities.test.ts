@@ -72,3 +72,19 @@ test('coach has no fabricated player stats, legacy team has no current roster, s
   const legacy = entity('team', 'demo-legacy'); assert.ok(legacy?.kind === 'team');
   assert.equal(legacy.roster.length, 0); assert.equal(legacy.memberships.length, 1);
 });
+
+test('all directory, entity match, bracket and current-team destinations resolve with matching IDs', async () => {
+  for (const kind of ['tournament', 'team', 'player'] as const) {
+    const directory = await sampleRepository.directory(kind, directoryQuerySchema.parse({ pageSize: 50 }));
+    for (const item of directory.items) assert.equal((await sampleRepository.entity(kind, item.id)).summary.id, item.id);
+  }
+  for (const detail of sampleEntities) {
+    for (const match of detail.matches) assert.deepEqual((await sampleRepository.match(match.id)).match, match);
+    if (detail.kind === 'player' && detail.currentTeam) assert.equal((await sampleRepository.entity('team', detail.currentTeam.id)).summary.name, detail.currentTeam.name);
+    if (detail.kind === 'tournament') for (const stage of detail.stages) for (const round of stage.rounds) for (const pair of round.pairs) {
+      if (pair.matchId) await sampleRepository.match(pair.matchId);
+      for (const id of [pair.homeId, pair.awayId]) if (id) await sampleRepository.entity('team', id);
+    }
+  }
+  await assert.rejects(sampleRepository.match('missing'), /未找到/);
+});

@@ -79,3 +79,9 @@ gameId：`t2Ud5pOQlscKLbRC`。以下为样例导航，不是生产硬编码清�
 - [比赛](https://web.haojiao.cc/m/match/t2Ud5pOQlscKLbRC/y2SNJJJmRwwrlTg7)
 - [战队](https://web.haojiao.cc/m/team/t2Ud5pOQlscKLbRC/1dcrEchr3gawICgu)
 - [选手](https://web.haojiao.cc/m/player/t2Ud5pOQlscKLbRC/rYivH2wSFKWYTIPj)
+
+## 当前实现进度（2026-12-10）
+
+四模块完整演示与错误/空态修补已完成。另已将四份真实录制响应适配为核心详情DTO，通过BFF独立录制预览入口展示：真实基础资料、赛事报名名单/规则/地图池、比赛系列比分/BP。赛程/目录与既有完整详情仍为显式合成样例，录制详情不混入合成统计。
+
+核心映射见CORE_FIELD_MAPPING.md；32项测试、类型/lint及三端资源导出通过。录制日期为2026-12-10，非实时；在线请求协议、未知枚举、列表与深层指标仍待验证。用户Expo Go触控、返回与本地BFF联调待反馈，步骤见README.md。
