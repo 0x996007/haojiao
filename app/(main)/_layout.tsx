@@ -1,9 +1,10 @@
+import { useTheme } from 'react-native-paper';
 import { Tabs } from 'expo-router';
-import { theme } from '../../src/theme';
 
 export const unstable_settings = { initialRouteName: 'index' };
 
 export default function MainLayout() {
+  const theme = useTheme();
   return (
     <Tabs
       backBehavior="fullHistory"

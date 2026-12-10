@@ -18,6 +18,8 @@
 - `reference/schedule-routes-verification.json`：真实repository→BFF→上游最早历史页（2021年）、太平洋A级日历13个已提供日期、热门赛事首项详情ID。默认12月有19个已提供日期；缺失项不补零。
 - typecheck、lint、79项测试及 Expo Web 导出通过。新增 CDN 正负例、图片字段传递、比分遮罩和轮询启停判断。
 - Expo Go 反馈修复：切换 MD3 暗色，四个主菜单等宽且切换保留标签历史，详情使用原生栈返回。Chrome 验证四页在320/390/768 px布局一致，四类详情及主菜单浏览器返回正常；Expo Router 实际返回动作测试通过。原生手势待 Expo Go 复验。
+- 主菜单下的数据来源提示和赛程 BFF 标记已移除。三个目录保留搜索框，右侧按钮默认折叠筛选，收起保留筛选条件。320 px 样例 Web 交互、类型检查、lint 与79项测试通过。
+- 主菜单和详情右上角支持全局 MD3 深浅色切换，默认暗色。Web 验证跨四菜单和详情一致，切换保留返回栈；类型检查、lint、79项测试通过。
 - `reference/match-data-verification.json`：已结束 `y2SNJJJmRwwrlTg7` 三图/70回合/120个选手范围行；未开始 `FWUMPGkatzR39Sbw` 地图/统计均空。正常repository→BFF→上游通过；消费字段录制为`api-samples/verified/match-data.json`，仅用于离线测试。
 - `reference/match-preview-verification.json` 记录四个真实接口，双方近期各10场，交手为空，选手与地图三个范围均成功。近10场的四个模块均通过真实 repository→BFF→上游验证。
 - `reference/tournament-stage-verification.json`：真实 BFF 链路验证 CN/S/2026/已结束筛选3项，源能国际邀请赛3个阶段、两张积分表及淘汰赛分组3场对阵。积分阶段的对阵为空。同场 `stage_with_bracket` 返回 null。

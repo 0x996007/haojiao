@@ -1,4 +1,3 @@
-import { theme } from '../theme';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { ActivityIndicator, Button, Icon, Surface, Text, useTheme } from 'react-native-paper';
 import { router } from 'expo-router';
@@ -40,9 +39,10 @@ export function SourceNotice({ source }: { source?: Source }) {
   </View>;
 }
 export function EmptyState({ title, message, action, onAction }: { title: string; message: string; action?: string; onAction?: () => void }) {
+  const { colors } = useTheme();
   return <Surface elevation={0} style={styles.empty}>
-    <Icon source="calendar-search" size={36} color={theme.colors.secondary} />
-    <Text variant="titleMedium">{title}</Text><Text style={styles.muted}>{message}</Text>
+    <Icon source="calendar-search" size={36} color={colors.secondary} />
+    <Text variant="titleMedium">{title}</Text><Text style={{ color: colors.onSurfaceVariant, lineHeight: 22 }}>{message}</Text>
     {action && <Button mode="outlined" onPress={onAction}>{action}</Button>}
   </Surface>;
 }
@@ -51,7 +51,6 @@ export function QueryState({ loading, error, retry }: { loading: boolean; error:
     <EmptyState title="暂时无法读取" message={dataErrorMessage(error)} action="重试" onAction={retry} />;
 }
 export const styles = StyleSheet.create({
-  page: { flex: 1, backgroundColor: theme.colors.background },
   content: { padding: 20, gap: 16, paddingBottom: 36, width: '100%', maxWidth: 900, alignSelf: 'center' },
   menu: { flexDirection: 'row', width: '100%', maxWidth: 900, alignSelf: 'center', paddingHorizontal: 16, paddingVertical: 8, gap: 8 },
   menuItem: { flex: 1, minWidth: 0, minHeight: 48, paddingHorizontal: 4, paddingVertical: 8, alignItems: 'center', justifyContent: 'center', borderRadius: 14, overflow: 'hidden', gap: 4 },
@@ -60,6 +59,13 @@ export const styles = StyleSheet.create({
   between: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
   notice: { flexDirection: 'row', alignItems: 'center', padding: 12, borderRadius: 12, gap: 8 },
   empty: { padding: 28, borderRadius: 20, gap: 12, alignItems: 'center' },
-  muted: { color: theme.colors.onSurfaceVariant, lineHeight: 22 },
-  section: { backgroundColor: theme.colors.surface, borderRadius: 20, padding: 16, gap: 12 },
 });
+
+export function useScreenStyles() {
+  const { colors } = useTheme();
+  return {
+    page: { flex: 1, backgroundColor: colors.background },
+    muted: { color: colors.onSurfaceVariant, lineHeight: 22 },
+    section: { backgroundColor: colors.surface, borderRadius: 20, padding: 16, gap: 12 },
+  };
+}

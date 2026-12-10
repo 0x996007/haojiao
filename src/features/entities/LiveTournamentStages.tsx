@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { ScrollView, View } from 'react-native';
 import { Button, Chip, Divider, Text } from 'react-native-paper';
 import { MatchCard } from '../../components/MatchCard';
-import { QueryState, styles } from '../../components/common';
+import { QueryState, styles, useScreenStyles } from '../../components/common';
 import { dateInShanghai } from '../../data/domain';
 import { useTournamentStage } from '../../data/tournament-stage-repository';
 
@@ -11,11 +11,12 @@ const date = (v: string | null) => v ? dateInShanghai(v) : '未提供';
 const number = (v: number | null) => v ?? '—';
 
 export function LiveTournamentStages({ id, hidden }: { id: string; hidden: boolean }) {
+  const themed = useScreenStyles();
   const stages = useTournamentStage(id, 'stages');
   const [selected, setSelected] = useState<string>();
   const stage = stages.data?.stages.find(s => s.id === selected) ?? stages.data?.stages[0];
 
-  return <View style={styles.section}>
+  return <View style={themed.section}>
     <Text variant="titleMedium">赛事阶段</Text>
     {stages.isPending || stages.isError ?
       <QueryState loading={stages.isPending} error={stages.error} retry={()=>void stages.refetch()} /> :

@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Pressable, ScrollView, View } from 'react-native';
 import { Button, Divider, Text } from 'react-native-paper';
 import { router } from 'expo-router';
-import { QueryState, styles } from '../../components/common';
+import { QueryState, styles, useScreenStyles } from '../../components/common';
 import { statsColumns } from '../../data/tournament-stage';
 import { useTournamentStage } from '../../data/tournament-stage-repository';
 
@@ -13,10 +13,11 @@ const format = (value: number | null, key: Metric) =>
   value == null ? '—' : `${Number(value.toFixed(2))}${key === 'hs' || key === 'kast' ? '%' : ''}`;
 
 export function LiveTournamentResults({ id, statsAvailable }: { id: string; statsAvailable?: boolean | null }) {
+  const themed = useScreenStyles();
   const awards = useTournamentStage(id, 'awards');
   const [showStats, setShowStats] = useState(false);
   return <>
-    <View style={styles.section}>
+    <View style={themed.section}>
       <Text variant="titleMedium">赛事名次与奖金</Text>
       {awards.isPending || awards.isError ?
         <QueryState loading={awards.isPending} error={awards.error} retry={()=>void awards.refetch()} /> :
@@ -30,7 +31,7 @@ export function LiveTournamentResults({ id, statsAvailable }: { id: string; stat
           <Divider />
         </View>)}
     </View>
-    <View style={styles.section}>
+    <View style={themed.section}>
       <Text variant="titleMedium">赛事选手统计</Text>
       {statsAvailable === false ? <Text>原站未开放本赛事选手统计。</Text> :
         <Button onPress={()=>setShowStats(v=>!v)}>{showStats ? '收起统计' : '查看统计'}</Button>}

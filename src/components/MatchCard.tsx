@@ -1,15 +1,14 @@
-import { theme } from '../theme';
 import { useLiveSurface } from './use-live-surface';
 import { useRecordedDetail } from '../data/recorded-repository';
 import { MeasuredMatchRow } from './MatchViewport';
 import { RemoteAvatar } from './RemoteAvatar';
 import { View } from 'react-native';
-import { Card, Chip, Text } from 'react-native-paper';
+import { Card, Chip, Text, useTheme } from 'react-native-paper';
 import { router } from 'expo-router';
 import type { Match } from '../data/contracts';
 import { scoreText, statusLabels, timeInShanghai } from '../data/domain';
 import { usePreferences } from '../state/preferences';
-import { styles } from './common';
+import { styles, useScreenStyles } from './common';
 
 const detailStatuses = {1:'scheduled',2:'live',3:'completed',4:'postponed',5:'cancelled'} as const;
 
@@ -27,6 +26,8 @@ function LiveCard({match,visible}:{match:Match;visible:boolean}) {
   return <MatchCardBody match={{...match,status,homeScore:detail.homeScore,awayScore:detail.awayScore}} refreshFailed={read.isError}/>;
 }
 function MatchCardBody({ match, refreshFailed }: { match: Match; refreshFailed?: boolean }) {
+  const theme = useTheme();
+  const themed = useScreenStyles();
   const { hideScores } = usePreferences();
   return <Card mode="contained" style={{ backgroundColor: theme.colors.surface, marginBottom: 12 }} onPress={() => router.push(`/matches/${match.id}`)} accessibilityLabel={`${match.home?.name ?? '待定'} 对 ${match.away?.name ?? '待定'}，查看比赛`}>
     <Card.Content style={{ gap: 14 }}>
@@ -34,10 +35,10 @@ function MatchCardBody({ match, refreshFailed }: { match: Match; refreshFailed?:
         <Chip compact textStyle={{ fontSize: 11 }} style={{ backgroundColor: match.status === 'live' ? theme.colors.primaryContainer : theme.colors.surfaceVariant }}>{statusLabels[match.status]}</Chip></View>
       <View style={styles.between}>
         <View style={{ flex: 1, alignItems: 'center', gap: 6 }}><RemoteAvatar size={38} url={match.home?.iconUrl} label={match.home?.shortName ?? '?'} /><Text numberOfLines={2} variant="titleSmall" style={{ textAlign: 'center' }}>{match.home?.name ?? '待定队伍'}</Text></View>
-        <View style={{ alignItems: 'center', gap: 4 }}><Text variant="headlineSmall" style={{ fontWeight: '800' }}>{scoreText(match, hideScores)}</Text><Text variant="labelSmall" style={styles.muted}>{timeInShanghai(match.startsAt)} · {match.bestOf ? `BO${match.bestOf}` : '赛制待确认'}</Text></View>
+        <View style={{ alignItems: 'center', gap: 4 }}><Text variant="headlineSmall" style={{ fontWeight: '800' }}>{scoreText(match, hideScores)}</Text><Text variant="labelSmall" style={themed.muted}>{timeInShanghai(match.startsAt)} · {match.bestOf ? `BO${match.bestOf}` : '赛制待确认'}</Text></View>
         <View style={{ flex: 1, alignItems: 'center', gap: 6 }}><RemoteAvatar size={38} url={match.away?.iconUrl} label={match.away?.shortName ?? '?'} /><Text numberOfLines={2} variant="titleSmall" style={{ textAlign: 'center' }}>{match.away?.name ?? '待定队伍'}</Text></View>
       </View>
-      <Text variant="labelSmall" style={styles.muted}>{refreshFailed ? '实时更新失败 · 显示上次数据\n' : ''}{match.stage}   ·   {match.level ? `${match.level}级` : '等级未提供'}</Text>
+      <Text variant="labelSmall" style={themed.muted}>{refreshFailed ? '实时更新失败 · 显示上次数据\n' : ''}{match.stage}   ·   {match.level ? `${match.level}级` : '等级未提供'}</Text>
     </Card.Content>
   </Card>;
 }

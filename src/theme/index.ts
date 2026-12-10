@@ -1,6 +1,6 @@
-import { MD3DarkTheme } from 'react-native-paper';
+import { MD3DarkTheme, MD3LightTheme } from 'react-native-paper';
 
-export const theme = {
+export const darkTheme = {
   ...MD3DarkTheme,
   roundness: 5,
   colors: {
@@ -32,6 +32,42 @@ export const theme = {
       level3: '#2A3538',
       level4: '#2E393B',
       level5: '#323F40',
+    },
+  },
+};
+
+export const lightTheme = {
+  ...MD3LightTheme,
+  roundness: 5,
+  colors: {
+    ...MD3LightTheme.colors,
+    primary: '#285C45',
+    onPrimary: '#FFFFFF',
+    primaryContainer: '#D0EBD9',
+    onPrimaryContainer: '#113B28',
+    secondary: '#526458',
+    onSecondary: '#FFFFFF',
+    secondaryContainer: '#E0EADF',
+    onSecondaryContainer: '#22362B',
+    tertiary: '#75502A',
+    onTertiary: '#FFFFFF',
+    tertiaryContainer: '#F5E1C9',
+    onTertiaryContainer: '#39240D',
+    background: '#F7F8F4',
+    onBackground: '#19221C',
+    surface: '#FFFFFF',
+    onSurface: '#19221C',
+    surfaceVariant: '#E9EDE5',
+    onSurfaceVariant: '#536057',
+    outline: '#7B887F',
+    outlineVariant: '#DDE3DA',
+    elevation: {
+      level0: 'transparent',
+      level1: '#F3F5EF',
+      level2: '#EDF1EA',
+      level3: '#E6EDE4',
+      level4: '#E2EAE0',
+      level5: '#DEE7DC',
     },
   },
 };

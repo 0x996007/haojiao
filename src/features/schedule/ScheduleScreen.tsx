@@ -1,11 +1,11 @@
-import { theme } from '../../theme';
+import { ThemeAction } from '../../components/ThemeAction';
 import { RemoteAvatar } from '../../components/RemoteAvatar';
 import { CalendarMonth } from './CalendarMonth';
 import { useHotTournaments } from '../../data/live-repository';
 import { useCallback, useMemo, useState } from 'react';
 import { FlatList, ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { Appbar, Button, Card, Chip, Dialog, IconButton, Portal, SegmentedButtons, Switch, Text, TextInput } from 'react-native-paper';
+import { Appbar, Button, Card, Chip, Dialog, IconButton, Portal, SegmentedButtons, Switch, Text, TextInput, useTheme } from 'react-native-paper';
 import { router } from 'expo-router';
 import { dateSchema, type Match, type ScheduleQuery } from '../../data/contracts';
 import { dateInShanghai, regionLabels, shiftDate, statusLabels } from '../../data/domain';
@@ -13,12 +13,14 @@ import { SAMPLE_DAY } from '../../data/fixtures';
 import { useSchedule } from '../../data/queries';
 import { dataMode } from '../../data/repository';
 import { usePreferences } from '../../state/preferences';
-import { EmptyState, MainMenu, QueryState, SourceNotice, styles } from '../../components/common';
+import { EmptyState, MainMenu, QueryState, styles, useScreenStyles } from '../../components/common';
 import { MatchCard } from '../../components/MatchCard';
 
 const viewabilityConfig={itemVisiblePercentThreshold:1};
 
 export default function ScheduleScreen() {
+  const theme = useTheme();
+  const themed = useScreenStyles();
   const [day, setDay] = useState(dataMode === 'sample' ? SAMPLE_DAY : dateInShanghai(new Date().toISOString()));
   const [scope, setScope] = useState('day');
   const [filters, setFilters] = useState<Pick<ScheduleQuery, 'region' | 'level' | 'status'>>({ region: 'all', level: 'all', status: 'all' });
@@ -42,10 +44,9 @@ export default function ScheduleScreen() {
   const activeFilters = Object.values(filters).filter(v => v !== 'all').length;
   const changeDay = (value: string) => { setDay(value); setPage(1); };
   const header = <View style={{ gap: 18, paddingBottom: 16 }}>
-    <SourceNotice source={result.data?.source} />
     <View><Text variant="labelLarge" style={{ color: theme.colors.primary, letterSpacing: 2 }}>VALORANT / 赛事中心</Text>
       <Text variant="headlineLarge" style={{ fontWeight: '800', marginTop: 6 }}>每一场，都值得关注</Text>
-      <Text style={[styles.muted, { marginTop: 6 }]}>赛程、对阵与数据，一站追踪。</Text></View>
+      <Text style={[themed.muted, { marginTop: 6 }]}>赛程、对阵与数据，一站追踪。</Text></View>
     {!result.isError && result.data?.source.mode === 'sample' && <Card mode="contained" style={{ backgroundColor: theme.colors.primaryContainer }} onPress={() => router.push('/entities/tournament/demo-invitational')}>
       <Card.Content style={{ gap: 8 }}><Text variant="labelMedium">精选赛事 · 演示专题</Text><Text variant="titleLarge" style={{ fontWeight: '700' }}>冬季邀请赛</Text><Text>12.09 — 12.11   /   A 级   /   中国赛区</Text><Text variant="labelMedium">查看赛事概览  ↗</Text></Card.Content>
     </Card>}
@@ -63,13 +64,13 @@ export default function ScheduleScreen() {
     </ScrollView>}
     <View style={styles.between}><Button mode="outlined" icon="filter-variant" onPress={() => { setDraft(filters); setFilterOpen(true); }}>筛选{activeFilters ? ` · ${activeFilters}` : ''}</Button>
       <View style={styles.row}><Text variant="labelMedium">防剧透</Text><Switch value={hideScores} onValueChange={setHideScores} accessibilityLabel="防剧透" /></View></View>
-    {activeFilters > 0 && <Text variant="bodySmall" style={styles.muted}>{regionLabels[filters.region]} · {filters.level === 'all' ? '全部等级' : filters.level + '级'} · {statusLabels[filters.status]}</Text>}
-    <View style={styles.between}><Text variant="labelMedium">{result.data && !result.isError ? `${result.data.total} 场比赛` : '比赛列表'}</Text><Text variant="labelSmall" style={styles.muted}>北京时间 UTC+8</Text></View>
-    {result.data?.source.mode === 'sample' && <Text variant="bodySmall" style={styles.muted}>固定样例日期：12月9–11日。进行中状态为演示，不实时更新。</Text>}
+    {activeFilters > 0 && <Text variant="bodySmall" style={themed.muted}>{regionLabels[filters.region]} · {filters.level === 'all' ? '全部等级' : filters.level + '级'} · {statusLabels[filters.status]}</Text>}
+    <View style={styles.between}><Text variant="labelMedium">{result.data && !result.isError ? `${result.data.total} 场比赛` : '比赛列表'}</Text><Text variant="labelSmall" style={themed.muted}>北京时间 UTC+8</Text></View>
+    {result.data?.source.mode === 'sample' && <Text variant="bodySmall" style={themed.muted}>固定样例日期：12月9–11日。进行中状态为演示，不实时更新。</Text>}
     {result.isError && <QueryState loading={false} error={result.error} retry={() => void result.refetch()} />}
   </View>;
-  return <SafeAreaView style={styles.page} edges={['top', 'bottom', 'left', 'right']}>
-    <Appbar.Header statusBarHeight={0} style={{ backgroundColor: theme.colors.background }}><Appbar.Content title="号角赛事" titleStyle={{ fontWeight: '800' }} /><Text variant="labelSmall">{dataMode === 'sample' ? '样例版' : 'BFF'}</Text><Appbar.Action icon="refresh" accessibilityLabel="刷新赛程" onPress={() => void result.refetch()} /></Appbar.Header>
+  return <SafeAreaView style={themed.page} edges={['top', 'bottom', 'left', 'right']}>
+    <Appbar.Header statusBarHeight={0} style={{ backgroundColor: theme.colors.background }}><Appbar.Content title="号角赛事" titleStyle={{ fontWeight: '800' }} /><Appbar.Action icon="refresh" accessibilityLabel="刷新赛程" onPress={() => void result.refetch()} /><ThemeAction /></Appbar.Header>
     <View><MainMenu active="schedule" /></View>
     <FlatList viewabilityConfig={viewabilityConfig} onViewableItemsChanged={onViewableItemsChanged} data={result.isError ? [] : result.data?.items ?? []} keyExtractor={item => item.id}
       contentContainerStyle={styles.content} ListHeaderComponent={header}

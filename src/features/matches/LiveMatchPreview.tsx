@@ -2,7 +2,7 @@ import { useState, type ReactNode } from 'react';
 import { ScrollView, View } from 'react-native';
 import { Button, Chip, Divider, Text } from 'react-native-paper';
 import { router } from 'expo-router';
-import { EmptyState, QueryState, styles } from '../../components/common';
+import { EmptyState, QueryState, styles, useScreenStyles } from '../../components/common';
 import { dateInShanghai } from '../../data/domain';
 import { previewMetrics, previewRange, recentResult, type PreviewMatch, type PreviewQuery } from '../../data/match-preview';
 import { usePreview } from '../../data/match-preview-repository';
@@ -11,7 +11,8 @@ import { PreviewRangeButtons } from './PreviewRangeButtons';
 const ranges = [{ id: 'season', label: '本赛季' }, { id: 'recent_5', label: '近5场' }, { id: 'recent_10', label: '近10场' }];
 const show = (n: number | null, decimals = 2) => n == null ? '—' : String(Number(n.toFixed(decimals)));
 function Section({ title, children }: { title: string; children: ReactNode }) {
-  return <View style={styles.section}><Text variant="titleMedium">{title}</Text>{children}</View>;
+  const themed = useScreenStyles();
+  return <View style={themed.section}><Text variant="titleMedium">{title}</Text>{children}</View>;
 }
 function History({ rows, teamIds }: { rows: PreviewMatch[]; teamIds?: string[] }) {
   if (!rows.length) return <Text>上游未提供比赛记录。</Text>;

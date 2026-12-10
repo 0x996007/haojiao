@@ -4,12 +4,13 @@ import { ScrollView, View } from 'react-native';
 import { Button, Chip, Divider, List, Text } from 'react-native-paper';
 import { router } from 'expo-router';
 import { MatchCard } from '../../components/MatchCard';
-import { QueryState, styles } from '../../components/common';
+import { QueryState, styles, useScreenStyles } from '../../components/common';
 import { dateInShanghai } from '../../data/domain';
 import { type ProfileKind, type ProfileSection } from '../../data/profile-extras';
 import { useProfile } from '../../data/profile-repository';
 
 export function LiveProfileExtras({kind,id,hidden}:{kind:ProfileKind;id:string;hidden:boolean}) {
+  const themed = useScreenStyles();
   const [section,setSection]=useState<ProfileSection>('career');
   const [page,setPage]=useState(1);
   const [rosterGroup,setRosterGroup]=useState<string>();
@@ -21,7 +22,7 @@ export function LiveProfileExtras({kind,id,hidden}:{kind:ProfileKind;id:string;h
   const q=useProfile(kind,id,section,page,!masked);
   const groups=['现役阵容','历史成员','组织人员'];
   const rows=q.data?.rows.filter(r=>kind!=='team'||section!=='career'||r.group===(rosterGroup??groups[0]))??[];
-  return <View style={styles.section}>
+  return <View style={themed.section}>
     <Text variant="titleMedium">详细档案</Text>
     <ScrollView horizontal contentContainerStyle={{gap:8}}>
       {tabs.map(([value,label])=><Chip key={value} selected={section===value} onPress={()=>{

@@ -1,10 +1,10 @@
-import { theme } from '../theme';
 import { useState } from 'react';
 import { Image, View } from 'react-native';
-import { Avatar } from 'react-native-paper';
+import { Avatar, useTheme } from 'react-native-paper';
 import { imageUrl } from '../data/image-url';
 
 export function RemoteAvatar({ url, label, size }: { url?: string | null; label: string; size: number }) {
+  const theme = useTheme();
   const source = imageUrl(url);
   const [failed, setFailed] = useState<string>();
   if (!source || source === failed) return <Avatar.Text size={size} label={label.slice(0,2) || '?'} />;
